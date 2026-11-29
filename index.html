@@ -2402,62 +2402,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "28. Nov. 2026, 05:01 Uhr";
+const SNAP_DATE = "29. Nov. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Ann Oncol", year:"2026", pmid:"43098296",
-    author:"Bryce AH et al.", pubdate:"26.11.2026",
+    journal:"Leukemia", year:"2026", pmid:"43103979",
+    author:"Jacobs CF et al.", pubdate:"27.11.2026",
+    added:"27.11.2026",
+    title:"CLL-Therapie modifiziert T-Zell-Metabolismus unterschiedlich – venetoclax wirksamer als Chemoimmuntherapie",
+    sum:"Studie vergleicht Immunprofil und Stoffwechsel von T-Zellen bei CLL-Patienten nach Behandlung mit Chemoimmuntherapie oder venetoclax-basierten Regimen mittels hochdimensionaler Massenflowzytometrie.",
+    result:"Venetoclax förderte bei CD4+ T-Zellen eine gesunde metabolische Signatur mit erhöhtem GLUT1 und TOMM20, während Chemoimmuntherapie diese Effekte nicht zeigte. Patienten mit besserem Outcome zeigten nach Behandlung höhere Häufigkeiten von Stem-cell-memory- und proliferativen T-Zellen. CD8+ T-Zellen blieben in allen Behandlungsarmen funktionell beeinträchtigt.",
+    transfer:"Deutsche und niederländische Zentren der GAIA/CLL13-Studie; europäische Versorgungsstruktur übertragbar"
+  },
+  {
+    journal:"J Natl Cancer Inst", year:"2026", pmid:"43102319",
+    author:"Shokouhi M et al.", pubdate:"27.11.2026",
+    added:"27.11.2026",
+    title:"Nachtschicht und Brustkrebs: keine signifikante Risikoerhöhung in großer Kohortenstudie",
+    sum:"Prospektive Kohortenstudie mit 55.250 niederländischen Krankenpflegern untersuchte den Zusammenhang zwischen Schichtarbeit und Brustkrebsinzidenz über 13,3 Jahre.",
+    result:"Bei 1.751 invasiven Brustkrebsfällen war die Inzidenz niedriger als erwartet (SIR 0,83; 95%-KI: 0,80–0,87). Nachtschichtarbeit war nicht signifikant mit Brustkrebs assoziiert (adjustierte HR 1,05; 95%-KI: 0,92–1,19). Ein moderat erhöhtes Risiko in den ersten 5 Jahren Follow-up (HR 1,38; 95%-KI: 1,08–1,75) ohne Dosis-Wirkungs-Beziehung sollte vorsichtig interpretiert werden.",
+    transfer:"Niederlande mit vergleichbarem Gesundheitssystem; Frauen im deutschen Schichtdienst"
+  },
+  {
+    journal:"Leukemia", year:"2026", pmid:"43103980",
+    author:"Ferrero S et al.", pubdate:"27.11.2026",
+    added:"27.11.2026",
+    title:"MRD-Monitoring sagt Rezidive voraus – Rituximab-Maintenance senkt Rezidivrisiko um 50%",
+    sum:"Italienische Phase-III-Studie analysierte systematisch Minimal Residual Disease (MRD) bei 406 follikulären Lymphompatienten unter Rituximab-Maintenance vs. Beobachtung.",
+    result:"Über 90% der Patienten waren am Ende der Induktion MRD-negativ. Persistierende MRD im Knochenmark sagte schlechteres PFS voraus (HR 1,89; p=0,009). Blut-MRD-Kinetik über Zeit war prädiktiv (AUC 0,647 vs. FLIPI-2: 0,605). Rituximab-Maintenance verbesserte 5-Jahres-PFS unabhängig von MRD-Status (MRD−: 76% vs. 61% ohne Maintenance; MRD+: 82% vs. 26%; p&lt;0,01). Rezidivrisiko halbiert (18% vs. 36%; p=0,001).",
+    transfer:"Italien, europäische Registrierungsmethoden (EuroMRD); Routine-Nachsorgemodell übertragbar"
+  },
+  {
+    journal:"Strahlenther Onkol", year:"2026", pmid:"43104143",
+    author:"Picardi C et al.", pubdate:"27.11.2026",
+    added:"27.11.2026",
+    title:"Organerhalt bei Rektumkarzinom: 97% der Schweizer Zentren praktizieren Watch-and-Wait, aber große Heterogenität in Protokollen",
+    sum:"Nationale Online-Befragung von 170 Radioonkologen zur Adoption und Umsetzung der Watch-and-Wait-Strategie nach klinisch kompletter Remission beim lokal fortgeschrittenen Rektumkarzinom.",
+    result:"37 Radioonkologen (21,8%) beantworteten die Umfrage; 97,2% gaben formale WW-Adoption an ihren Institutionen an. Deutliche Heterogenität bei Behandlungsprotokollen: Dosiseskalation bei 69,7%, sequenzielle EBRT-Booster bei 40%, Brachytherapie bei 20%. Platinbasierte Chemotherapie bei 61,8% aller WW-Patienten unabhängig von Stadium. Große Variabilität in Nachsorge-Follow-up und Restaging (MRT universell, aber unterschiedliche Endoskopie-, Biopsie- und Laborpraxis).",
+    transfer:"Schweiz mit vergleichbarem europäischem System; Standardisierungsbedarf auch in Deutschland erkennbar"
+  },
+  {
+    journal:"Science", year:"2026", pmid:"43097621",
+    author:"Unlu G et al.", pubdate:"26.11.2026",
     added:"26.11.2026",
-    title:"Rucaparib bei BRCA-mutiertem Prostatakrebs: Gleiche Überlebensraten wie Vergleichstherapien",
-    sum:"Phase-III-Studie zu Rucaparib (PARP-Inhibitor) versus Docetaxel oder Androgen-Rezeptor-Pathway-Inhibitoren bei BRCA/ATM-mutierten metastasierten kastrationsresistenten Prostatakrebspatienten mit Progression nach vorheriger ARPI-Therapie.",
-    result:"Mediane Gesamtüberlebensrate: Rucaparib 23,2 Monate versus Vergleichstherapie 21,2 Monate (HR 0,91; 95% CI 0,68–1,20). PSA-Ansprechrate (BRCA-Gruppe) 54,7% unter Rucaparib versus 26,7% in Vergleichsgruppe. Trotz signifikanter radiographischer Progressionsfreier-Überlebens-Verbesserung keine OS-Differenz; AML/MDS-Inzidenz 1% bei Langzeit-Follow-up.",
-    transfer:"Europa und Kanada - vergleichbare Versorgungssysteme; Zulassung in Deutschland vorausgesetzt"
+    title:"Leberkrebs-Genotyp prägt Metabolit-Profil: PE-Synthese blockiert Immunevasion in PTEN-defizienten Tumoren",
+    sum:"Grundlagenstudie verglich mitochondriales Metabolom in Leberkrebsmodellen (Kras-, c-MYC-getrieben) und identifizierte genotyp-spezifische metabolische Schwachstellen mit therapeutischem Potenzial.",
+    result:"Mitochondriales Metabolom wurde durch Onkogen-Identität bestimmt: Kras-Tumoren benötigten Kreatinstoffwechsel zur Energiepufferung, c-MYC-Tumoren oxidative Phosphorylierung. PTEN-defiziente c-MYC-Tumoren akkumulierten Phosphatidylethanolamin (PE). Hemmung der PE-Synthese inhibierte selektiv Tumorwachstum, verlängerte Überleben durch CD8+ T-Zell-Infiltration und TNF-α-Sensibilisierung. PE-Depletion erhöhte TNF-Rezeptoren auf Oberfläche, förderte entzündliche Reaktion.",
+    transfer:"Grundlagenmodell mit klarem translationalem Weg zu PTEN-mutierten Hepatokarzinomen; deutsches Forschungsinstitut (ISAS Dortmund) beteiligt"
   },
   {
-    journal:"Lancet", year:"2026", pmid:"43098155",
-    author:"Fisher DJ et al.", pubdate:"26.11.2026",
-    added:"26.11.2026",
-    title:"Androgen-Pathway-Inhibitoren bei hormonempfindlichem Metastasen-Prostatakrebs: Altersabhängiger Nutzen",
-    sum:"Systematische Übersichtsarbeit und Metaanalyse mit Individualdaten aus 7 randomisierten Studien (6467 Teilnehmende, 3322 Ereignisse) zu Effektivität und Responderschaft von ARPI-Zusatz zur Standard-Therapie bei metastasiertem hormonempfindlichem Prostatakrebs.",
-    result:"Gesamtüberlebensvorteil für ARPI-Zusatz: HR 0,66 (95% CI 0,62–0,71; p&lt;0,0001), absoluter 5-Jahres-Vorteil +13%. Altersabhängiger Effekt bei Abirateron: 5-Jahres-OS-Vorteil +15% bei &lt;75 Jahren, aber nur +1% bei ≥75 Jahren; paradox erhöhte Non-Cancer-Mortalität (+12%) bei älteren Patienten unter Abirateron. Keine Effekt-Unterschiede nach ARPI-Klasse, Docetaxel-Einsatz, Metastasenlast oder Performance-Status.",
-    transfer:"Internationale Studien, europäische Zentren teilnehmend; Altersaspekt entscheidend für deutsches Versorgungssystem"
-  },
-  {
-    journal:"Int J Radiat Oncol Biol Phys", year:"2026", pmid:"43098276",
-    author:"Zhang X et al.", pubdate:"26.11.2026",
-    added:"26.11.2026",
-    title:"SBRT bei Oligometastasen-Nierenzellkarzinom verlängert progressionsfreie Zeit um 6 Monate",
-    sum:"Phase-II-Studie zu stereotaktischer Körperbestrahlung (SBRT) bei bis zu 3 progredienten Läsionen während First-Line-Systemtherapie bei oligometastasiertem Nierenzellkarzinom; Erhalt der Erhaltungstherapie während SBRT.",
-    result:"6-Monats-Progressionsfreier Überleben (Primärendpunkt) 89,7% (95% CI 80,7–99,8), deutlich besser als historischer Benchmark ≤50% (p&lt;0,001). 12-Monats-PFS 59,0%, 2-Jahres-OS 76,8%. Lokales Kontroll-Rate 1-Jahr/2-Jahr 97,9%/84,6%. Keine Grade-≥3-SBRT-assoziierte Nebenwirkungen. Mediane Zeit bis Second-Line 12-Monate 35,9%.",
-    transfer:"China (Sun Yat-sen-Zentrum), aber SBRT-Technik international übertragbar; randomisierte Bestätigung geplant"
-  },
-  {
-    journal:"Lancet Oncol", year:"2026", pmid:"43098165",
-    author:"Qin S et al.", pubdate:"26.11.2026",
-    added:"26.11.2026",
-    title:"Rafutrombopag verbessert Blutplättchen-Erholung bei Chemo-induzierter Thrombozytopenie um 36 Prozentpunkte",
-    sum:"Phase-III-Studie zu Rafutrombopag (oraler TPO-Rezeptor-Agonist) versus Placebo bei soliden Tumoren mit etablierter Chemo-induzierter Thrombozytopenie (&lt;75×10⁹/L) und mindestens 7-tägiger Behandlungsverzögerung durch Platin-Chemotherapie; 213 Patienten in China randomisiert.",
-    result:"Composite Primary Endpoint (Blutplattenreaktion &lt;100×10⁹/L + erneute erste Chemo-Runde mit gleichem Schema + Blutplättchen ≥75×10⁹/L + keine Rescue-Therapie bis Zyklus-Tag 21) erfüllt: kontinuierlich Rafutrombopag 76% vs. Switch-Rafutrombopag 49% vs. Placebo 39% (kontinuierlich vs. Placebo: Absolutdifferenz 36,2%-Punkte, 95% CI 21,0–51,3; p&lt;0,0001). Sicherheitsprofil vergleichbar zwischen Gruppen; keine Todesfälle in der Doppelblind-Phase.",
-    transfer:"China - andere Ressourcenlage und Sozialversicherung; Sicherheitsdaten übertragbar, Effektivität in europäischen Settings zu prüfen"
-  },
-  {
-    journal:"Nature", year:"2026", pmid:"43086445",
-    author:"Bertillot F et al.", pubdate:"25.11.2026",
-    added:"25.11.2026",
-    title:"Tumorarchitektur und Zellzustände co-evolvieren und bestimmen Darmkrebs-Prognose",
-    sum:"Integrative Studie (Deep Learning, räumliche Transcriptomics, Multiplex-Immunofluoreszenz, Patient-derived Organoids) an Patienten-Darmkrebsproben zur Rolle von Tumorarchitektur bei Zellzustands-Diversifizierung und Outcome-Prognose; Daten teilweise aus finnischen Zentren.",
-    result:"Tissue-Fragmentierung erzeugt Kompressionskräfte, aktiviert YAP, unterdrückt klassische Stammzell-Programme und induziert fetal/regenerative Stammzell-Zustände mit partiellen EMT-Merkmalen; TGFβ-vermittelte Tumor-Stroma-Kommunikation diversifiziert diese weiter. Machine-Learning-basierte Architektur- und Morphologie-Analyse sagt Patienten-Outcome unabhängig von Mutations-Status oder Krebs-Stadium voraus. β-Catenin-Aktivität moduliert Zellresponsivität auf architektonische Signale.",
-    transfer:"Europa und Kanada teilnehmend; Methode entwickelt, Validierung in EU-Zentren ausstehend"
-  },
-  {
-    journal:"ESMO Open", year:"2026", pmid:"43072084",
-    author:"Sánchez-Bayona R et al.", pubdate:"23.11.2026",
-    added:"23.11.2026",
-    title:"Genomischer HER2DX-Score sagt ZNS-Metastasen bei HER2+ Brustkrebs voraus",
-    sum:"Entwicklung und externe Validierung eines Genomik-basierten Scores zur Risiko-Stratifizierung für ZNS-Progression bei fortgeschrittenem HER2-positivem Brustkrebs unter First-Line-Trastuzumab, Pertuzumab und Chemotherapie; spanische Kohorte (n=92) Training, polnische (n=122) Validierung.",
-    result:"Nach 37,1 Monaten medianer Nachverfolgung: 24,8% (53/214) entwickelten ZNS-Progression. HER2DX CNS-Progressions-Score im Validierungs-Kohort stratifiziert Risiko: 3-Jahres-ZNS-Progressionsraten High-Risk 36,9%, Intermediate 12,1%, Low-Risk 6,9% (High vs. Low: sHR=6,07, 95% CI 1,37–27,0, p=0,018). Score nicht assoziiert mit PFS oder OS. Klinische Faktoren: jüngeres Alter, HER2 IHC 3+, ≥3 Metastasenlokalisationen erhöhen ZNS-Risiko.",
-    transfer:"Europa (Spanien, Polen) - vergleichbare Systeme; kommerzielle Verfügbarkeit des HER2DX-Tests relevant für Deutschland"
+    journal:"Oncologist", year:"2026", pmid:"43058987",
+    author:"Alderuccio JP et al.", pubdate:"19.11.2026",
+    added:"20.11.2026",
+    title:"R/R-follikuläres und Marginalzonenlymphom: BTK-Inhibitoren für MZL, aber MZL-Daten zu bispezifischen AK und CAR-T fehlen",
+    sum:"Narrativer Review zur Therapielandschaft bei rezidivierten/refraktären follikulären (FL) und Marginalzonen-Lymphomen (MZL) mit Fokus auf Unmet Needs in Kombinationen, CAR-T-Therapie und bispezifischen Antikörpern.",
+    result:"Bei R/R FL expandiert therapeutisches Spektrum (bispezifische AK, CAR-T, Antibody-Drug-Konjugate), aber MZL bleibt unterrepräsentiert. Für MZL randomisierte Daten limitiert; FDA-genehmigte Optionen über BTK-Inhibitoren hinaus rar. Kombinationsregimen und Chemotherapie-freie Ansätze werden erprobt. Praktische Lücken: Behandlungssequenzierung, Patientenselektion, Zugang zu spezialisierten Zentren vs. Gemeindepraxis bleibt eine Herausforderung.",
+    transfer:"Deutsches Zentrum beteiligt (LMU München); europäische Behandlungslandschaft teilweise übertragbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2482,7 +2482,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "28.11.2026";
+const NEWS_STAND = "29.11.2026";
 const NEWS = [
   {titel:"S3-Leitlinie Hautkrebsprävention aktualisiert: Fokus auf Sonnenschutz", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/s3-leitlinie-hautkrebspraevention-aktualisiert-fokus-auf-sonnenschutz/"},
   {titel:"KI-Portal zu Krebstherapien: IMMUMEDIC startet Medical Evidence AI", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/ki-portal-zu-krebstherapien-immumedic-startet-medical-evidence-ai/"},
