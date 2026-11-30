@@ -2402,62 +2402,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "29. Nov. 2026, 05:01 Uhr";
+const SNAP_DATE = "30. Nov. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Leukemia", year:"2026", pmid:"43103979",
-    author:"Jacobs CF et al.", pubdate:"27.11.2026",
+    journal:"Leukemia", year:"2026", pmid:"43103981",
+    author:"Xu JC et al.", pubdate:"27.11.2026",
     added:"27.11.2026",
-    title:"CLL-Therapie modifiziert T-Zell-Metabolismus unterschiedlich – venetoclax wirksamer als Chemoimmuntherapie",
-    sum:"Studie vergleicht Immunprofil und Stoffwechsel von T-Zellen bei CLL-Patienten nach Behandlung mit Chemoimmuntherapie oder venetoclax-basierten Regimen mittels hochdimensionaler Massenflowzytometrie.",
-    result:"Venetoclax förderte bei CD4+ T-Zellen eine gesunde metabolische Signatur mit erhöhtem GLUT1 und TOMM20, während Chemoimmuntherapie diese Effekte nicht zeigte. Patienten mit besserem Outcome zeigten nach Behandlung höhere Häufigkeiten von Stem-cell-memory- und proliferativen T-Zellen. CD8+ T-Zellen blieben in allen Behandlungsarmen funktionell beeinträchtigt.",
-    transfer:"Deutsche und niederländische Zentren der GAIA/CLL13-Studie; europäische Versorgungsstruktur übertragbar"
+    title:"TPMT-Tandemwiederholung beeinflusst Thiopurin-Toxizität bei ALL-Kindern",
+    sum:"Untersuchung der Auswirkungen einer variablen Tandemwiederholung (VNTR) im TPMT-Promoter auf Genexpression, Arzneistoffwechsel und Toxizität bei 481 Kindern mit akuter lymphoblastischer Leukämie.",
+    result:"Höhere VNTR-Wiederholungen waren signifikant mit niedrigerer TPMT-Aktivität (p=0,001) und höherem TGN/MMPN-Quotienten (p=0,012) assoziiert. Patienten mit ≥12 Wiederholungen hatten eine 6-MP-Dosissintensität um 15,5 Prozentpunkte niedriger als Patienten mit &lt;12 Wiederholungen. Die TPMT-VNTR beeinflusst unabhängig die Transkription und enzymatische Aktivität und modifiziert dadurch Pharmakokenetik und -dynamik.",
+    transfer:"Grundlagenfindings zur Personalisierung der Chemotherapie; relevante Implikationen für deutsche ALL-Protokolle und Kinderkrebszentren."
   },
   {
-    journal:"J Natl Cancer Inst", year:"2026", pmid:"43102319",
-    author:"Shokouhi M et al.", pubdate:"27.11.2026",
-    added:"27.11.2026",
-    title:"Nachtschicht und Brustkrebs: keine signifikante Risikoerhöhung in großer Kohortenstudie",
-    sum:"Prospektive Kohortenstudie mit 55.250 niederländischen Krankenpflegern untersuchte den Zusammenhang zwischen Schichtarbeit und Brustkrebsinzidenz über 13,3 Jahre.",
-    result:"Bei 1.751 invasiven Brustkrebsfällen war die Inzidenz niedriger als erwartet (SIR 0,83; 95%-KI: 0,80–0,87). Nachtschichtarbeit war nicht signifikant mit Brustkrebs assoziiert (adjustierte HR 1,05; 95%-KI: 0,92–1,19). Ein moderat erhöhtes Risiko in den ersten 5 Jahren Follow-up (HR 1,38; 95%-KI: 1,08–1,75) ohne Dosis-Wirkungs-Beziehung sollte vorsichtig interpretiert werden.",
-    transfer:"Niederlande mit vergleichbarem Gesundheitssystem; Frauen im deutschen Schichtdienst"
-  },
-  {
-    journal:"Leukemia", year:"2026", pmid:"43103980",
-    author:"Ferrero S et al.", pubdate:"27.11.2026",
-    added:"27.11.2026",
-    title:"MRD-Monitoring sagt Rezidive voraus – Rituximab-Maintenance senkt Rezidivrisiko um 50%",
-    sum:"Italienische Phase-III-Studie analysierte systematisch Minimal Residual Disease (MRD) bei 406 follikulären Lymphompatienten unter Rituximab-Maintenance vs. Beobachtung.",
-    result:"Über 90% der Patienten waren am Ende der Induktion MRD-negativ. Persistierende MRD im Knochenmark sagte schlechteres PFS voraus (HR 1,89; p=0,009). Blut-MRD-Kinetik über Zeit war prädiktiv (AUC 0,647 vs. FLIPI-2: 0,605). Rituximab-Maintenance verbesserte 5-Jahres-PFS unabhängig von MRD-Status (MRD−: 76% vs. 61% ohne Maintenance; MRD+: 82% vs. 26%; p&lt;0,01). Rezidivrisiko halbiert (18% vs. 36%; p=0,001).",
-    transfer:"Italien, europäische Registrierungsmethoden (EuroMRD); Routine-Nachsorgemodell übertragbar"
-  },
-  {
-    journal:"Strahlenther Onkol", year:"2026", pmid:"43104143",
-    author:"Picardi C et al.", pubdate:"27.11.2026",
-    added:"27.11.2026",
-    title:"Organerhalt bei Rektumkarzinom: 97% der Schweizer Zentren praktizieren Watch-and-Wait, aber große Heterogenität in Protokollen",
-    sum:"Nationale Online-Befragung von 170 Radioonkologen zur Adoption und Umsetzung der Watch-and-Wait-Strategie nach klinisch kompletter Remission beim lokal fortgeschrittenen Rektumkarzinom.",
-    result:"37 Radioonkologen (21,8%) beantworteten die Umfrage; 97,2% gaben formale WW-Adoption an ihren Institutionen an. Deutliche Heterogenität bei Behandlungsprotokollen: Dosiseskalation bei 69,7%, sequenzielle EBRT-Booster bei 40%, Brachytherapie bei 20%. Platinbasierte Chemotherapie bei 61,8% aller WW-Patienten unabhängig von Stadium. Große Variabilität in Nachsorge-Follow-up und Restaging (MRT universell, aber unterschiedliche Endoskopie-, Biopsie- und Laborpraxis).",
-    transfer:"Schweiz mit vergleichbarem europäischem System; Standardisierungsbedarf auch in Deutschland erkennbar"
-  },
-  {
-    journal:"Science", year:"2026", pmid:"43097621",
-    author:"Unlu G et al.", pubdate:"26.11.2026",
+    journal:"Oncologist", year:"2026", pmid:"43096664",
+    author:"Middlebrook C et al.", pubdate:"26.11.2026",
     added:"26.11.2026",
-    title:"Leberkrebs-Genotyp prägt Metabolit-Profil: PE-Synthese blockiert Immunevasion in PTEN-defizienten Tumoren",
-    sum:"Grundlagenstudie verglich mitochondriales Metabolom in Leberkrebsmodellen (Kras-, c-MYC-getrieben) und identifizierte genotyp-spezifische metabolische Schwachstellen mit therapeutischem Potenzial.",
-    result:"Mitochondriales Metabolom wurde durch Onkogen-Identität bestimmt: Kras-Tumoren benötigten Kreatinstoffwechsel zur Energiepufferung, c-MYC-Tumoren oxidative Phosphorylierung. PTEN-defiziente c-MYC-Tumoren akkumulierten Phosphatidylethanolamin (PE). Hemmung der PE-Synthese inhibierte selektiv Tumorwachstum, verlängerte Überleben durch CD8+ T-Zell-Infiltration und TNF-α-Sensibilisierung. PE-Depletion erhöhte TNF-Rezeptoren auf Oberfläche, förderte entzündliche Reaktion.",
-    transfer:"Grundlagenmodell mit klarem translationalem Weg zu PTEN-mutierten Hepatokarzinomen; deutsches Forschungsinstitut (ISAS Dortmund) beteiligt"
+    title:"Behandlungspause bei metastasiertem Prostatakarzinom: 72 % bleiben 36 Monate progressionsfrei",
+    sum:"Retrospektive Real-World-Datenanalyse zu Behandlungspausen von Doppel- oder Tripeltherapie (ADT+ARPI±Docetaxel) bei 27 Patienten mit metastasiertem androgenabhängigem Prostatakarzinom nach ausgezeichnetem Response.",
+    result:"27 Patienten mit metastasiertem Prostatakarzinom in Behandlungspause: 8 Patienten (30 %) zeigten Progression, geschätzt 72 % (95%-KI: 47–87 %) blieben über 36 Monate progressionsfrei. Median-Follow-up bei 17 progressionsfreien Patienten: 28 Monate. Mediane Zeit bis Testosteronregeneration (≥150 ng/dL): 26 Monate. Auch Patienten mit synchronen Metastasen und High-Volume-Disease profitierten von Therapiepausen.",
+    transfer:"US-Daten zu de-escalation; Erkenntnisse für Nachsorge-Strategien in Deutschland übertragbar."
   },
   {
-    journal:"Oncologist", year:"2026", pmid:"43058987",
-    author:"Alderuccio JP et al.", pubdate:"19.11.2026",
-    added:"20.11.2026",
-    title:"R/R-follikuläres und Marginalzonenlymphom: BTK-Inhibitoren für MZL, aber MZL-Daten zu bispezifischen AK und CAR-T fehlen",
-    sum:"Narrativer Review zur Therapielandschaft bei rezidivierten/refraktären follikulären (FL) und Marginalzonen-Lymphomen (MZL) mit Fokus auf Unmet Needs in Kombinationen, CAR-T-Therapie und bispezifischen Antikörpern.",
-    result:"Bei R/R FL expandiert therapeutisches Spektrum (bispezifische AK, CAR-T, Antibody-Drug-Konjugate), aber MZL bleibt unterrepräsentiert. Für MZL randomisierte Daten limitiert; FDA-genehmigte Optionen über BTK-Inhibitoren hinaus rar. Kombinationsregimen und Chemotherapie-freie Ansätze werden erprobt. Praktische Lücken: Behandlungssequenzierung, Patientenselektion, Zugang zu spezialisierten Zentren vs. Gemeindepraxis bleibt eine Herausforderung.",
-    transfer:"Deutsches Zentrum beteiligt (LMU München); europäische Behandlungslandschaft teilweise übertragbar"
+    journal:"Ann Oncol", year:"2026", pmid:"43085660",
+    author:"Trapani D et al.", pubdate:"25.11.2026",
+    added:"25.11.2026",
+    title:"ESMO-Leitlinie zu Diagnostik, Therapie und Nachsorge beim Mammakarzinom",
+    sum:"Europäische Leitlinie zur Früherkennung, Behandlung und Nachsorge des frühen Mammakarzinoms mit Empfehlungen zu Chirurgie, Bestrahlung, Systemtherapie und Überwachung.",
+    result:"Leitlinie aktualisiert Empfehlungen für Adjuvanztherapie (Chemotherapie, Hormontherapie, HER2-gerichtete Therapie, CDK4/6-Inhibitoren), operative Margen, Bestrahlung sowie Nachsorge mit Fokus auf moderne, evidenzbasierte und individualisierte Behandlungsansätze. Präzisierung der Indikationen für neoadjuvante Therapie bei lokal fortgeschrittener Erkrankung.",
+    transfer:"ESMO-Leitlinie mit direkter Übertragbarkeit auf Zertifizierungskriterien deutscher Brustkrebszentren."
+  },
+  {
+    journal:"JAMA Oncol", year:"2026", pmid:"43084265",
+    author:"Klümper N et al.", pubdate:"25.11.2026",
+    added:"25.11.2026",
+    title:"Urothelhistologie ist kein validierter Prognose-Marker für Chemotherapie beim Urothelkarzinom",
+    sum:"Narrative Übersichtsarbeit zu histologischen und molekularen Subtypen des Urothelkarzinoms und deren Vorhersagewert für das Ansprechen auf First-Line-Therapien (Platin-Chemotherapie, Checkpoint-Inhibitoren, Targeted Therapy).",
+    result:"Patienten mit Urothelhistologie-Subtypen unterrepräsentiert in prospektiven Trials. Retrospektive Daten deuten auf schlechtere Outcomes bei Plattenepithelkomponente (10–15 % der UC-Population) mit enfortumab vedotin plus pembrolizumab, möglicherweise durch niedrigere Nectin-4-Expression. Outcomes mit avelumab-Erhaltung nach Platin-Chemotherapie über Histologien hinweg konsistent. Histologie ist kein validierter Biomarker für Therapieauswahl beim fortgeschrittenen Urothelkarzinom; Fokus sollte auf molekularer Charakterisierung liegen.",
+    transfer:"Deutschland, internationale Studien; Empfehlung zur Stratifizierung nach Molekularprofil unterstützt aktuelle Zentrumsstandards."
+  },
+  {
+    journal:"J Clin Oncol", year:"2026", pmid:"43077656",
+    author:"Ballman KV", pubdate:"24.11.2026",
+    added:"24.11.2026",
+    title:"Randomisierte Phase-II-Studien in Seltenheitstumoren sind bei unsicheren Kontrollen überlegen",
+    sum:"Simulationsstudien zum Vergleich von Single-Arm-Phase-II-Designs mit historischem Vergleich versus kleinen randomisierten Designs in seltenen Krebserkrankungen (Stichprobengrößen bis 100 Patienten).",
+    result:"Single-Arm-Trials mit korrekt spezifizierten historischen Kontrollen gut kalibriert. Unsicherheit oder systematische Unterschätzung der Kontrollen erhöhen Wahrscheinlichkeit, ineffektive Regimen als vielversprechend zu erklären, deutlich. Kleine randomisierte Phase-II-Designs robust gegen Fehlspezifikation historischer Kontrollen. Im Sarkom-Beispiel: geplantes Single-Arm-Design mit günstigen Eigenschaften nur bei korrekter, präziser historischer 4-Monats-PFS-Rate von 4%. Randomisierte Designs sollten bevorzugt werden, wenn Benchmark-Werte unsicher sind.",
+    transfer:"USA-Methodik; Erkenntnisse zur Studiendesign-Wahl in Deutschland bei seltenen Tumoren direkt nutzbar."
+  },
+  {
+    journal:"Int J Radiat Oncol Biol Phys", year:"2026", pmid:"43068714",
+    author:"Miccio JA et al.", pubdate:"22.11.2026",
+    added:"22.11.2026",
+    title:"Adaptive Strahlentherapie führt zu weniger Toxizität und besserem lokoregionalen Erfolg beim NSCLC",
+    sum:"Vergleich von PET-adaptierter versus nicht-adaptierter Dosiseskalation in der Strahlentherapie bei lokal fortgeschrittenem NSCLC mittels Daten aus zwei randomisierten Trials (RTOG 0617 und 1106) mit insgesamt 268 Patienten.",
+    result:"Adaptive Strahlentherapie (aRT, Median 71 Gy) versus nicht-adaptiert (naRT, Median 74 Gy): aRT zeigte trend zu höherem 3-Jahres-Gesamtüberleben (39 % vs. 27 %, HR 0,72, p=0,0535), signifikant bessere kumulative lokale-regionale Progressionsrate (36 % vs. 49 %, HR 0,64, p=0,0324) und deutlich weniger Grad-3+-Ösophagitis (6 % vs. 22 %, p=0,0040). Gewichtete Analysen bestätigten niedrigere Pneumonitis und Kardiotoxizität für aRT.",
+    transfer:"USA-Daten mit übertragbaren Erkenntnissen zur Strahlentherapie-Optimierung; Ergebnis unabhängig von Versicherungssystem."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2482,7 +2482,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "29.11.2026";
+const NEWS_STAND = "30.11.2026";
 const NEWS = [
   {titel:"S3-Leitlinie Hautkrebsprävention aktualisiert: Fokus auf Sonnenschutz", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/s3-leitlinie-hautkrebspraevention-aktualisiert-fokus-auf-sonnenschutz/"},
   {titel:"KI-Portal zu Krebstherapien: IMMUMEDIC startet Medical Evidence AI", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/ki-portal-zu-krebstherapien-immumedic-startet-medical-evidence-ai/"},
