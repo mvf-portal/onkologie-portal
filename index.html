@@ -2403,62 +2403,71 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "1. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "2. Dez. 2026, 03:17 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"J Clin Oncol", year:"2026", pmid:"43112535",
-    author:"Amaral T et al.", pubdate:"30.11.2026",
+    journal:"Lancet Oncol", year:"2026", pmid:"43112852",
+    author:"Langtry A et al.", pubdate:"Dez. 2026",
     added:"30.11.2026",
-    title:"L19-Immunozytokine intratumoral: 57,9% Ansprechrate bei inoperablem Basalzellkarzinom",
-    sum:"Phase-II-Studie mit 71 Patienten zur intratumoral applizierten L19IL2/TNF-Kombinationstherapie (daromun) bei lokal fortgeschrittenem Basalzellkarzinom, die nicht operabel oder radiotherapierbar waren.",
-    result:"Objektive Ansprechrate (ORR) 57,9% (33/57), komplette Remission in 43,8%, pathologische komplette Remission in 38,6% (zentrale Bewertung). Mediane progressionsfreie Überlebenszeit 12 Monate. Unter 33 Responder traten nur 6 Progressionen auf (18%). Nebenwirkungen überwiegend Grad 1-2, keine behandlungsbedingten Todesfälle.",
-    transfer:"Multizentrische europäische Studie (Deutschland, Schweiz, Frankreich), vergleichbare Zertifizierungsanforderungen für Spezialisierte Versorgung"
+    title:"HLA-A*02:01 assoziiert mit verringertem Pankreaskarzinom-Risiko und besserem Überleben mit KRASG12V",
+    sum:"Multikohor­ten-Meta-Analyse untersuchte Keimbahn-HLA-Varianten in der PanGenEU-Fallkontroll-Studie und vier unabhängigen Validierungs­kohorten (UK Biobank, TCGA, Erasmus MC, Caris-Trial) bei 1282 Pankreaskarzinom-Patienten hinsichtlich Risiko und Überleben mittels Logistik-Regression und Cox-Modelle.",
+    result:"HLA-A*02:01 zeigte signifikante Assoziation mit reduziertem Pankreaskarzinom-Risiko (OR 0,86, p=0,025 nach Korrektur). Meta-Analyse von 1282 Patienten: HLA-A*02:01-Träger hatten HR 0,89 für Gesamtüberleben (p=0,054). Stadium-I/II mit KRASG12V: HR 0,25 (p=0,017) für besseres Überleben. Stadium III/IV zeigte keine Interaktion. HLA-B*49, HLA-B*39, HLA-DPB1*04 zeigten vor Korrektur Risiko-Signale.",
+    transfer:"Europa und USA; Mechanismus noch nicht klinisch getestet, Genotypisierung vor Implementierung erforderlich"
   },
   {
-    journal:"Strahlenther Onkol", year:"2026", pmid:"43111558",
-    author:"Maier SH et al.", pubdate:"30.11.2026",
+    journal:"Ann Intern Med", year:"2026", pmid:"43112597",
+    author:"Zhang E et al.", pubdate:"01.12.2026",
     added:"30.11.2026",
-    title:"MR-linac plus Hyperthermie beim inoperablen Pankreaskarzinom: Phase-I-Machbarkeitsstudie",
-    sum:"Prospektive Phase-I-Studie an der LMU München zur Machbarkeit und Verträglichkeit von MRI-gesteuerter adaptiver Radiotherapie kombiniert mit regionaler Hyperthermie bei 16 Patienten mit lokal fortgeschrittenem Pankreaskarzinom, die nach Induktionschemotherapie nicht resezierbar sind.",
-    result:"Studie in Rekrutierungsphase; primärer Endpunkt ist therapiebedingten Toxizität ≥Grad 3 (CTCAE) innerhalb 12 Monate nach Strahlentherapie. Sekundäre Endpunkte sind lokale Kontrolle, progressionsfreies und Gesamtüberleben sowie Lebensqualität (EORTC QLQ-C30/PAN26). Vorergebnisse ausstehend.",
-    transfer:"Deutsches Universitätszentrum (LMU München), deutsche Ethikgenehmigung und Studienregister vorhanden"
+    title:"AI-Apps für Hautkrebs-Früherkennung: Keine erfüllt klinische Standards für zuverlässiges Screening",
+    sum:"Querschnitts-Validierungsstudie bewertete 10 mobile AI-Anwendungen (Stand April 2026) zur Erkennung von Melanom, Basalzellkarzinom und Plattenepithelkarzinom an 193 Patienten mit histopathologisch bestätigten Hautläsionen aus zwei US-Dermatologie-Zentren 2024-2026.",
+    result:"Für prämaligne/maligne versus benigne Läsionen: Sensitivität 42,2%-96,4%, Spezifität 0%-80%. Nur 2 von 10 Apps erreichten ≥90% Sensitivität, nur 1 erreichte ≥80% Spezifität, keine erfüllte beide Kriterien. Für Melanom: Sensitivität 0%-100%; zwei Apps hatten 100% Sensitivität aber nur 13,9%-14,5% Spezifität. Conclusion: Keine App zeigte adäquate Leistung zum sicheren Screening oder zur Triage.",
+    transfer:"USA, Screening-Problematik international, aber Datenqualität und Anwendungsunterschiede limitieren Übertrag"
   },
   {
-    journal:"Cancer Discov", year:"2026", pmid:"43111288",
-    author:"Schmoellerl J et al.", pubdate:"30.11.2026",
+    journal:"Lancet Oncol", year:"2026", pmid:"43112885",
+    author:"Qu Y et al.", pubdate:"30.11.2026",
     added:"30.11.2026",
-    title:"CRISPR-Screening identifiziert Sensitivitätsmutationen für zugelassene Krebsmedikamente",
-    sum:"Grundlagenforschung: CRISPR-basierte Screening-Plattform an Wiener Forschungsinstitut zur Charakterisierung genetischer Determinanten der Sensitivität/Resistenz gegen 59 zugelassene oder in Entwicklung befindliche Krebstherapeutika in Zellsystemen.",
-    result:"Mehrere Medikamenten-Sensitivitätsmutationen sind rezidivierend in humanen Krebsarten deletiert; ihre Abwesenheit sagt unerwartete Arzneistoffempfindlichkeiten voraus (Beispiel: Cytarabin/Decitabin-Sensitivität in Kolorektalkarzinom trotz nicht-erwarteter Indikation). Obgleich einzelne Mutationen selten sind, treten solche hartcodiert-fixierten Sensitivitatoren kumulativ in substanziellen Anteilen von Adult- und Pädiatrie-Krebsen auf und könnten als actionable Biomarker dienen.",
-    transfer:"Österreich (Forschungsinstitut Molekularbiologie Wien); Weg in Klinik noch nicht definiert, Validierung erforderlich"
+    title:"Fruquintinib + Sintilimab verlängert PFS bei Nierenzellkarzinom nach TKI-Versagen",
+    sum:"Randomisierte Phase-3-Studie verglich Fruquintinib (VEGFR-Inhibitor) plus Sintilimab (PD-1-Inhibitor) gegen Standard-Tyrosinkinase-Inhibitoren bei fortgeschrittener Nierenzellkarzinom nach Versagen der Erstlinie-VEGFR-TKI-Therapie bei 234 Patienten in China.",
+    result:"Mediane PFS betrug 22,2 Monate mit Fruquintinib + Sintilimab versus 6,9 Monate mit Vergleichstherapie (Hazard Ratio 0,37, p&lt;0,0001). 3-Jahres-OS war 56% versus 32%. Grade-3/4-Nebenwirkungen traten auf in 61% versus 78% der Fälle, Behandlungstodesfälle in 3% versus 0%. Die Kombinationstherapie zeigte signifikante Überlegenheit mit akzeptablem Sicherheitsprofil.",
+    transfer:"China, begrenzte Übertragbarkeit auf Deutschland wegen abweichender Patientenpopulation und Behandlungsoptionen"
   },
   {
-    journal:"J Natl Cancer Inst", year:"2026", pmid:"43108747",
-    author:"Machaalani M et al.", pubdate:"30.11.2026",
+    journal:"Lancet", year:"2026", pmid:"43112883",
+    author:"Wang L et al.", pubdate:"30.11.2026",
     added:"30.11.2026",
-    title:"Real-World-Endpunkte korrelieren mit Gesamtüberleben beim metastasierten Urothel-Ca",
-    sum:"Retrospektive Analyse von 5296 Patienten mit metastasiertem Urothel-Karzinom (Flatiron Health Database) zur Korrelation von Real-World-Endpunkten (rwPFS, TTEFL, TTNT, rwPFS2, TFS) mit Overall Survival nach Chemotherapie oder ICI-Monotherapie.",
-    result:"Patientenebenen-Korrelationen für rwPFS stark (Kendall τ 0,67-0,71), für TTNT (0,58-0,78), rwPFS2 sehr stark (0,94-0,96). Auf Gruppen-Level: 12-Monats-OS korreliert mit 3-Monats-rwPFS (R²=0,88) und TTNT (0,85) bei Chemotherapie; bei ICI beste Prädiktoren TTEFL (R²=0,80) und TTNT (0,78). TFS korreliert mit OS nur bei Chemotherapie (R²=0,85), nicht bei ICI (0,03).",
-    transfer:"US-Datenbank; Konzept der Real-World-Endpunkte übertragbar für deutsche Versorgungsforschung mit Routinedaten"
+    title:"Risvutatug Rezetecan verdoppelt OS bei rezidiviertem kleinzelligem Lungenkarzinom",
+    sum:"Phase-3-Studie verglich B7-H3-gerichtete Antikörper-Wirkstoff-Konjugat Risvutatug Rezetecan gegen Standard-Topotecan bei 461 Patienten mit rezidiviertem kleinzelligem Lungenkarzinom nach Platinum-Chemotherapie in China.",
+    result:"Mediane OS betrug 18,5 Monate mit Risvutatug versus 10,3 Monate mit Topotecan (HR 0,46, p&lt;0,0001). Grade-3/4-Nebenwirkungen traten auf in 61% versus 78%; Interstitielle Lungenentzündung in 12% versus 2%, überwiegend Grade 1-2. Drei Behandlungstodesfälle durch kardiale, myokarditische und respiratorische Ereignisse im Risvutatug-Arm.",
+    transfer:"China, Übertragbarkeit zur Behandlung rezidivierter SCLC gegenüber Standard begrenzt durch ethnische und System-Unterschiede"
   },
   {
-    journal:"Radiother Oncol", year:"2026", pmid:"43110146",
-    author:"Vargas CE et al.", pubdate:"28.11.2026",
+    journal:"Lancet", year:"2026", pmid:"43112877",
+    author:"Salim M et al.", pubdate:"30.11.2026",
     added:"30.11.2026",
-    title:"Kurzzeit-ADT mit Protonenstrahlung beim Prostata-Ca: keine Überlebenssteigerung",
-    sum:"Phase-III-RCT mit 147 Patienten (75 Protonenstrahlung allein, 72 Protonenstrahlung + 6 Monate ADT) beim intermediär-Risiko-Prostatakarzinom; Endpunkt Freiheit von Versagen (FFF) nach medianer Nachbeobachtung von 59,7 Monaten.",
-    result:"5-Jahres-FFF 96,9% (Proton allein) vs. 98,3% (Proton+ADT), Differenz 1,4 Prozentpunkte (95% KI -4,0 bis 6,7; HR 0,55, p=0,62). Obere Konfidenzgrenze zeigt, dass möglicher ADT-Nutzen 7 Prozentpunkte nicht überschreitet. Gesamtüberleben und therapieassoziierte Toxizität (Grad ≥2 GU/GI) ähnlich zwischen Armen. Nur 3 Versagen, davon alle im unfavorablen intermediären Risiko.",
-    transfer:"US-amerikanische Proton-Zentren; Ergebnis unabhängig von Versicherungssystem, aber auf moderne Strahlentherapie beschränkt"
+    title:"AI-gesteuerte Zusatz-MRT reduziert Früherkennung-Fehlschlag bei Brustkrebs-Screening",
+    sum:"Randomisierte kontrollierte Studie in Schweden prüfte, ob Zusatz-MRT nach negativem Screening-Mammogramm bei AI-identifizierten Hochrisiko-Frauen den frühen Erkennungsfehlschlag (Intervallkarzinome, &gt;15mm Tumoren, Nodalpositivität) senkt, bei 1315 Frauen aus 59.810 gescreentem Kollektiv.",
+    result:"Früherkennung-Fehlschlag trat auf in 4,8 pro 1000 Frauen mit Zusatz-MRT versus 26,1 pro 1000 ohne MRT (absolute Differenz -21,3, p=0,0021). MRT-Compliance betrug 84%. Keine signifikanten Nebenwirkungen. Strategische AI-Risikostratifizierung ermöglichte Ressourcen-fokussierung auf 7,6% der Screening-Population mit erhöhtem Risiko.",
+    transfer:"Schweden mit vergleichbarem öffentlichem Gesundheitssystem; Übertragbarkeit auf deutsche Screening-Programme hoch"
   },
   {
-    journal:"N Engl J Med", year:"2026", pmid:"43111415",
-    author:"Geyer CE Jr et al.", pubdate:"25.11.2026",
+    journal:"Radiother Oncol", year:"2026", pmid:"43112959",
+    author:"Liu J et al.", pubdate:"30.11.2026",
     added:"30.11.2026",
-    title:"Giredestrant senkt Rezidivrisiko bei HR+ Brustkrebs um 30 %",
-    sum:"Phase-III-Studie (lidERA) mit 4170 Patienten zu oralem Giredestrant (selektiver ER-Degrader) versus Standardendokrinotherapie bei ER+/HER2− Brustkrebs Früh-Stadium nach Chemotherapie.",
-    result:"Invasive-Erkrankungsfreiheit nach 32,3 Monaten medianer Nachbeobachtung bei 6,7% unter Giredestrant vs. 9,4% Standard-Endokrinotherapie (stratifizierte HR 0,70, 95% KI 0,57-0,87; p=0,001). Im Interim-OS-Analyse: 2,7% vs. 3,4% Todesfälle (HR 0,79, nicht signifikant). Bradykardie 11,3% vs. 3,2%, Arthralgie vergleichbar. Therapieabbruch wegen Nebenwirkungen 5,3% vs. 8,2%.",
-    transfer:"Multizentrische internationale Studie, in EU-Zulassungsprozess; Transferbarkeit nach AMNOG-Nutzenbewertung zu prüfen"
+    title:"Hochdosis-Bestrahlung des Primärtumors verlängert OS bei metastasiertem Lungenkarzinom",
+    sum:"Phase-3-Studie randomisierte 344 Patienten mit neu diagnostiziertem Stadium-IV-NSCLC und ≤3 Metastasen-Organen zur definitiven Bestrahlung (70 Gy) versus Niedrigdosis-Bestrahlung (50 Gy) des Primärtumors plus concurrent Chemotherapie an 14 chinesischen Zentren 2014-2021.",
+    result:"Mediane OS betrug 19 Monate mit Hochdosis- versus 16 Monate mit Niedrigdosis-Bestrahlung (p=0,040). 1-/2-/5-Jahres-OS: 70,7%/41,8%/18,3% versus 55,4%/33,8%/11,9%. Mediane LRFS 18 versus 13 Monate (HR 0,639, p=0,037). Grade-3/4-Strahlenesophagitis 7,1% versus 4,9%; Pneumonitis 6,8% versus 1,2%. Kein Grad-5-Ereignis.",
+    transfer:"China, begrenzte Übertragbarkeit wegen sehr selektiver Population (≤3 Metastasenlokalisationen, wilde-Typ-EGFR-Mehrheit)"
+  },
+  {
+    journal:"ESMO Open", year:"2026", pmid:"43112732",
+    author:"Bjelic-Radisic V et al.", pubdate:"30.11.2026",
+    added:"30.11.2026",
+    title:"Langzeitnebenwirkungen: Therapie beeinträchtigt Sexualfunktion und Lebensqualität nach 10 Jahren",
+    sum:"Österreichische Kohorten-Studie der ABCSG erfasste Patient-Reported Outcomes bei 467 prämenopausalen Frauen mit HR+ Brustkrebs nach medianer Nachbeobachtung von 9,5 Jahren; behandelt mit Tamoxifen + Goserelin ±Chemotherapie über 5 Jahre seit Diagnose 2008-2022.",
+    result:"Frauen zeigten signifikant schlechtere emotionale/soziale Funktionen, mehr Schlafstörungen, Verstopfung und finanzielle Schwierigkeiten als Allgemeinbevölkerung (p&lt;0,001). Chemotherapie-Gruppe: schlechtere kognitive/soziale Funktion, mehr Übelkeit. Frauen &lt;40 Jahre: schlechtere physische Funktion, mehr Fatigue, Appetitlosigkeit, sexuelle Schmerzen, Scheidentrockenheit (p&lt;0,05). Langzeitfolgen persis­tieren &gt;10 Jahre nach Diagnose.",
+    transfer:"Österreich, vergleichbar mit deutschem Versorgungssystem und sozialversichertem Modell"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2483,7 +2492,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "01.12.2026";
+const NEWS_STAND = "02.12.2026";
 const NEWS = [
   {titel:"S3-Leitlinie Hautkrebsprävention aktualisiert: Fokus auf Sonnenschutz", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/s3-leitlinie-hautkrebspraevention-aktualisiert-fokus-auf-sonnenschutz/"},
   {titel:"KI-Portal zu Krebstherapien: IMMUMEDIC startet Medical Evidence AI", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/ki-portal-zu-krebstherapien-immumedic-startet-medical-evidence-ai/"},
