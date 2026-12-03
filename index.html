@@ -2403,71 +2403,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "2. Dez. 2026, 03:17 Uhr";
+const SNAP_DATE = "3. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Lancet Oncol", year:"2026", pmid:"43112852",
-    author:"Langtry A et al.", pubdate:"Dez. 2026",
-    added:"30.11.2026",
-    title:"HLA-A*02:01 assoziiert mit verringertem Pankreaskarzinom-Risiko und besserem Überleben mit KRASG12V",
-    sum:"Multikohor­ten-Meta-Analyse untersuchte Keimbahn-HLA-Varianten in der PanGenEU-Fallkontroll-Studie und vier unabhängigen Validierungs­kohorten (UK Biobank, TCGA, Erasmus MC, Caris-Trial) bei 1282 Pankreaskarzinom-Patienten hinsichtlich Risiko und Überleben mittels Logistik-Regression und Cox-Modelle.",
-    result:"HLA-A*02:01 zeigte signifikante Assoziation mit reduziertem Pankreaskarzinom-Risiko (OR 0,86, p=0,025 nach Korrektur). Meta-Analyse von 1282 Patienten: HLA-A*02:01-Träger hatten HR 0,89 für Gesamtüberleben (p=0,054). Stadium-I/II mit KRASG12V: HR 0,25 (p=0,017) für besseres Überleben. Stadium III/IV zeigte keine Interaktion. HLA-B*49, HLA-B*39, HLA-DPB1*04 zeigten vor Korrektur Risiko-Signale.",
-    transfer:"Europa und USA; Mechanismus noch nicht klinisch getestet, Genotypisierung vor Implementierung erforderlich"
+    journal:"J Natl Cancer Inst", year:"2026", pmid:"43122659",
+    author:"Islami F et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Früh-Kolorektalkarzinom: 3914 Todesfälle unter 50 Jahren kosteten die USA 7,1 Mrd. Dollar Verdienstausfall",
+    sum:"Ökonomische Analyse der Produktivitätsverluste durch Sterblichkeit bei Patienten unter 50 Jahren mit Kolorektalkarzinom in den USA (2023).",
+    result:"2023 starben 3914 Menschen unter 50 Jahren an Kolorektalkarzinom und verursachten 148.990 Lebensjahrverluste und 7,1 Mrd. USD Verdienstausfall. Die Altersgruppe 16–49 Jahre machte zwar nur 8,9% aller Kolorektalkarzinom-Todesfälle aus, aber 38,2% der verlorenen Einnahmen. Spitzenbelastung in Altersgruppe 45–49 Jahre (63.048 Lebensjahrverluste; 2,8 Mrd. USD). Frauen verloren weniger pro Fall als Männer (1,36 vs. 2,15 Mio. USD) bei höheren Lebensjahrverlüsten pro Todesfall.",
+    transfer:"USA – Versorgungslücke und Prävention relevant, Health-Economics-Argument für deutsche Leitlinien"
   },
   {
-    journal:"Ann Intern Med", year:"2026", pmid:"43112597",
-    author:"Zhang E et al.", pubdate:"01.12.2026",
+    journal:"Lancet Oncol", year:"2026", pmid:"43112873",
+    author:"Zamboglou C et al.", pubdate:"Dez. 2026",
     added:"30.11.2026",
-    title:"AI-Apps für Hautkrebs-Früherkennung: Keine erfüllt klinische Standards für zuverlässiges Screening",
-    sum:"Querschnitts-Validierungsstudie bewertete 10 mobile AI-Anwendungen (Stand April 2026) zur Erkennung von Melanom, Basalzellkarzinom und Plattenepithelkarzinom an 193 Patienten mit histopathologisch bestätigten Hautläsionen aus zwei US-Dermatologie-Zentren 2024-2026.",
-    result:"Für prämaligne/maligne versus benigne Läsionen: Sensitivität 42,2%-96,4%, Spezifität 0%-80%. Nur 2 von 10 Apps erreichten ≥90% Sensitivität, nur 1 erreichte ≥80% Spezifität, keine erfüllte beide Kriterien. Für Melanom: Sensitivität 0%-100%; zwei Apps hatten 100% Sensitivität aber nur 13,9%-14,5% Spezifität. Conclusion: Keine App zeigte adäquate Leistung zum sicheren Screening oder zur Triage.",
-    transfer:"USA, Screening-Problematik international, aber Datenqualität und Anwendungsunterschiede limitieren Übertrag"
+    title:"PSMA-PET-CT in der Strahlentherapie-Planung: Europäischer Konsens zur Einbindung in Behandlung",
+    sum:"Delphi-Konsensus von 35 europäischen und internationalen Experten zur Integration von PSMA-PET-CT in die strahlentherapiegestützte Behandlung des Prostatakarzinoms.",
+    result:"Konsens (≥80% Zustimmung) wurde für 26 von 29 Fragen (90%) erreicht. Einigung bestand auf Indikationen für initiatives Staging, Integration von PET-Befunden zur Strahlentherapie-Planung (inkl. Fokus-Boost intraprostischer Läsionen), Restaging nach Radiotherapie oder Operation und Strategien in der oligometastatischen Situation. Klare Empfehlungen wurden für PET-positive und PET-negative Lymphknotenmetastasen formuliert.",
+    transfer:"Deutschland und europäische Versorgungssysteme, Leitlinienempfehlung etablierter Institutionen"
   },
   {
-    journal:"Lancet Oncol", year:"2026", pmid:"43112885",
-    author:"Qu Y et al.", pubdate:"30.11.2026",
-    added:"30.11.2026",
-    title:"Fruquintinib + Sintilimab verlängert PFS bei Nierenzellkarzinom nach TKI-Versagen",
-    sum:"Randomisierte Phase-3-Studie verglich Fruquintinib (VEGFR-Inhibitor) plus Sintilimab (PD-1-Inhibitor) gegen Standard-Tyrosinkinase-Inhibitoren bei fortgeschrittener Nierenzellkarzinom nach Versagen der Erstlinie-VEGFR-TKI-Therapie bei 234 Patienten in China.",
-    result:"Mediane PFS betrug 22,2 Monate mit Fruquintinib + Sintilimab versus 6,9 Monate mit Vergleichstherapie (Hazard Ratio 0,37, p&lt;0,0001). 3-Jahres-OS war 56% versus 32%. Grade-3/4-Nebenwirkungen traten auf in 61% versus 78% der Fälle, Behandlungstodesfälle in 3% versus 0%. Die Kombinationstherapie zeigte signifikante Überlegenheit mit akzeptablem Sicherheitsprofil.",
-    transfer:"China, begrenzte Übertragbarkeit auf Deutschland wegen abweichender Patientenpopulation und Behandlungsoptionen"
+    journal:"Int J Radiat Oncol Biol Phys", year:"2026", pmid:"43123539",
+    author:"Min Y et al.", pubdate:"01.12.2026",
+    added:"02.12.2026",
+    title:"Zahnärztliche Mundgesundheit senkt Mukositis bei Kopf-Hals-Bestrahlung um 20%",
+    sum:"Randomisierte klinische Studie zum Effekt eines zahnärztlich geleiteten strukturierten Mundgesundheitsprogramms auf Strahlen-induzierte Mundschleimhautentzündung bei Kopf-Hals-Karzinom (150 Patienten, Nov 2024–Juni 2025).",
+    result:"Inzidenz von Mundschleimhautentzündung (Mukositis): 70,7% in der Interventionsgruppe vs. 88,0% in der Kontrollgruppe (Risikoquotient 0,80; 95%-KI 0,68–0,95; p=0,016). Verzögerter Mukositis-Beginn (median 17 vs. 14 Tage, HR 0,62; p=0,007) und kürzere Dauer (39 vs. 58 Tage, HR 0,41; p&lt;0,001). Schwere Mukositis: 20,0% vs. 30,7% (p=0,189, nicht signifikant).",
+    transfer:"China, strukturiertes Versorgungsprogramm – Methode auf deutsche Zahnzentren übertragbar"
   },
   {
-    journal:"Lancet", year:"2026", pmid:"43112883",
-    author:"Wang L et al.", pubdate:"30.11.2026",
-    added:"30.11.2026",
-    title:"Risvutatug Rezetecan verdoppelt OS bei rezidiviertem kleinzelligem Lungenkarzinom",
-    sum:"Phase-3-Studie verglich B7-H3-gerichtete Antikörper-Wirkstoff-Konjugat Risvutatug Rezetecan gegen Standard-Topotecan bei 461 Patienten mit rezidiviertem kleinzelligem Lungenkarzinom nach Platinum-Chemotherapie in China.",
-    result:"Mediane OS betrug 18,5 Monate mit Risvutatug versus 10,3 Monate mit Topotecan (HR 0,46, p&lt;0,0001). Grade-3/4-Nebenwirkungen traten auf in 61% versus 78%; Interstitielle Lungenentzündung in 12% versus 2%, überwiegend Grade 1-2. Drei Behandlungstodesfälle durch kardiale, myokarditische und respiratorische Ereignisse im Risvutatug-Arm.",
-    transfer:"China, Übertragbarkeit zur Behandlung rezidivierter SCLC gegenüber Standard begrenzt durch ethnische und System-Unterschiede"
+    journal:"ESMO Open", year:"2026", pmid:"43118583",
+    author:"Romey M et al.", pubdate:"30.11.2026",
+    added:"01.12.2026",
+    title:"HRD-Status prognostisch zentral: 77% Drei-Jahres-Überleben bei HRD-positiven Ovarialkarzinomen",
+    sum:"Prospektive Analyse von 1881 Patientinnen mit hochgradigem serösem Ovarialkarzinom zur Bedeutung des HRD-Status für Prognose und Therapieergebnis.",
+    result:"Bei 42,7% der Patientinnen (803/1881) lag ein positiver HRD-Status vor. HRD-positive Tumoren zeigten signifikant besseres Überleben: 3-Jahres-Gesamtüberleben 77% vs. 55,4% bei HRD-negativen Tumoren (Hazard Ratio 0,42; 95%-KI 0,37–0,49; p&lt;0,0001). Das Progressionsfreie Überleben war ebenfalls deutlich verlängert (3-Jahres-PFS 81,85% vs. 56,18%, HR 0,31; 95%-KI 0,23–0,43; p&lt;0,001). Der Überlebensvorteil war über alle Subgruppen und in multivariater Analyse konsistent.",
+    transfer:"Deutsche Kliniken und Schwerpunktpraxen, prospektive zentrale Testung wie empfohlen"
   },
   {
-    journal:"Lancet", year:"2026", pmid:"43112877",
-    author:"Salim M et al.", pubdate:"30.11.2026",
+    journal:"Lancet Oncol", year:"2026", pmid:"43112884",
+    author:"Ahmed KA et al.", pubdate:"30.11.2026",
     added:"30.11.2026",
-    title:"AI-gesteuerte Zusatz-MRT reduziert Früherkennung-Fehlschlag bei Brustkrebs-Screening",
-    sum:"Randomisierte kontrollierte Studie in Schweden prüfte, ob Zusatz-MRT nach negativem Screening-Mammogramm bei AI-identifizierten Hochrisiko-Frauen den frühen Erkennungsfehlschlag (Intervallkarzinome, &gt;15mm Tumoren, Nodalpositivität) senkt, bei 1315 Frauen aus 59.810 gescreentem Kollektiv.",
-    result:"Früherkennung-Fehlschlag trat auf in 4,8 pro 1000 Frauen mit Zusatz-MRT versus 26,1 pro 1000 ohne MRT (absolute Differenz -21,3, p=0,0021). MRT-Compliance betrug 84%. Keine signifikanten Nebenwirkungen. Strategische AI-Risikostratifizierung ermöglichte Ressourcen-fokussierung auf 7,6% der Screening-Population mit erhöhtem Risiko.",
-    transfer:"Schweden mit vergleichbarem öffentlichem Gesundheitssystem; Übertragbarkeit auf deutsche Screening-Programme hoch"
+    title:"Leptomeningeale Metastasen HER2-positiver Brustkrebs: 36,2 Monate Gesamtüberleben mit intrathecaler Doppeltherapie",
+    sum:"Phase-2-Studie zu intrathekalem Trastuzumab-Pertuzumab nach Bestrahlung bei HER2-positiven Brustkrebs-Patientinnen mit leptomeningealer Metastasierung (30 Patientinnen, 2022–2026).",
+    result:"12-Monats-Gesamtüberleben 79% (95%-KI 64–97), 6-Monats-Überleben 96%, medianes Gesamtüberleben 36,2 Monate (95%-KI 19,4 – nicht erreicht). Dies ist das längste bisher berichtete mediane Überleben in dieser Indikation. Häufigste Grad-2+-Nebenwirkungen: Übelkeit/Erbrechen (3 Pat., 10%), Fatigue (2 Pat., 7%), Kopfschmerz (2 Pat., 7%). Keine therapieassozierten Todesfälle.",
+    transfer:"USA, selektive Population – Sicherheitsprofil übertragbar, Kostenträger prüft Nutzenbewertung"
   },
   {
-    journal:"Radiother Oncol", year:"2026", pmid:"43112959",
-    author:"Liu J et al.", pubdate:"30.11.2026",
-    added:"30.11.2026",
-    title:"Hochdosis-Bestrahlung des Primärtumors verlängert OS bei metastasiertem Lungenkarzinom",
-    sum:"Phase-3-Studie randomisierte 344 Patienten mit neu diagnostiziertem Stadium-IV-NSCLC und ≤3 Metastasen-Organen zur definitiven Bestrahlung (70 Gy) versus Niedrigdosis-Bestrahlung (50 Gy) des Primärtumors plus concurrent Chemotherapie an 14 chinesischen Zentren 2014-2021.",
-    result:"Mediane OS betrug 19 Monate mit Hochdosis- versus 16 Monate mit Niedrigdosis-Bestrahlung (p=0,040). 1-/2-/5-Jahres-OS: 70,7%/41,8%/18,3% versus 55,4%/33,8%/11,9%. Mediane LRFS 18 versus 13 Monate (HR 0,639, p=0,037). Grade-3/4-Strahlenesophagitis 7,1% versus 4,9%; Pneumonitis 6,8% versus 1,2%. Kein Grad-5-Ereignis.",
-    transfer:"China, begrenzte Übertragbarkeit wegen sehr selektiver Population (≤3 Metastasenlokalisationen, wilde-Typ-EGFR-Mehrheit)"
-  },
-  {
-    journal:"ESMO Open", year:"2026", pmid:"43112732",
-    author:"Bjelic-Radisic V et al.", pubdate:"30.11.2026",
-    added:"30.11.2026",
-    title:"Langzeitnebenwirkungen: Therapie beeinträchtigt Sexualfunktion und Lebensqualität nach 10 Jahren",
-    sum:"Österreichische Kohorten-Studie der ABCSG erfasste Patient-Reported Outcomes bei 467 prämenopausalen Frauen mit HR+ Brustkrebs nach medianer Nachbeobachtung von 9,5 Jahren; behandelt mit Tamoxifen + Goserelin ±Chemotherapie über 5 Jahre seit Diagnose 2008-2022.",
-    result:"Frauen zeigten signifikant schlechtere emotionale/soziale Funktionen, mehr Schlafstörungen, Verstopfung und finanzielle Schwierigkeiten als Allgemeinbevölkerung (p&lt;0,001). Chemotherapie-Gruppe: schlechtere kognitive/soziale Funktion, mehr Übelkeit. Frauen &lt;40 Jahre: schlechtere physische Funktion, mehr Fatigue, Appetitlosigkeit, sexuelle Schmerzen, Scheidentrockenheit (p&lt;0,05). Langzeitfolgen persis­tieren &gt;10 Jahre nach Diagnose.",
-    transfer:"Österreich, vergleichbar mit deutschem Versorgungssystem und sozialversichertem Modell"
+    journal:"Blood", year:"2026", pmid:"43123834",
+    author:"Chen B et al.", pubdate:"20.11.2026",
+    added:"02.12.2026",
+    title:"CAR-T-Therapie Eque-cel beim Hochrisiko-Myelom ohne Stammzelltransplantation: 77% PFS nach 3 Jahren",
+    sum:"Phase-1-Studie zu Equecabtagene autoleucel (Eque-cel) als Erhaltung-freie Frontline-Therapie bei transplantationsingeeigneten oder -aufgeschobenen Hochrisiko-Patienten mit Neudiagnose-Myelom (16 Patienten, Nachbeobachtung 35,48 Monate).",
+    result:"Nach medianer Nachbeobachtung von 35,48 Monaten: 100% der Patienten erreichten MRD-Negativität (10⁻⁵) und VGPR oder besser innerhalb eines Monats. Anhaltende MRD-Negativität: 85,7% (12 Mon.), 77,1% (24 Mon.), 77,1% (36 Mon.). 42-Monats-PFS 75% (95%-KI 46,3–89,8%), OS 81,3% (95%-KI 52,5–93,5%). Zytokinen-Release-Syndrom: 68,8%, nur Grad 1–2. Keine ICANS. Keine Erhaltungstherapie erforderlich.",
+    transfer:"China, Phase-1-Daten – Zulassung in Deutschland/EU ausstehend, randomisierte Phase-2-Daten abzuwarten"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2492,7 +2483,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "02.12.2026";
+const NEWS_STAND = "03.12.2026";
 const NEWS = [
   {titel:"S3-Leitlinie Hautkrebsprävention aktualisiert: Fokus auf Sonnenschutz", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/s3-leitlinie-hautkrebspraevention-aktualisiert-fokus-auf-sonnenschutz/"},
   {titel:"KI-Portal zu Krebstherapien: IMMUMEDIC startet Medical Evidence AI", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/ki-portal-zu-krebstherapien-immumedic-startet-medical-evidence-ai/"},
@@ -2502,16 +2493,16 @@ const NEWS = [
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
+  {titel:"Neue Immuntherapie könnte die Behandlungsmöglichkeiten bei AL-Amyloidose erweitern", datum:"2026-12-01", url:"http://idw-online.de/de/news881805", quelle:"idw"},
   {titel:"Herausragende Krebsforschung: Professor Jakob N. Kather erhält den „Preis der Akademie“ der BBAW", datum:"2026-11-30", url:"http://idw-online.de/de/news881772", quelle:"idw"},
-  {titel:"Vom Anker zum Schalter: Wie ein Haftprotein das Erbgut von Krebszellen mitsteuert", datum:"2026-11-30", url:"http://idw-online.de/de/news881741", quelle:"idw"},
 ];
 // === PRESSE-BLOCK-ENDE ===
 
 // Meldungen des G-BA — taeglich von scripts/newsfeed.py
 // === SELBST-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const SELBST = [
+  {titel:"Krebsfrüherkennungs-Richtlinie: Erweiterung der unteren Altersgrenze im Mammographie-Screening sowie weitere Änderungen", datum:"2026-12-02", url:"/beschluesse/8061/", quelle:"G-BA"},
   {titel:"Hautkrebs-Screening und Check-up: GBA berät über das aktuelle Früherkennungsangebot", datum:"2026-10-15", url:"/presse/pressemitteilungen-meldungen/1357/", quelle:"G-BA"},
-  {titel:"GBA: Keine belastbare Evidenz für Ausweitung der organisierten Darmkrebs-Früherkennung auf jüngere Personen mit familiärem Risiko", datum:"2026-08-20", url:"/presse/pressemitteilungen-meldungen/1349/", quelle:"G-BA"},
 ];
 // === SELBST-BLOCK-ENDE ===
 
