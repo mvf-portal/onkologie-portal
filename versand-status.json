@@ -1,35 +1,35 @@
 {
  "hub": "Knowledge-Hub Onkologie",
  "domain": "onkologie.m-vf.de",
- "datum": "2026-12-03",
+ "datum": "2026-12-04",
  "stand": "terminiert",
- "titel": "MVF Onkologie-Newsletter 03.12.2026",
- "betreff": "Neueste Studien - Onkologie – 3. Dezember 2026",
+ "titel": "MVF Onkologie-Newsletter 04.12.2026",
+ "betreff": "Neueste Studien - Onkologie – 4. Dezember 2026",
  "anzahl": 6,
  "pmids": [
-  "43123834",
-  "43123539",
-  "43122659",
-  "43118583",
-  "43112884",
-  "43112873"
+  "43131051",
+  "43130741",
+  "43130709",
+  "43130438",
+  "43126926",
+  "43126076"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100330",
- "termin_utc": "2026-12-03T09:00:00+00:00",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100357",
+ "termin_utc": "2026-12-04T09:00:00+00:00",
  "empfaenger": 5,
- "listengroesse": 5841,
+ "listengroesse": 5840,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 102,
-  "pool": 47,
+  "bekannt": 99,
+  "pool": 48,
   "gewaehlt": 6,
   "neu": 6
  },
  "rubriken": {
   "news": "008acbcdd9561a4d",
-  "radar": "034783ef18feb4dc",
+  "radar": "567fc5884f2b8d7b",
   "zulassungen": "521b41efdb6fe9f6"
  }
 }

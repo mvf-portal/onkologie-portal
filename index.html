@@ -2403,62 +2403,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "3. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "4. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"J Natl Cancer Inst", year:"2026", pmid:"43122659",
-    author:"Islami F et al.", pubdate:"02.12.2026",
+    journal:"Clin Cancer Res", year:"2026", pmid:"43130709",
+    author:"Krabbe M et al.", pubdate:"03.12.2026",
+    added:"03.12.2026",
+    title:"Circulating Tumor DNA verbessert Vorhersage kompletter Remission nach Neoadjuvanz beim Rektumkarzinom",
+    sum:"Prospektive multizentrische Studie in Dänemark: Prädiktive Kraft von Liquid Biopsy und MRI zur Vorhersage der pathologischen kompletten Remission (pCR) nach neoadjuvanter Therapie beim lokal fortgeschrittenen Rektumkarzinom.",
+    result:"ctDNA-Negativität nach Neoadjuvanz war zu 100% (11/11) mit pCR assoziiert versus 68% (70/103) ohne pCR. MRI-basiertes Tumor-Regressions-Grading (AUC 0,71) verbesserte sich durch ctDNA-Kombination auf AUC 0,74, optimal mit Tumorhöhe (AUC 0,81). ctDNA-Positivität war mit schlechterem rezidivfreiem und Gesamtüberleben assoziiert (Rezidiv-freies Überleben HR 6,7; Gesamtüberleben HR 4,8 postoperativ).",
+    transfer:"Dänemark, vergleichbares europäisches Versorgungssystem; Liquid Biopsy könnte Nachsorgestratifizierung verbessern."
+  },
+  {
+    journal:"Clin Cancer Res", year:"2026", pmid:"43130741",
+    author:"Jeong H et al.", pubdate:"03.12.2026",
+    added:"03.12.2026",
+    title:"BRCA-Mutationen verbessern Prognose bei Gallenwegskarzinom unter Platin-Chemotherapie",
+    sum:"Retrospektive Kohortenstudie aus Südkorea und Singapur (n=1058) zum prognostischen Wert von Homologous-Recombination-Repair-Genmutationen bei fortgeschrittenem Gallenwegskarzinom unter Gemcitabin-Cisplatin.",
+    result:"Patienten mit Core-HRR-Mutationen (BRCA1/2, PALB2; 6,3%) zeigten verlängertes progressionsfreies Überleben (7,8 vs. 6,7 Monate für HRR-Wildtyp, p=0,041) und Gesamtüberleben (19,5 vs. 14,7 Monate, p=0,002). Non-Core-HRR-Mutationen (26,2%) zeigten keinen Vorteil. Im multivariablen Modell: Core-HRR unabhängiger Prognosefaktor (HR OS 0,580, p&lt;0,001).",
+    transfer:"Südkorea/Singapur; Core-HRR-Status als Biomarker für Platinempfindlichkeit prinzipiell übertragbar."
+  },
+  {
+    journal:"JAMA Oncol", year:"2026", pmid:"43131051",
+    author:"Mathiot L et al.", pubdate:"03.12.2026",
+    added:"03.12.2026",
+    title:"Kryotherapie mit gefrorenen Handschuhen reduziert Docetaxel-bedingte Nageltoxizität um 50%",
+    sum:"Französische randomisierte Studie (n=280): Effektivität lokaler Kryotherapie (Handschuhe/Socken vor und nach Docetaxel-Infusion) zur Prävention von Nageltoxizität.",
+    result:"Kryotherapie senkte Grad-≥2-Nageltoxizität nach 8 Wochen von 37% auf 18% (p&lt;0,001). Dermatologen-bewertete Nägel-Toxizität-Scores: 29,4 vs. 54,9 (p&lt;0,001), auch in Woche 24 signifikant (9,5 vs. 22,8, p=0,03). Discomfort und Schmerzen unter Kryotherapie (41–43% severe) waren Barriere, Lebensqualität insgesamt nicht unterschiedlich.",
+    transfer:"Frankreich, vergleichbare europäische Routineversorgung; einfache, kosteneffektive Intervention für Nebenwirkungsreduktion."
+  },
+  {
+    journal:"Cancer Discov", year:"2026", pmid:"43130438",
+    author:"Ai X et al.", pubdate:"03.12.2026",
+    added:"03.12.2026",
+    title:"Trispecifischer T-Zell-Engager Alveltamig zeigt 53–57% Ansprechrate bei refraktärem Kleinzelligem Lungenkarzinom",
+    sum:"Randomisierte Phase-2-Studie in China (n=60): Alveltamig (DLL3-/CD3-bifunktionaler Engager) in zwei Dosierungen (10 oder 30 mg Q2W) bei rezidiviertem/refraktärem kleinzelligem Lungenkarzinom.",
+    result:"Bestätigte objektive Ansprechraten 53,3% (10 mg) und 56,7% (30 mg). Medianes progressionsfreies Überleben 7,0 bzw. 5,6 Monate. Typische Nebenwirkungen (Pyrexie, Zytokine-Freisetzungs-Syndrom, Anämie) managebar und reversibel. Antitumor-Aktivität unabhängig von DLL3-Expressionslevel.",
+    transfer:"China; neue Therapieklasse; Zulassung in Deutschland/EU fraglich, Ansprechraten klinisch relevant."
+  },
+  {
+    journal:"ESMO Open", year:"2026", pmid:"43126076",
+    author:"Bjelic-Radisic V et al.", pubdate:"02.12.2026",
     added:"02.12.2026",
-    title:"Früh-Kolorektalkarzinom: 3914 Todesfälle unter 50 Jahren kosteten die USA 7,1 Mrd. Dollar Verdienstausfall",
-    sum:"Ökonomische Analyse der Produktivitätsverluste durch Sterblichkeit bei Patienten unter 50 Jahren mit Kolorektalkarzinom in den USA (2023).",
-    result:"2023 starben 3914 Menschen unter 50 Jahren an Kolorektalkarzinom und verursachten 148.990 Lebensjahrverluste und 7,1 Mrd. USD Verdienstausfall. Die Altersgruppe 16–49 Jahre machte zwar nur 8,9% aller Kolorektalkarzinom-Todesfälle aus, aber 38,2% der verlorenen Einnahmen. Spitzenbelastung in Altersgruppe 45–49 Jahre (63.048 Lebensjahrverluste; 2,8 Mrd. USD). Frauen verloren weniger pro Fall als Männer (1,36 vs. 2,15 Mio. USD) bei höheren Lebensjahrverlüsten pro Todesfall.",
-    transfer:"USA – Versorgungslücke und Prävention relevant, Health-Economics-Argument für deutsche Leitlinien"
+    title:"Schwache Übereinstimmung zwischen ärztlicher Toxizitätserfassung und Patientenangaben bei Brustkrebs-Therapie",
+    sum:"Vergleich von klinisch dokumentierter Toxizität und patientenberichteter Lebensqualität in der Phase-III-Studie PALLAS zur adjuvanten Palbociclib-Behandlung bei Brustkrebs.",
+    result:"Von 4184 Patienten zeigten sich schwache Korrelationen zwischen CTCAE-Grading und QLQ-C30-Skalen (Spearman-Korrelation &lt;0,30). Cohen's Kappa für Übereinstimmung zwischen Arzt und Patient lag bei &lt;0,25; höchste Übereinstimmung bei Übelkeit, Schmerz und Diarrhö (Kappa 0,16–0,25), fast keine bei Atemnot und Schlaflosigkeit (Kappa 0,05–0,07). Die Konventionelle CTCAE-Erfassung erfasst die Patientenerfahrung unzureichend.",
+    transfer:"Österreich, Deutschland, international; zeigt Verbesserungsbedarf in Zulassungsstudien und Nachsorge-Dokumentation."
   },
   {
-    journal:"Lancet Oncol", year:"2026", pmid:"43112873",
-    author:"Zamboglou C et al.", pubdate:"Dez. 2026",
-    added:"30.11.2026",
-    title:"PSMA-PET-CT in der Strahlentherapie-Planung: Europäischer Konsens zur Einbindung in Behandlung",
-    sum:"Delphi-Konsensus von 35 europäischen und internationalen Experten zur Integration von PSMA-PET-CT in die strahlentherapiegestützte Behandlung des Prostatakarzinoms.",
-    result:"Konsens (≥80% Zustimmung) wurde für 26 von 29 Fragen (90%) erreicht. Einigung bestand auf Indikationen für initiatives Staging, Integration von PET-Befunden zur Strahlentherapie-Planung (inkl. Fokus-Boost intraprostischer Läsionen), Restaging nach Radiotherapie oder Operation und Strategien in der oligometastatischen Situation. Klare Empfehlungen wurden für PET-positive und PET-negative Lymphknotenmetastasen formuliert.",
-    transfer:"Deutschland und europäische Versorgungssysteme, Leitlinienempfehlung etablierter Institutionen"
-  },
-  {
-    journal:"Int J Radiat Oncol Biol Phys", year:"2026", pmid:"43123539",
-    author:"Min Y et al.", pubdate:"01.12.2026",
+    journal:"Nat Med", year:"2026", pmid:"43126926",
+    author:"Morelli MP et al.", pubdate:"02.12.2026",
     added:"02.12.2026",
-    title:"Zahnärztliche Mundgesundheit senkt Mukositis bei Kopf-Hals-Bestrahlung um 20%",
-    sum:"Randomisierte klinische Studie zum Effekt eines zahnärztlich geleiteten strukturierten Mundgesundheitsprogramms auf Strahlen-induzierte Mundschleimhautentzündung bei Kopf-Hals-Karzinom (150 Patienten, Nov 2024–Juni 2025).",
-    result:"Inzidenz von Mundschleimhautentzündung (Mukositis): 70,7% in der Interventionsgruppe vs. 88,0% in der Kontrollgruppe (Risikoquotient 0,80; 95%-KI 0,68–0,95; p=0,016). Verzögerter Mukositis-Beginn (median 17 vs. 14 Tage, HR 0,62; p=0,007) und kürzere Dauer (39 vs. 58 Tage, HR 0,41; p&lt;0,001). Schwere Mukositis: 20,0% vs. 30,7% (p=0,189, nicht signifikant).",
-    transfer:"China, strukturiertes Versorgungsprogramm – Methode auf deutsche Zahnzentren übertragbar"
-  },
-  {
-    journal:"ESMO Open", year:"2026", pmid:"43118583",
-    author:"Romey M et al.", pubdate:"30.11.2026",
-    added:"01.12.2026",
-    title:"HRD-Status prognostisch zentral: 77% Drei-Jahres-Überleben bei HRD-positiven Ovarialkarzinomen",
-    sum:"Prospektive Analyse von 1881 Patientinnen mit hochgradigem serösem Ovarialkarzinom zur Bedeutung des HRD-Status für Prognose und Therapieergebnis.",
-    result:"Bei 42,7% der Patientinnen (803/1881) lag ein positiver HRD-Status vor. HRD-positive Tumoren zeigten signifikant besseres Überleben: 3-Jahres-Gesamtüberleben 77% vs. 55,4% bei HRD-negativen Tumoren (Hazard Ratio 0,42; 95%-KI 0,37–0,49; p&lt;0,0001). Das Progressionsfreie Überleben war ebenfalls deutlich verlängert (3-Jahres-PFS 81,85% vs. 56,18%, HR 0,31; 95%-KI 0,23–0,43; p&lt;0,001). Der Überlebensvorteil war über alle Subgruppen und in multivariater Analyse konsistent.",
-    transfer:"Deutsche Kliniken und Schwerpunktpraxen, prospektive zentrale Testung wie empfohlen"
-  },
-  {
-    journal:"Lancet Oncol", year:"2026", pmid:"43112884",
-    author:"Ahmed KA et al.", pubdate:"30.11.2026",
-    added:"30.11.2026",
-    title:"Leptomeningeale Metastasen HER2-positiver Brustkrebs: 36,2 Monate Gesamtüberleben mit intrathecaler Doppeltherapie",
-    sum:"Phase-2-Studie zu intrathekalem Trastuzumab-Pertuzumab nach Bestrahlung bei HER2-positiven Brustkrebs-Patientinnen mit leptomeningealer Metastasierung (30 Patientinnen, 2022–2026).",
-    result:"12-Monats-Gesamtüberleben 79% (95%-KI 64–97), 6-Monats-Überleben 96%, medianes Gesamtüberleben 36,2 Monate (95%-KI 19,4 – nicht erreicht). Dies ist das längste bisher berichtete mediane Überleben in dieser Indikation. Häufigste Grad-2+-Nebenwirkungen: Übelkeit/Erbrechen (3 Pat., 10%), Fatigue (2 Pat., 7%), Kopfschmerz (2 Pat., 7%). Keine therapieassozierten Todesfälle.",
-    transfer:"USA, selektive Population – Sicherheitsprofil übertragbar, Kostenträger prüft Nutzenbewertung"
-  },
-  {
-    journal:"Blood", year:"2026", pmid:"43123834",
-    author:"Chen B et al.", pubdate:"20.11.2026",
-    added:"02.12.2026",
-    title:"CAR-T-Therapie Eque-cel beim Hochrisiko-Myelom ohne Stammzelltransplantation: 77% PFS nach 3 Jahren",
-    sum:"Phase-1-Studie zu Equecabtagene autoleucel (Eque-cel) als Erhaltung-freie Frontline-Therapie bei transplantationsingeeigneten oder -aufgeschobenen Hochrisiko-Patienten mit Neudiagnose-Myelom (16 Patienten, Nachbeobachtung 35,48 Monate).",
-    result:"Nach medianer Nachbeobachtung von 35,48 Monaten: 100% der Patienten erreichten MRD-Negativität (10⁻⁵) und VGPR oder besser innerhalb eines Monats. Anhaltende MRD-Negativität: 85,7% (12 Mon.), 77,1% (24 Mon.), 77,1% (36 Mon.). 42-Monats-PFS 75% (95%-KI 46,3–89,8%), OS 81,3% (95%-KI 52,5–93,5%). Zytokinen-Release-Syndrom: 68,8%, nur Grad 1–2. Keine ICANS. Keine Erhaltungstherapie erforderlich.",
-    transfer:"China, Phase-1-Daten – Zulassung in Deutschland/EU ausstehend, randomisierte Phase-2-Daten abzuwarten"
+    title:"Allogene NK-Zellen plus Cetuximab bei ctDNA-positiven Darmkrebspatienten: 13% erreichen ctDNA-Clearance",
+    sum:"Phase-1b-Trial (n=15 ausgewertet): Allogene, ex vivo expandierte natürliche Killerzellen aus Nabelschnurblut plus Cetuximab bei ctDNA-positiver, okkultter Mikrometastasierung bei kolorektalem Karzinom.",
+    result:"Primäres Endpunkt (ctDNA-Negativität Tag 90 ohne radiographische Progression) nicht erreicht: 13,3% (2/15) ctDNA-negativ ohne Rezidiv; beiden Patienten blieben 6–8 Monate negativ. Insgesamt 7/15 erreichten ctDNA-Clearance mindestens einmalig, 11/15 hatten Tag-28-Reduktion. Nebenwirkungsprofil günstig (kein GVHD, nur Grad-1–2-Zytokine-Freisetzungs-Syndrom). Machbarkeit und Sicherheit demonstriert.",
+    transfer:"USA, Single-Center-Phase-1; neue Therapieansätze für MRD; Persistence-Probleme zu lösen, Zulassungsweg offen."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2483,7 +2483,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "03.12.2026";
+const NEWS_STAND = "04.12.2026";
 const NEWS = [
   {titel:"S3-Leitlinie Hautkrebsprävention aktualisiert: Fokus auf Sonnenschutz", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/s3-leitlinie-hautkrebspraevention-aktualisiert-fokus-auf-sonnenschutz/"},
   {titel:"KI-Portal zu Krebstherapien: IMMUMEDIC startet Medical Evidence AI", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/ki-portal-zu-krebstherapien-immumedic-startet-medical-evidence-ai/"},
@@ -2493,16 +2493,16 @@ const NEWS = [
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
-  {titel:"Neue Immuntherapie könnte die Behandlungsmöglichkeiten bei AL-Amyloidose erweitern", datum:"2026-12-01", url:"http://idw-online.de/de/news881805", quelle:"idw"},
-  {titel:"Herausragende Krebsforschung: Professor Jakob N. Kather erhält den „Preis der Akademie“ der BBAW", datum:"2026-11-30", url:"http://idw-online.de/de/news881772", quelle:"idw"},
+  {titel:"TRON und DFKI starten TransferLab für KI in der Krebsforschung", datum:"2026-12-03", url:"http://idw-online.de/de/news882074", quelle:"idw"},
+  {titel:"Von der Sprechstunde bis zur Krebsforschung: DGIM-Pressekonferenz zeigt, wie KI die Innere Medizin verändern wird", datum:"2026-12-03", url:"http://idw-online.de/de/news882049", quelle:"idw"},
 ];
 // === PRESSE-BLOCK-ENDE ===
 
 // Meldungen des G-BA — taeglich von scripts/newsfeed.py
 // === SELBST-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const SELBST = [
-  {titel:"Krebsfrüherkennungs-Richtlinie: Erweiterung der unteren Altersgrenze im Mammographie-Screening sowie weitere Änderungen", datum:"2026-12-02", url:"/beschluesse/8061/", quelle:"G-BA"},
   {titel:"Hautkrebs-Screening und Check-up: GBA berät über das aktuelle Früherkennungsangebot", datum:"2026-10-15", url:"/presse/pressemitteilungen-meldungen/1357/", quelle:"G-BA"},
+  {titel:"GBA: Keine belastbare Evidenz für Ausweitung der organisierten Darmkrebs-Früherkennung auf jüngere Personen mit familiärem Risiko", datum:"2026-08-20", url:"/presse/pressemitteilungen-meldungen/1349/", quelle:"G-BA"},
 ];
 // === SELBST-BLOCK-ENDE ===
 
