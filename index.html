@@ -2403,62 +2403,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "5. Dez. 2026, 05:02 Uhr";
+const SNAP_DATE = "6. Dez. 2026, 05:02 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"J Clin Oncol", year:"2026", pmid:"43138519",
-    author:"Meattini I et al.", pubdate:"04.12.2026",
+    journal:"Lancet", year:"2026", pmid:"43139048",
+    author:"Li Z et al.", pubdate:"04.12.2026",
     added:"04.12.2026",
-    title:"Bestrahlung und endokrine Therapie beim frühen Brustkrebs: Gleichzeitige Gabe ist sicher",
-    sum:"Systematische Übersichtsarbeit zur Sicherheit und optimalen Sequenzierung von Strahlentherapie und endokriner Therapie (Tamoxifen oder Aromatasehemmer) bei Hormonrezeptor-positivem frühem Brustkrebs.",
-    result:"Neuere Studien zeigen, dass Tamoxifen oder Aromatasehemmer während der postoperativen Bestrahlung keine klinisch relevanten Strahlenfolgeschäden verursachen und die Therapieergebnisse nicht verschlechtern. Historische Daten zu Fibrose unter Tamoxifen sind nicht auf moderne Strahlentherapie übertragbar. Lokale Kontrolle, krankheitsfreies Überleben und Gesamtüberleben unterschieden sich zwischen gleichzeitiger und sequenzieller Therapie nicht.",
-    transfer:"Europäische Cochrane-Leitlinienarbeit mit Beteiligung von Zentren in Deutschland, Italien, Niederlande, Belgien, Dänemark und Schweiz."
+    title:"SYS6010 verbessert progressionsfreies Überleben bei TKI-resistantem EGFR-mutierten Lungenkarzinom",
+    sum:"Randomisierte Phase-3-Studie in China verglich das Antikörper-Wirkstoff-Konjugat SYS6010 mit Chemotherapie bei Patienten mit EGFR-mutiertem Lungenkarzinom nach Versagen von EGFR-TKI-Therapie (n=399).",
+    result:"Medianes progressionsfreies Überleben mit SYS6010: 10,1 Monate versus 5,7 Monate mit Chemotherapie (Hazard Ratio 0,36, 95%-KI 0,27–0,48; p&lt;0,0001). Schwere Nebenwirkungen (Grad ≥3) traten bei 65% der SYS6010-Patienten auf (überwiegend hämatologisch) versus 34% unter Chemotherapie; kein SYS6010-bedingter Tod.",
+    transfer:"China-Studie, begrenzte direkte Übertragbarkeit auf deutsches System ohne Zulassungsstatus"
   },
   {
-    journal:"J Natl Cancer Inst", year:"2026", pmid:"43132104",
-    author:"Ish JL et al.", pubdate:"04.12.2026",
+    journal:"Lancet Oncol", year:"2026", pmid:"43139050",
+    author:"Azad AA et al.", pubdate:"04.12.2026",
+    added:"04.12.2026",
+    title:"Talazoparib plus Enzalutamid: keine klinisch relevanten Unterschiede in Lebensqualität",
+    sum:"Randomisierte Phase-3-Studie untersuchte Talazoparib plus Enzalutamid versus Placebo plus Enzalutamid bei metastasiertem kastrationsempfindlichem Prostatakarzinom mit HRR-Genmutationen (n=599); Patienten-berichtete Outcomes waren sekundäre Endpunkte (n=474 auswertbar).",
+    result:"Keine klinisch relevanten Unterschiede (5-Punkt-Schwelle) in globaler Gesundheit/Lebensqualität zwischen Gruppen außer Appetitlosigkeit (Differenz 5,2 Punkte, höher unter Talazoparib). Mediane Zeit bis Verschlechterung globale Gesundheit: 38,0 Monate (Talazoparib) versus 46,0 Monate (Placebo); Hazard Ratio 1,16 (95%-KI 0,85–1,58).",
+    transfer:"Multizentrale internationale Studie, vergleichbare Versicherungssysteme (Kanada, Spanien, Belgien vertreten)"
+  },
+  {
+    journal:"JCO Oncol Pract", year:"2026", pmid:"43138518",
+    author:"Siskin M et al.", pubdate:"04.12.2026",
+    added:"04.12.2026",
+    title:"Point-of-Care Germline-Testung erhöht Testquote bei Prostatakarzinom deutlich",
+    sum:"Pre-Post-Interventionsstudie an der NYU Langone Health evaluierte, ob Point-of-Care (POC) Germline-Genetiktestung in der onkologischen Ambulanz die Testquote bei Patienten mit Hochrisiko- oder metastasiertem Prostatakarzinom erhöht (n=347 Patienten).",
+    result:"Testquote stieg von 8,4% (9/107) vor POC-Programm auf 55% (133/240) nach Implementierung (p&lt;0,001); 102/133 neuer Tests über POC-Weg. Bei spanischsprachigen Patienten: 0% auf 64%; bei nicht-weißen Patienten: 0% auf 59%; aus äußeren NYC-Bezirken: 6,7% auf 50%.",
+    transfer:"USA-Studie, Versorgungsmodell adaptierbar für deutsche Zentren mit Testkapazitäten"
+  },
+  {
+    journal:"J Clin Oncol", year:"2026", pmid:"43131467",
+    author:"Linden HM et al.", pubdate:"03.12.2026",
     added:"03.12.2026",
-    title:"Wildfire-Rauch erhöht Brustkrebs-Risiko, besonders bei Nichtraucherinnen",
-    sum:"Prospektive US-Kohortenstudie (Sister Study) mit 48.351 Teilnehmerinnen 2003–2009, Untersuchung der Assoziation zwischen Wildfire-PM2,5-Exposition und Brustkrebs-Inzidenz über 12 Jahre Nachbeobachtung.",
-    result:"4.015 Brustkrebsfälle über Median 12 Jahre Follow-up. Wildfire-PM2,5-Exposition (3-Jahres-Mittel, Interquartilsabstand 0,24 µg/m³) war mit erhöhtem Brustkrebs-Risiko assoziiert (HR 1,03; 95%-KI 1,01–1,06). Rauchexpositionstage (21-Tage-Anstieg) zeigte stärker erhöhtes Risiko (HR 1,08; 95%-KI 1,03–1,14), besonders bei Nichtraucherinnen (HR 1,17; 95%-KI 1,09–1,26).",
-    transfer:"USA-Studienpopulation, Expositionsbefund umweltunabhängig von Gesundheitssystem, Risikobefund prinzipiell übertragbar."
+    title:"FES-PET kann Endokrin-Sensitivität nicht zuverlässig vorhersagen",
+    sum:"Prospektive multizentrische ECOG-ACRIN-Studie in USA untersuchte Östrogenrezeptor-PET vor First-Line-Endokrinotherapie beim metastasierten ER-positiven Mammakarzinom als Prädiktor für Therapieerfolg (n=105 eingeschlossen, n=98 auswertbar).",
+    result:"Mediane Spannweite der FES-Aufnahme (SUVmax) 1,2–44,7; alle 98 Patienten zeigten SUVmax≥1,5 (Schwellenwert), daher konnte negative Vorhersagekraft nicht berechnet werden. Bei 6 Monaten Progression in 14/98 (14%), über gesamte Nachbeobachtung in 63/98 (64%). FES-PET-Reproduzierbarkeit excellent (intraclass correlation coefficient 0,94).",
+    transfer:"USA-Studie, Methodik übertragbar, klinische Implementierbarkeit fraglich"
   },
   {
-    journal:"Radiother Oncol", year:"2026", pmid:"43132221",
-    author:"Brezae A et al.", pubdate:"03.12.2026",
+    journal:"ESMO Open", year:"2026", pmid:"43131871",
+    author:"Ein-Gal S et al.", pubdate:"03.12.2026",
     added:"03.12.2026",
-    title:"MRT für Tumorplanung bei Kopf-Hals-Krebs: ähnliche Genauigkeit wie CT",
-    sum:"Prospektive multizentrische Studie zum Vergleich von Planungs-MRT (T1-, T1-Gadolinium-verstärkt, T2-gewichtet) und Planungs-CT für die Zielvolumendefinition beim Kopf-Hals-Karzinom in vier europäischen Zentren.",
-    result:"Gadolinium-verstärkte T1-MRT (T1G) zeigte moderate räumliche Übereinstimmung mit CT (Dice-Koeffizient 0,730 für Volumina), T1G-Zielvolumina waren jedoch um 2,88 cm³ größer als CT-Volumen (Bias). Die Reproduzierbarkeit war für T1G gleich hoch wie für CT (Dice 0,903 bzw. 0,897). An 1,5-Tesla-Geräten war die Grenzflächengenauigkeit schlechter als an 3-Tesla-Systemen.",
-    transfer:"Vier europäische Zentren (Frankreich, Schweiz, Österreich, Slowenien), direkt auf deutsches Zentrenstandard übertragbar."
+    title:"Sequenzielle ADC-Therapie beim Mammakarzinom: Kreuzresistenz wahrscheinlich, Mechanismen unklar",
+    sum:"Narratives Review analysierte klinische und biologische Evidenz zur Sequenzierung von Antikörper-Wirkstoff-Konjugaten (ADC) beim Mammakarzinom nach Progression unter initialer ADC-Therapie (Datengrundlage: Fallserien, retrospektive Kohorten, eine prospektive Phase-II-Studie).",
+    result:"Zweite ADC zeigt attenuierte Aktivität mit niedrigeren Ansprechraten und kürzerem progressionsfreiem Überleben in mehreren Kohorten. Drei der vier zugelassenen ADCs liefern Topoisomerase-I-Inhibitor-Payloads (strukturelle Konvergenz). Sequenzielle Topoisomerase-I-ADCs assoziiert mit kürzeren PFS-Raten; Daten deuten auf klinisch relevante Kreuzresistenz hin, etablieren sie aber nicht definitiv.",
+    transfer:"International consensus review, mechanistisch begründet, direkter Bezug zu deutscher Praxis"
   },
   {
-    journal:"Eur J Cancer", year:"2026", pmid:"43131761",
-    author:"Tzoumpa S et al.", pubdate:"30.11.2026",
-    added:"03.12.2026",
-    title:"PD-1-Inhibitoren beim inoperablen Plattenepithelkarzinom: längere Remissionen als Chemotherapie",
-    sum:"Retrospektiv-prospektive französische Multicenter-Studie zu Systemtherapie-Ergebnissen bei inoperablem kutanem Plattenepithelkarzinom (aCSCC), untersucht unterschiedliche Therapieansätze und prognostische Faktoren.",
-    result:"662 Patienten, 77 % mit Kopf-Hals-Lokalisation. Ansprechrate mit anti-PD-(L)1 (n=584): 50,5 %, mit anti-EGFR/Chemotherapie (n=78): 41,0 % (p=0,209). Mediane Remissionsdauer unter PD-1-Inhibitoren länger (23 vs. 9 Monate, p=0,046). Medianes progressionsfreies Überleben 11 Monate, Gesamtüberleben 24 Monate. Performance-Status ≥2 und Immuninkompromittiertheit waren unabhängige Risikofaktoren.",
-    transfer:"Frankreich, vergleichbares Versicherungssystem, nationale Versorgungsstruktur ähnlich Deutschland."
-  },
-  {
-    journal:"Eur J Cancer", year:"2026", pmid:"43131764",
-    author:"Soltanizadeh S et al.", pubdate:"26.11.2026",
-    added:"03.12.2026",
-    title:"Blutgefäßinvasion beim frühen Zervixkarzinom: schlechtere Prognose als Lymphgefäßinvasion",
-    sum:"Register-basierte Kohortenstudie aller Patientinnen mit frühem Zervixkarzinom (FIGO 2018 IA-IIA2) in Dänemark 2005–2022, die kurativ chirurgisch behandelt wurden, zur prognostischen Bedeutung von Blutgefäß- (BVI) versus Lymphgefäßinvasion (LVI).",
-    result:"Von 2.328 Patientinnen mit bekanntem LVSI-Status hatten 1.764 keine LVSI, 76 BVI allein, 364 LVI allein und 124 kombinierte BVI/LVI. BVI war mit schlechterer krebsspezifischer Überlebensrate assoziiert als LVI (adjustiertes Modell). Jede LVSI-Form reduzierte Überleben im Vergleich zu keiner LVSI signifikant.",
-    transfer:"Dänemark, vergleichbares Gesundheitssystem, nationale Datenbankerfassung wie deutsche Krebsregister."
-  },
-  {
-    journal:"ESMO Open", year:"2026", pmid:"43126077",
-    author:"Mercinelli C et al.", pubdate:"23.10.2026",
-    added:"02.12.2026",
-    title:"Blasenerhalt beim Muskelinvasiven Blasenkrebs: komplettes Ansprechen erforderlich für gutes Überleben",
-    sum:"Post-hoc-Analyse prospektiv erfasster Daten aus drei Single-Arm-Phase-II-Studien zum Vergleich von radikaler Zystektomie (RC) versus wiederholter TUR-Blasentumor (reTURBT) nach neoadjuvanter Therapie beim muskelinvasiven Blasenkrebs.",
-    result:"279 Patienten: 213 (76,4 %) RC, 54 (19,3 %) reTURBT, 12 (4,3 %) keine Operation. Medianer Follow-up 25 Monate. Ereignisfreies Überleben und Gesamtüberleben für ypT0-Responder waren ähnlich zwischen reTURBT und RC. Patienten mit nicht-ypT0-Status nach reTURBT hatten signifikant schlechteres ereignisfreies Überleben und Gesamtüberleben als nicht-ypT0-Status nach RC (p&lt;0,001). reTURBT war assoziiert mit schlechterem Überleben in cT3-4-Gruppe (adjustierte HR 2,34; 95%-KI 1,05–5,22).",
-    transfer:"Italien, Einzelzentrumsanalyse, aussagekräftig für Zentren mit ähnlicher Expertise."
+    journal:"J Natl Cancer Inst", year:"2026", pmid:"43133601",
+    author:"Mercadante S et al.", pubdate:"03.12.2026",
+    added:"04.12.2026",
+    title:"Opioid-refraktärer Schmerz: neuer Klassifikationsrahmen unterscheidet Unterbehandlung von echter Refraktärität",
+    sum:"Scoping Review (PRISMA-ScR) identifizierte und analysierte 108 Publikationen mit 80 unterschiedlichen Definitionen refraktären Krebsschmerzes und schlug ein strukturiertes Klassifikationssystem vor.",
+    result:"80 Definitionen variierten stark in Messbarkeit: nur 30 mit messbaren Kriterien, 23 vermischten unzureichende Analgesie mit Toxizität, keine forderte Methadon, nur 3 erforderten &gt;1 Opioid. Pain Management Index zeigte ~40% der Patienten erhalten Analgetika inkonsistent mit Empfehlungen. Neuer Rahmen definiert Refraktärität nach Trials mit First-Line-Opioid, ggf. Alternative und Methadon; unterscheidet unzureichendes Ansprechen von Toxizität.",
+    transfer:"Internationale Expertise, Definitionen für deutsche Palliativstandards anwendbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2483,7 +2483,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "05.12.2026";
+const NEWS_STAND = "06.12.2026";
 const NEWS = [
   {titel:"S3-Leitlinie Hautkrebsprävention aktualisiert: Fokus auf Sonnenschutz", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/s3-leitlinie-hautkrebspraevention-aktualisiert-fokus-auf-sonnenschutz/"},
   {titel:"KI-Portal zu Krebstherapien: IMMUMEDIC startet Medical Evidence AI", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/ki-portal-zu-krebstherapien-immumedic-startet-medical-evidence-ai/"},
