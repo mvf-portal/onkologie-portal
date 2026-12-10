@@ -2403,62 +2403,71 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "9. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "10. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"JCO Oncol Pract", year:"2026", pmid:"43153583",
-    author:"Vittimberga B et al.", pubdate:"08.12.2026",
+    journal:"N Engl J Med", year:"2026", pmid:"43158512",
+    author:"Fan L et al.", pubdate:"09.12.2026",
+    added:"09.12.2026",
+    title:"Sacituzumab Tirumotecan verlängert progressionsfreies Überleben bei triple-negativem Brustkrebs",
+    sum:"Randomisierte Phase-III-Studie bei 537 Patienten mit unbehandeltem, fortgeschrittenem triple-negativem Brustkrebs in China: Sacituzumab Tirumotecan versus Chemotherapie.",
+    result:"Medianes progressionsfreies Überleben 12,1 Monate (Sacituzumab) vs. 6,0 Monate (Chemotherapie); Hazard Ratio 0,41 (95%-KI 0,32–0,52; p&lt;0,001). Nebenwirkungen Grad ≥3 bei 53,6% vs. 56,3%. Okulare Oberflächenereignisse in 31,5%, davon 1 Grad 3 (0,4%). Das Antikörper-Wirkstoff-Konjugat zeigt signifikanten klinischen Vorteil gegenüber Standardchemotherapie.",
+    transfer:"China-Studie, aber für Deutschland relevant: validierte Substanzklasse und Versorgungsfrage zu ADC-Toxizitäten"
+  },
+  {
+    journal:"Nat Med", year:"2026", pmid:"43155144",
+    author:"Bergamino Sirvén M et al.", pubdate:"09.12.2026",
     added:"08.12.2026",
-    title:"Strukturierte Kommunikation bei neu diagnostiziertem Krebs im Krankenhaus: Intervention verbessert Informationsvermittlung",
-    sum:"Interventionsstudie in einem US-Universitätskrankenhaus entwickelte und erprobte mittels Design-Thinking-Prozess eine Patienten- und Ärzte-Intervention zur Verbesserung schriftlicher und mündlicher Kommunikation bei neu diagnostiziertem Krebs bei stationierten Patienten.",
-    result:"90 Patienten erhielten personalisierte Informationsblätter; fünf von sieben Informationselementen in Entlassungsbriefen signifikant erhöht (alle p&lt;0,05), Adoption durch 44% (22/50) der Onkologen ≥1 Blatt. Implementierungsaufwand: 50 Stunden, Wartung über 6 Monate stabil (85 Patienten). Patienten berichteten höhere Zufriedenheit mit Prognoseinformationen; Hospitalists berichteten erhöhtes Selbstvertrauen in Kommunikation. Hospitalist-berichtete mündliche Kommunikation nicht signifikant verbessert.",
-    transfer:"USA (UCSF), Versorgungsmodell übertragbar auf deutsche Tumor Boards"
+    title:"Ribociclib-Endokrinotherapie ermöglicht Chemotherapieverzicht bei 51,8% der Patienten",
+    sum:"Phase-II-Studie mit 1.100 Patienten in Spanien und Frankreich: 6 Monate neoadjuvante Ribociclib-Endokrinotherapie bei klinisch hochrisiko-HR(+)/HER2(-)-Brustkrebs; Ziel: Chemotherapie-Stratifizierung nach genomischer Risk-of-Recurrence-Klassifikation.",
+    result:"Von 1.055 evaluierbaren Patienten erreichten 547 (51,8%; 95%-KI 48,8–54,8) die RoR-low-Kriterien und verzichteten prospektiv auf adjuvante Chemotherapie. Progressionen unter Neoadjuvanz: 1,9% (95%-KI 1,1–2,7). Grad-≥3-Nebenwirkungen: 57,6%, Neutropenie: 47,3%, Transaminasen-Erhöhung: 13,5%. Beide futility-Analysen für DMFS bestanden; Langzeit-DMFS noch unreif. Genomische Profiling genutzt zur prospektiven Chemotherapie-Deintensivierung.",
+    transfer:"Spanien/Frankreich, europäische Sozialversicherung: direkt übertragbar für deutsche Zertrifizierungsanforderungen und AMNOG-Bewertung"
   },
   {
-    journal:"ESMO Open", year:"2026", pmid:"43149491",
-    author:"Debets P et al.", pubdate:"07.12.2026",
-    added:"07.12.2026",
-    title:"BRCA1-ähnliche Klassifizierung prognostiziert Ansprechen auf Taxan-Chemotherapie bei frühem triple-negativem Brustkrebs nicht",
-    sum:"Sekundäranalyse der WSG-ADAPT-TN-Studie prüfte, ob die Homologous-Recombination-Deficiency-Klassifizierung (BRCA1-like) bei frühem triple-negativem Brustkrebs unter de-eskalierter, anthrazyklinfreier Taxan-Chemotherapie den Therapieansprechen oder das ereignisfreie Überleben vorhersagt.",
-    result:"BRCA1-like-Status war nicht assoziiert mit pathologischer kompletter Remission (p=0,69) oder mit ereignisfreiem Überleben über 5 Jahre in der Gesamtgruppe. Nur Patienten mit somatischen BRCA1/2-Mutationen zeigten höhere Ansprechrate (p=0,04). Stage-I-Patienten mit BRCA1-like-negativem Status hatten exzellente 5-Jahres-EFS von 100% versus 80,8% (p=0,037). HRD-Status allein und kombiniert mit stromalen tumorinfilitrierenden Lymphozyten sagte weder pCR noch EFS vorher.",
-    transfer:"Deutsche/niederländische Multicenter-Studie, direkter Bezug zu Zentrumsversorgung"
+    journal:"J Clin Oncol", year:"2026", pmid:"43158273",
+    author:"Marhold M et al.", pubdate:"09.12.2026",
+    added:"09.12.2026",
+    title:"Trastuzumab Deruxtecan wirksam bei HER2-niedrig Hirnmetastasen",
+    sum:"Multizentrische Phase-II-Studie TUXEDO-4 (Europa) mit 28 Patienten mit HER2-niedrig Brustkrebs und aktiven Hirnmetastasen: Trastuzumab Deruxtecan 5,4 mg/kg i.v. alle 3 Wochen.",
+    result:"Primärer Endpunkt intrakranielle Ansprechrate nach RANO-BM erreicht: 11/28 (39,3%; liegt über Schwelle 29,6%). Bei luminalen Tumoren 42,1%, bei triple-negativ 33,3%. Medianes Follow-up 10,8 Monate. Neurologische Symptome und Lebensqualität stabil oder verbessert. Keine neuen Sicherheitssignale. Zwei Triple-negativ-Responder hatten vorherig Sacituzumab erhallen; Responderaten deuten auf Aktivität jenseits TROP2-gerichteter ADCs.",
+    transfer:"Europäische multizentrische Studie mit österreichischen, portugiesischen, spanischen Zentren; deutsche Beteiligung: übertragbar"
   },
   {
-    journal:"ESMO Open", year:"2026", pmid:"43148482",
-    author:"Colombo N et al.", pubdate:"07.12.2026",
-    added:"07.12.2026",
-    title:"Olaparib plus Bevacizumab verlängert Überleben bei HRD-positivem Ovarialkarzinom unabhängig von Operationszeitpunkt",
-    sum:"Subgruppenanalyse der PAOLA-1-Studie untersuchte Progressionsfreies Überleben und Gesamtüberleben von Olaparib plus Bevacizumab als Erhaltungstherapie bei fortgeschrittenem Ovarialkarzinom nach Chemotherapie, stratifiziert nach operativem Timing, Residualstatus und FIGO-Stadium.",
-    result:"Bei HRD-positiven Tumoren war Olaparib plus Bevacizumab (n=255) versus Placebo plus Bevacizumab (n=132) überlegen: 5-Jahres-PFS nach kompletter Resektion 71,4% vs. 26,5% (HR 0,26), bei Residualstatus 38,6% vs. 17,2% (HR 0,43), Stadium III: 51,5% vs. 23,3% (HR 0,43), Stadium IV: 33,0% vs. 10,4% (HR 0,35). Für OS zeigten sich HRs von 0,48 (komplett reseziert) bis 0,69 (Stadium IV). Vorteil konsistent über alle Subgruppen.",
-    transfer:"Europäische Multicenterstudie (Frankreich, Deutschland, Italien, Österreich), Zulassung in Deutschland/EU verfügbar"
+    journal:"JCO Oncol Pract", year:"2026", pmid:"43159632",
+    author:"Rocque GB et al.", pubdate:"09.12.2026",
+    added:"09.12.2026",
+    title:"Navigations-Abrechnungscodes in USA: 12% Konversionsrate, 38% Ablehnungsquote bei Versicherern",
+    sum:"Mixed-Methods-Studie in einem US-amerikanischen Krebszentrum: Reale Implementierung der 2024 Principal Illness Navigation (PIN) Abrechnungscodes (G0023, G0024) der Centers for Medicare and Medicaid Services zur Vergütung von Patienten-Navigationsdiensten bei 7.292 Patienten.",
+    result:"Von 7.292 Patienten mit Navigation: 67% (n=4.874) gaben Einwilligung und dokumentierte Zeit; nur 12% (n=563) der Einwilligten hatten ausreichend Zeit für initiale PIN-Anforderung (G0023). Von G0023-Anforderungen: 36% hatten zusätzliche 30 Minuten Navigation in demselben Monat (G0024). Gesamtertrag von Versichererzahlungen: 26.291 US-Dollar (n=500 Ansprüche). 38% (n=302) der eingereichten PIN-Ansprüche wurden abgelehnt oder sind anhängig, Ablehnungsraten unterscheiden sich nach Versicherer. Trotz wahrgenommener Notwendigkeit der Navigation befürchteten Interviewte (n=25), dass Patienteneigenanteile Annahme abschrecken würden. Hindernisse: separate Einwilligung, Dokumentationsverzögerung, Technologie-Schwachstellen, Versicherungs-Coverage-Lücken.",
+    transfer:"USA-System (CMS), grundlegend anderer Finanzierung; nur Governance-Lerneffekt für deutsches Versorgungsmanagement relevant"
   },
   {
-    journal:"Oncologist", year:"2026", pmid:"43150569",
-    author:"Abreu de Góes V et al.", pubdate:"07.12.2026",
+    journal:"Lancet Oncol", year:"2026", pmid:"43154167",
+    author:"Di Federico A et al.", pubdate:"08.12.2026",
     added:"08.12.2026",
-    title:"PARP-Hemmer beim mCRPC: BRCA-Mutationen entscheidend, nicht Vortherapie-Sequenz",
-    sum:"Retrospektive Multicenter-Kohortenstudie von 129 mCRPC-Patienten, behandelt mit PARP-Hemmern zwischen 2013 und 2024, untersuchte, ob die Reihenfolge vorangegangener Therapien (Chemotherapie, 177Lu-PSMA-617) mit PARP-Inhibitor-Ergebnis assoziiert ist.",
-    result:"Mediane Time-to-Treatment-Failure auf PARP-Hemmer: 26,6 Wochen (95% CI 19,0-32,1) versus 17,7 Wochen bei Vortherapie (p=0,148). PSA50-Ansprechen in 32,6% der Patienten, davon 50,7% mit BRCA-Alterationen versus 13,1% mit Non-BRCA-Mutationen. BRCA-Status unabhängig assoziiert mit längerer TTF (HR 0,32, p&lt;0,01) und OS (HR 0,45, p=0,016). Reihenfolge Chemotherapie oder 177Lu-PSMA-617 nicht mit Outcomes assoziiert.",
-    transfer:"USA (City of Hope), Effektivität BRCA-unabhängig von Ressourcenlage"
+    title:"Immuntherapie plus Chemotherapie überlegen bei PD-L1-niedrig-positivem NSCLC",
+    sum:"Systematische Übersichtsarbeit mit Metaanalyse von 16 randomisierten Phase-III-Studien (3.975 Patienten) mit PD-L1-TPS 1–49%: Vergleich PD-L1/PD-1-Inhibitor ± Chemotherapie vs. Chemotherapie allein.",
+    result:"Kombinationstherapie (n=932): medianes Gesamtüberleben 21,6 Monate; Monotherapie (n=977): 13,1 Monate; Chemotherapie (n=1.795): 14,9 Monate. Hazard Ratio Kombination vs. Mono 0,67 (95%-KI 0,61–0,74; p&lt;0,0001). 5-Jahres-Gesamtüberleben Kombination 22,5% vs. Mono 11,7%. Medianes progressionsfreies Überleben 8,8 vs. 4,2 Monate (HR 0,57; p&lt;0,0001). Durable Langzeiteffekt der Kombinationstherapie belegt.",
+    transfer:"Internationale Daten, direkt übertragbar: relevant für deutsche Leitliniendiskussionen zu PD-L1-Schwellenwerten"
   },
   {
-    journal:"ESMO Open", year:"2026", pmid:"43149490",
-    author:"Oki E et al.", pubdate:"07.12.2026",
-    added:"07.12.2026",
-    title:"HER2-Amplifikation prognostiziert Versagen von Anti-EGFR-Therapie beim RAS-WT-mCRC nicht",
-    sum:"Biomarker-Subgruppenanalyse der PARADIGM-Phase-III-Studie verglich Gesamtüberleben von Panitumumab versus Bevacizumab plus Chemotherapie bei RAS-WT-mCRC stratifiziert nach HER2-Amplifikationsstatus und anderen molekularen Alterationen.",
-    result:"Unter 733 Patienten waren 32 (4%) HER2-amplifikationspositiv. HER2-amp-positive Patienten: unter Panitumumab OS 23,0 Monate versus 36,3 Monate HER2-amp-negativ (HR 1,57, 95% CI 0,96-2,57); unter Bevacizumab: 26,7 versus 31,6 Monate (HR 1,41). In linksseitigen Tumoren ohne genetische Alterationen OS 41,7 Monate (Panitumumab) versus 35,1 (Bevacizumab) (HR 0,78). HER2-amp negativ prognostisch ungünstig, aber nicht prädiktiv für Anti-EGFR-Vorteil. Drei-Marker-Panel (RAS/BRAF/MSI) vergleichbar mit Vier-Marker-Panel einschließlich HER2.",
-    transfer:"Internationale Studie (Japan), gültig für deutsche Leitlinie-Perspektive"
+    journal:"ESMO Open", year:"2026", pmid:"43153741",
+    author:"Bergamo F et al.", pubdate:"08.12.2026",
+    added:"08.12.2026",
+    title:"Liquid-Biopsy zeigt RAS/RTK-Mutationen als Resistance-Treiber gegen anti-BRAF bei Kolorektalkrebs",
+    sum:"Prospektive Translationsstudie URBAN bei 94 Patienten mit BRAF-V600E-mutantem mCRC: Longitudinale zirkulierende Tumor-DNA (ctDNA)-Analyse mittels Next-Generation-Sequencing (77-Gene-Panel) zur Resistenz-Charakterisierung gegen anti-BRAF-Kombinationstherapien.",
+    result:"Resistance wurde überwiegend durch RAS/RTK-Pathway-Mutationen/-Amplifikationen getrieben. Responder (PFS ≥4 Monate) zeigten häufiger Gain dieser Alterationen (sekundäre Resistenz); Nonresponder zeigten stabile Genomprofile (primäre Resistenz). Baseline BRESSING-Panel (KRAS, NRAS, MET, EGFR, PIK3CA, AKT1) positiv in 18%: kürzere PFS (HR 2,40; p=0,002), effect begrenzt auf Rechtsseitentumoren (HR 3,67; p&lt;0,001). Baseline BRAF-VAF &gt;1,72% assoziiert mit kürzerer PFS (4,1 vs. 8,3 Monate; HR 2,86; p&lt;0,001) und OS (HR 1,88; p=0,005). Longitudinale ctDNA: pulsatile Dynamik resistenter Klone mit Expansion bei Progress, rascher Abfall nach Therapiestop.",
+    transfer:"Italien, Versorgungsdaten prospektiv erhoben: Liquid-Biopsy-Standards direkt auf deutsches System übertragbar"
   },
   {
-    journal:"Int J Radiat Oncol Biol Phys", year:"2026", pmid:"43148635",
-    author:"Wang J et al.", pubdate:"07.12.2026",
-    added:"07.12.2026",
-    title:"Brachytherapie beim Zervixkarzinom: Höchster Nutzen bei größten Tumoren, aber häufigste Auslassung",
-    sum:"Analyse von 8.578 Zervixkarzinom-Patienten aus dem SEER-Register (2004–2022), die externe Bestrahlung und Chemotherapie erhielten, untersuchte tumorgrößenabhängig Gesamtüberleben mit versus ohne Brachytherapie mittels inverser Wahrscheinlichkeitsgewichtung.",
-    result:"Brachytherapie mit besserem OS in allen Größen; größter absoluter 5-Jahres-Vorteil bei Tumoren ≥8 cm: +19,6% (HR 0,55, 95% CI 0,47–0,65), &lt;4 cm: +14,2% (HR 0,65), 4–&lt;8 cm: +11,5% (HR 0,70). Paradox: Bei Tumoren ≥4 cm stieg der OS-Vorteil mit Größe (von +11,6% auf +26,5% bei ≥10 cm), doch Brachytherapie-Auslassungsrate kletterte von 35% auf 49%. Interaktions-p=0,005.",
-    transfer:"USA (SEER), Versorgungslücken übertragbar auf Deutschland"
+    journal:"Eur J Cancer", year:"2026", pmid:"43153911",
+    author:"Yamaguchi T et al.", pubdate:"03.12.2026",
+    added:"08.12.2026",
+    title:"Erhöhte Dosis-Intensität adjuvanter Fluoropyrimidine verbessert Überleben bei Stadium-III-Kolorektalkrebs",
+    sum:"Gepoolte Analyse von 4 japanischen randomisierten Phase-III-Studien mit 2.892 Patienten in Stadium III (1.798 Niedrig-, 1.094 Hochrisiko): Einfluss der relativen Dosisintensität (RDI) auf krankheitsfreies und Gesamtüberleben nach adjuvanter Fluoropyrimidin-Monotherapie.",
+    result:"Hochrisiko-Gruppe (pT4 und/oder N2): RDI ≥70% assoziiert mit besserer 3-Jahres-RFS (72,2% vs. 63,5%; HR 0,66; 95%-KI 0,51–0,85). Für Gesamtüberleben: RDI ≥65% assoziiert mit besserer 5-Jahres-OS (85,6% vs. 76,2%; HR 0,68; 95%-KI 0,49–0,94). Niedrig-Risiko-Gruppe: kein signifikanter RDI-Schwellenwert identifiziert, aber Trend zu RDI ≥70% für OS (95,6% vs. 90,9%; HR 0,69). Reduzierte Dosisintensität mit schlechteren Outcomes korreliert.",
+    transfer:"Japan Clinical Oncology Group; deutsche Datenqualität ähnlich: Erkenntnisse auf deutsches Versorgungssystem übertragbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2483,7 +2492,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "09.12.2026";
+const NEWS_STAND = "10.12.2026";
 const NEWS = [
   {titel:"Neuer Präsident der Deutschen Krebsgesellschaft: Ullrich Graeven gewählt", datum:"2026-12-07", url:"https://www.monitor-versorgungsforschung.de/news/neuer-praesident-der-deutschen-krebsgesellschaft-ullrich-graeven-gewaehlt/"},
   {titel:"KI-Portal zu Krebstherapien: IMMUMEDIC startet Medical Evidence AI", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/ki-portal-zu-krebstherapien-immumedic-startet-medical-evidence-ai/"},
@@ -2493,8 +2502,8 @@ const NEWS = [
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
+  {titel:"Krebs und Vitamin-D: Bessere Überlebenschancen bei ausreichender Versorgung", datum:"2026-12-09", url:"http://idw-online.de/de/news882329", quelle:"idw"},
   {titel:"Gebärmutterhalskrebs verhindern: Warum sich HPV-Selbsttests in Ostafrika langfristig lohnen können", datum:"2026-12-08", url:"http://idw-online.de/de/news882233", quelle:"idw"},
-  {titel:"Zwei Schutzmechanismen von Krebszellen hängen von einem Enzym ab", datum:"2026-12-08", url:"http://idw-online.de/de/news882227", quelle:"idw"},
 ];
 // === PRESSE-BLOCK-ENDE ===
 
