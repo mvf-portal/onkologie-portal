@@ -2403,96 +2403,87 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "10. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "11. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"N Engl J Med", year:"2026", pmid:"43158512",
-    author:"Fan L et al.", pubdate:"09.12.2026",
+    journal:"J Clin Oncol", year:"2026", pmid:"43164535",
+    author:"Shigematsu H et al.", pubdate:"10.12.2026",
+    added:"10.12.2026",
+    title:"Verzicht auf Chirurgie bei HER2-positivem Brustkrebs mit klinischer kompletter Remission nach Systemtherapie",
+    sum:"Einarmige Bestätigungsstudie (JCOG1806) mit 353 registrierten Patienten mit frühem HER2-positivem Brustkrebs (cT1-2N0), bei denen nach neoadjuvanter Chemotherapie plus Anti-HER2-Therapie eine protokolldefinierte klinische komplette Remission erreicht wurde; Brust- und Achselchirurgie wurde omittiert.",
+    result:"342 Patienten waren eligible, 195 erreichten protokolldefinierte klinische komplette Remission. Bei medianer Nachbeobachtung von 4,3 Jahren: 3-Jahres-Fernmetastasen-freies Überleben 98,5% (95%-KI 95,3–99,5), überschreitet vordefinierte Schwelle von 93,0%. 3-Jahres-Gesamtüberleben 99,0% (95%-KI 96,0–99,7). Lokoregionales Rezidiv bei 5 Patienten (3-Jahres-Inzidenz 1,5%, 95%-KI 0,4–4,1). Keine neuen Sicherheitssignale. Der Verzicht auf Chirurgie erfüllte die Effizienzkriterien und ist eine behandlungsoptionale für HER2-positive Frühtumoren.",
+    transfer:"Japanische Studie, aber internationale Relevanz für vergleichbare Versorgungssysteme mit verfügbarem Zugang zu multimodalen Therapien."
+  },
+  {
+    journal:"Lancet Oncol", year:"2026", pmid:"43160232",
+    author:"Galsky MD et al.", pubdate:"09.12.2026",
     added:"09.12.2026",
-    title:"Sacituzumab Tirumotecan verlängert progressionsfreies Überleben bei triple-negativem Brustkrebs",
-    sum:"Randomisierte Phase-III-Studie bei 537 Patienten mit unbehandeltem, fortgeschrittenem triple-negativem Brustkrebs in China: Sacituzumab Tirumotecan versus Chemotherapie.",
-    result:"Medianes progressionsfreies Überleben 12,1 Monate (Sacituzumab) vs. 6,0 Monate (Chemotherapie); Hazard Ratio 0,41 (95%-KI 0,32–0,52; p&lt;0,001). Nebenwirkungen Grad ≥3 bei 53,6% vs. 56,3%. Okulare Oberflächenereignisse in 31,5%, davon 1 Grad 3 (0,4%). Das Antikörper-Wirkstoff-Konjugat zeigt signifikanten klinischen Vorteil gegenüber Standardchemotherapie.",
-    transfer:"China-Studie, aber für Deutschland relevant: validierte Substanzklasse und Versorgungsfrage zu ADC-Toxizitäten"
+    title:"Nivolumab plus Ipilimumab vs. Chemotherapie beim Urothel­karzinom: Primäre Endpunkte verfehlt",
+    sum:"Randomisierte Phase-3-Studie mit 706 Patienten mit inoperablem oder metastasiertem Urothel­karzinom, die Nivolumab plus Ipilimumab gegen platinbasierte Chemotherapie als Erstlinientherapie verglich.",
+    result:"Bei zisplatin-ineligiblen Patienten medianes Gesamtüberleben 19,1 vs. 13,2 Monate (HR 0,79, 95%-KI 0,61–1,01, p=0,025), verfehlt den vordefinierten p-Wert-Grenzwert von 0,017. Bei PD-L1 ≥1% medianes Gesamtüberleben 17,2 vs. 15,2 Monate (HR 0,87, p=0,36). Grad ≥3 unerwünschte Ereignisse: 48% vs. 70%. Die primären Endpunkte wurden nicht erreicht; die Kombination wird nicht für die Erstlinientherapie empfohlen.",
+    transfer:"Internationale Studie, europäische Zentren beteiligt, aber US-amerikanische Finanzierung – nur Sicherheitsergebnisse übertragbar."
   },
   {
-    journal:"Nat Med", year:"2026", pmid:"43155144",
-    author:"Bergamino Sirvén M et al.", pubdate:"09.12.2026",
-    added:"08.12.2026",
-    title:"Ribociclib-Endokrinotherapie ermöglicht Chemotherapieverzicht bei 51,8% der Patienten",
-    sum:"Phase-II-Studie mit 1.100 Patienten in Spanien und Frankreich: 6 Monate neoadjuvante Ribociclib-Endokrinotherapie bei klinisch hochrisiko-HR(+)/HER2(-)-Brustkrebs; Ziel: Chemotherapie-Stratifizierung nach genomischer Risk-of-Recurrence-Klassifikation.",
-    result:"Von 1.055 evaluierbaren Patienten erreichten 547 (51,8%; 95%-KI 48,8–54,8) die RoR-low-Kriterien und verzichteten prospektiv auf adjuvante Chemotherapie. Progressionen unter Neoadjuvanz: 1,9% (95%-KI 1,1–2,7). Grad-≥3-Nebenwirkungen: 57,6%, Neutropenie: 47,3%, Transaminasen-Erhöhung: 13,5%. Beide futility-Analysen für DMFS bestanden; Langzeit-DMFS noch unreif. Genomische Profiling genutzt zur prospektiven Chemotherapie-Deintensivierung.",
-    transfer:"Spanien/Frankreich, europäische Sozialversicherung: direkt übertragbar für deutsche Zertrifizierungsanforderungen und AMNOG-Bewertung"
-  },
-  {
-    journal:"J Clin Oncol", year:"2026", pmid:"43158273",
-    author:"Marhold M et al.", pubdate:"09.12.2026",
+    journal:"J Clin Oncol", year:"2026", pmid:"43159681",
+    author:"Shariat SF et al.", pubdate:"09.12.2026",
     added:"09.12.2026",
-    title:"Trastuzumab Deruxtecan wirksam bei HER2-niedrig Hirnmetastasen",
-    sum:"Multizentrische Phase-II-Studie TUXEDO-4 (Europa) mit 28 Patienten mit HER2-niedrig Brustkrebs und aktiven Hirnmetastasen: Trastuzumab Deruxtecan 5,4 mg/kg i.v. alle 3 Wochen.",
-    result:"Primärer Endpunkt intrakranielle Ansprechrate nach RANO-BM erreicht: 11/28 (39,3%; liegt über Schwelle 29,6%). Bei luminalen Tumoren 42,1%, bei triple-negativ 33,3%. Medianes Follow-up 10,8 Monate. Neurologische Symptome und Lebensqualität stabil oder verbessert. Keine neuen Sicherheitssignale. Zwei Triple-negativ-Responder hatten vorherig Sacituzumab erhallen; Responderaten deuten auf Aktivität jenseits TROP2-gerichteter ADCs.",
-    transfer:"Europäische multizentrische Studie mit österreichischen, portugiesischen, spanischen Zentren; deutsche Beteiligung: übertragbar"
+    title:"Gem-iDRS plus Cetrelimab scheitert gegen Trimodaltherapie beim muskelinvasiven Blasenkarzinom",
+    sum:"Phase-3-Studie mit 450 randomisierten Patienten mit muskelinvasivem Blasenkarzinom (cT2-T4a N0M0), die eine blasenerhaltende Therapie mit Gem-iDRS plus Cetrelimab gegen standardmäßige Trimodaltherapie (Chemoradiotherapie) verglich.",
+    result:"In der Futilitätsanalyse (Juni 2024, 300 Patienten zur Woche-18-ORR-Bewertung): Woche-18-ORR 70,3% vs. 77,6%, komplette Remission 61,5% vs. 71,4%. Hazard Ratio für bladder-intact event-free survival 1,76 (95%-KI 1,11–2,77), favoring die Trimodaltherapie-Gruppe. Grad ≥3 unerwünschte Ereignisse 26,8% vs. 32,0%. Die Futilitätskriterien wurden nicht erfüllt; der Versuch wurde gestoppt.",
+    transfer:"Internationale Studie mit europäischen und anderen Zentren, aber praktische Übertragbarkeit begrenzt durch spezialisierte Technologie."
   },
   {
-    journal:"JCO Oncol Pract", year:"2026", pmid:"43159632",
-    author:"Rocque GB et al.", pubdate:"09.12.2026",
+    journal:"Ann Oncol", year:"2026", pmid:"43160379",
+    author:"Sartor O et al.", pubdate:"09.12.2026",
     added:"09.12.2026",
-    title:"Navigations-Abrechnungscodes in USA: 12% Konversionsrate, 38% Ablehnungsquote bei Versicherern",
-    sum:"Mixed-Methods-Studie in einem US-amerikanischen Krebszentrum: Reale Implementierung der 2024 Principal Illness Navigation (PIN) Abrechnungscodes (G0023, G0024) der Centers for Medicare and Medicaid Services zur Vergütung von Patienten-Navigationsdiensten bei 7.292 Patienten.",
-    result:"Von 7.292 Patienten mit Navigation: 67% (n=4.874) gaben Einwilligung und dokumentierte Zeit; nur 12% (n=563) der Einwilligten hatten ausreichend Zeit für initiale PIN-Anforderung (G0023). Von G0023-Anforderungen: 36% hatten zusätzliche 30 Minuten Navigation in demselben Monat (G0024). Gesamtertrag von Versichererzahlungen: 26.291 US-Dollar (n=500 Ansprüche). 38% (n=302) der eingereichten PIN-Ansprüche wurden abgelehnt oder sind anhängig, Ablehnungsraten unterscheiden sich nach Versicherer. Trotz wahrgenommener Notwendigkeit der Navigation befürchteten Interviewte (n=25), dass Patienteneigenanteile Annahme abschrecken würden. Hindernisse: separate Einwilligung, Dokumentationsverzögerung, Technologie-Schwachstellen, Versicherungs-Coverage-Lücken.",
-    transfer:"USA-System (CMS), grundlegend anderer Finanzierung; nur Governance-Lerneffekt für deutsches Versorgungsmanagement relevant"
+    title:"177Lu-PNT2002 verlängert progressionsfreies Überleben vs. ARPI-Wechsel beim kastrationsresistenten Prostatakarzinom",
+    sum:"Internationale Phase-3-Studie SPLASH mit 276 Patienten randomisiert zu 177Lu-PNT2002 (PSMA-gerichtete Radioligandentherapie) oder ARPI-Wechsel (Enzalutamid/Abirateron) bei Patienten mit PSMA-PET-positivem, chemotherapienaivem, metastasiertem androgenresistenten Prostatakarzinom nach Progress auf vorangegangenem ARPI.",
+    result:"177Lu-PNT2002 signifikant verbessert radiographisches progressionsfreies Überleben vs. ARPI-Wechsel (HR 0,71, 95%-KI 0,55–0,92, p=0,0088): medianes PFS 9,5 Monate (95%-KI 7,4–10,0) vs. 6,0 Monate (95%-KI 4,7–7,9). Gesamtüberleben nicht unterschiedlich (HR 1,17, 95%-KI 0,88–1,54, p=0,273). Objektive Ansprechrate 32% vs. 8%. PSA50-Ansprechrate 30,1% vs. 12,5%. 177Lu-PNT2002 verbunden mit weniger Grad ≥3 Nebenwirkungen (30,5% vs. 40,0%). Zeit bis zur Verschlechterung der Lebensqualität günstiger mit 177Lu-PNT2002 (HR 0,59, 95%-KI 0,44–0,80).",
+    transfer:"Internationale Studie, teilweise europäische Zentren; PSMA-Radioligandentherapie in Deutschland verfügbar und zunehmend in Leitlinien verankert."
   },
   {
-    journal:"Lancet Oncol", year:"2026", pmid:"43154167",
-    author:"Di Federico A et al.", pubdate:"08.12.2026",
-    added:"08.12.2026",
-    title:"Immuntherapie plus Chemotherapie überlegen bei PD-L1-niedrig-positivem NSCLC",
-    sum:"Systematische Übersichtsarbeit mit Metaanalyse von 16 randomisierten Phase-III-Studien (3.975 Patienten) mit PD-L1-TPS 1–49%: Vergleich PD-L1/PD-1-Inhibitor ± Chemotherapie vs. Chemotherapie allein.",
-    result:"Kombinationstherapie (n=932): medianes Gesamtüberleben 21,6 Monate; Monotherapie (n=977): 13,1 Monate; Chemotherapie (n=1.795): 14,9 Monate. Hazard Ratio Kombination vs. Mono 0,67 (95%-KI 0,61–0,74; p&lt;0,0001). 5-Jahres-Gesamtüberleben Kombination 22,5% vs. Mono 11,7%. Medianes progressionsfreies Überleben 8,8 vs. 4,2 Monate (HR 0,57; p&lt;0,0001). Durable Langzeiteffekt der Kombinationstherapie belegt.",
-    transfer:"Internationale Daten, direkt übertragbar: relevant für deutsche Leitliniendiskussionen zu PD-L1-Schwellenwerten"
+    journal:"Eur J Cancer", year:"2026", pmid:"43160131",
+    author:"Martin D et al.", pubdate:"04.12.2026",
+    added:"09.12.2026",
+    title:"Nomogramm zur Vorhersage des Therapieversagens beim Analkarzinom nach Chemoradio­therapie",
+    sum:"Multizentrische Studie des deutschen DKTK-ROG mit 683 Patienten, um ein Nomogramm zur individuellen Vorhersage der Freiheit von Therapieversagen nach definitiver Chemoradiotherapie beim Plattenepithelkarzinom des Anus zu entwickeln.",
+    result:"Medianes Follow-up 56,5 Monate. 3-Jahres-Freiheit von Therapieversagen: 89,5% (cT1-2N0), 75,9% (cT1-2N+), 71,2% (cT3-4N0/+). In multivariater Analyse: fortgeschrittene T-Kategorie, Lymphknotenbefall, G3 und männliches Geschlecht unabhängig mit schlechterer Freiheit von Therapieversagen assoziiert. Nomogramm-C-Index 0,71. Das Nomogramm ermöglicht individualisierte Risikostratifizierung für adaptive Therapieplanung.",
+    transfer:"Deutsche Daten, DKTK-Zentren, direkt auf deutsches Versorgungssystem übertragbar."
   },
   {
-    journal:"ESMO Open", year:"2026", pmid:"43153741",
-    author:"Bergamo F et al.", pubdate:"08.12.2026",
-    added:"08.12.2026",
-    title:"Liquid-Biopsy zeigt RAS/RTK-Mutationen als Resistance-Treiber gegen anti-BRAF bei Kolorektalkrebs",
-    sum:"Prospektive Translationsstudie URBAN bei 94 Patienten mit BRAF-V600E-mutantem mCRC: Longitudinale zirkulierende Tumor-DNA (ctDNA)-Analyse mittels Next-Generation-Sequencing (77-Gene-Panel) zur Resistenz-Charakterisierung gegen anti-BRAF-Kombinationstherapien.",
-    result:"Resistance wurde überwiegend durch RAS/RTK-Pathway-Mutationen/-Amplifikationen getrieben. Responder (PFS ≥4 Monate) zeigten häufiger Gain dieser Alterationen (sekundäre Resistenz); Nonresponder zeigten stabile Genomprofile (primäre Resistenz). Baseline BRESSING-Panel (KRAS, NRAS, MET, EGFR, PIK3CA, AKT1) positiv in 18%: kürzere PFS (HR 2,40; p=0,002), effect begrenzt auf Rechtsseitentumoren (HR 3,67; p&lt;0,001). Baseline BRAF-VAF &gt;1,72% assoziiert mit kürzerer PFS (4,1 vs. 8,3 Monate; HR 2,86; p&lt;0,001) und OS (HR 1,88; p=0,005). Longitudinale ctDNA: pulsatile Dynamik resistenter Klone mit Expansion bei Progress, rascher Abfall nach Therapiestop.",
-    transfer:"Italien, Versorgungsdaten prospektiv erhoben: Liquid-Biopsy-Standards direkt auf deutsches System übertragbar"
-  },
-  {
-    journal:"Eur J Cancer", year:"2026", pmid:"43153911",
-    author:"Yamaguchi T et al.", pubdate:"03.12.2026",
-    added:"08.12.2026",
-    title:"Erhöhte Dosis-Intensität adjuvanter Fluoropyrimidine verbessert Überleben bei Stadium-III-Kolorektalkrebs",
-    sum:"Gepoolte Analyse von 4 japanischen randomisierten Phase-III-Studien mit 2.892 Patienten in Stadium III (1.798 Niedrig-, 1.094 Hochrisiko): Einfluss der relativen Dosisintensität (RDI) auf krankheitsfreies und Gesamtüberleben nach adjuvanter Fluoropyrimidin-Monotherapie.",
-    result:"Hochrisiko-Gruppe (pT4 und/oder N2): RDI ≥70% assoziiert mit besserer 3-Jahres-RFS (72,2% vs. 63,5%; HR 0,66; 95%-KI 0,51–0,85). Für Gesamtüberleben: RDI ≥65% assoziiert mit besserer 5-Jahres-OS (85,6% vs. 76,2%; HR 0,68; 95%-KI 0,49–0,94). Niedrig-Risiko-Gruppe: kein signifikanter RDI-Schwellenwert identifiziert, aber Trend zu RDI ≥70% für OS (95,6% vs. 90,9%; HR 0,69). Reduzierte Dosisintensität mit schlechteren Outcomes korreliert.",
-    transfer:"Japan Clinical Oncology Group; deutsche Datenqualität ähnlich: Erkenntnisse auf deutsches Versorgungssystem übertragbar"
+    journal:"Eur J Cancer", year:"2026", pmid:"43160132",
+    author:"Piovesan T et al.", pubdate:"03.12.2026",
+    added:"09.12.2026",
+    title:"Polygenetische Scores verbessern Risikostratifizierung für Schilddrüsenkrebs bei Überlebenden von Kinderkrebserkrankungen",
+    sum:"Kohortenstudie mit 2.590 Überlebenden von Kinderkrebserkrankungen aus der GenEFCCSS-Kohorte zur Untersuchung, ob polygenetische Scores (PGS) die Risikostratifizierung für Sekundärkrebse der Schilddrüse über behandlungsbedingte Faktoren hinaus verbessern.",
+    result:"Während einer Median-Nachbeobachtung von 38,1 Jahren traten 98 Sekundärkrebse der Schilddrüse auf. Alle vier PGS zeigten konsistent positive Effekt­schätzungen. Multi-ancestry-PGS (White, 2026) stärkste Assoziation (subdistribution HR 1,33, 95%-KI 1,09–1,63, p=0,006). Bei Überlebenden ohne hochdosierte Hypophysen-Bestrahlung (≥10 Gy) war die Assoziation stärker. Bei intermediärem Strahlenrisiko (Schilddrüsendosis 1–10 oder &gt;20 Gy) stieg die 30-Jahres-Inzidenz von 4,9% (niedrige PGS-Tertile) auf 10,3% (höchste Tertile). PGS erfassen ererbte Anfälligkeit unabhängig von Behandlung und könnten individualisierte Nachsorgestrategien verbessern.",
+    transfer:"Europäische Studie (Gustave Roussy, französisch-deutsches Netzwerk), direkt auf Langzeit-Nachsorgestrukturen in Deutschland übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "07.12.2026";
+const RADAR_STAND = "10.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#onkologie";
 const RADAR_EIGENES = 12;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31", "2027-01-07", "2027-05-07", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-11", "2027-01-07", "2027-01-07"], [], [], [], [], ["2026-12-14", "2027-01-07"], ["2027-01-26"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-07", "2027-01-07", "2027-02-09"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-11", "2027-01-20", "2027-01-08", "2027-01-08", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "09.12.2026";
+const ZUL_STAND = "10.12.2026";
 const ZUL_EIGENE = 39;
-const ZUL_GUTACHTEN = 6;
-const ZUL_ZULASSUNG = 8;
+const ZUL_GUTACHTEN = 5;
+const ZUL_ZULASSUNG = 9;
 const ZUL_FDA = 11;
 const ZUL_DIGA = 0;
 // === ZULASSUNG-BLOCK-ENDE ===
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "10.12.2026";
+const NEWS_STAND = "11.12.2026";
 const NEWS = [
   {titel:"Neuer Präsident der Deutschen Krebsgesellschaft: Ullrich Graeven gewählt", datum:"2026-12-07", url:"https://www.monitor-versorgungsforschung.de/news/neuer-praesident-der-deutschen-krebsgesellschaft-ullrich-graeven-gewaehlt/"},
   {titel:"KI-Portal zu Krebstherapien: IMMUMEDIC startet Medical Evidence AI", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/ki-portal-zu-krebstherapien-immumedic-startet-medical-evidence-ai/"},
@@ -2502,8 +2493,8 @@ const NEWS = [
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
-  {titel:"Krebs und Vitamin-D: Bessere Überlebenschancen bei ausreichender Versorgung", datum:"2026-12-09", url:"http://idw-online.de/de/news882329", quelle:"idw"},
-  {titel:"Gebärmutterhalskrebs verhindern: Warum sich HPV-Selbsttests in Ostafrika langfristig lohnen können", datum:"2026-12-08", url:"http://idw-online.de/de/news882233", quelle:"idw"},
+  {titel:"Neu entdeckter Mechanismus hemmt körpereigene Immunantwort gegen Krebs", datum:"2026-12-10", url:"http://idw-online.de/de/news882515", quelle:"idw"},
+  {titel:"Krebszellen kindlicher Tumoren nutzen ihren Stoffwechsel, um dem Immunsystem zu entkommen", datum:"2026-12-10", url:"http://idw-online.de/de/news882421", quelle:"idw"},
 ];
 // === PRESSE-BLOCK-ENDE ===
 
