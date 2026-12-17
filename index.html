@@ -2403,7 +2403,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "17. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "17. Dez. 2026, 05:25 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2414,6 +2414,15 @@ const STUDIES = [
     sum:"Umbrella-Phase-II-Studie (101 Patienten in 3 Armen) neoadjuvanter Therapie für triple-negatives Brustkrebs; Prüfung von Kombinationen mit Antiangiogenese (Famitinib) und Chemotherapie oder Antibody-Drug-Conjugate zur pCR und Sicherheit.",
     result:"pCR-Raten: Arm 1 (nab-Paclitaxel/Carboplatin + Camrelizumab) 57,5 %, Arm 2 (+ Famitinib) 65,9 %, Arm 3 (Trastuzumab Rezetecan + Adebrelimab + Famitinib) 65,0 %. In CD8-niedrigen Tumoren: Famitinib-Zusatz erhöhte pCR von 45,8 % auf 56,5 %. Arm 3 erzielte 100 % pCR in CD8-hohen und 62,5 % in HER2-2+-Tumoren. Grad-≥3-NW: Arm 1 80 %, Arm 2 87,8 %, Arm 3 50,0 %. Keine Todesfälle.",
     transfer:"Chinesische Studie, Biomarker-gesteuerte Strategie relevant für deutsche Krebszentren"
+  },
+  {
+    journal:"Int J Radiat Oncol Biol Phys", year:"2026", pmid:"43192667",
+    author:"Xuzhang W et al.", pubdate:"15.12.2026",
+    added:"15.12.2026",
+    title:"Tumor-Regressions-Grad verbessert Prognose-Stratifizierung nach Neoadjuvanz beim Ösophaguskarzinom",
+    sum:"Multizentrische Studie von 924 Ösophagus-Plattenepithelkarzinom-Patienten, die neoadjuvante Chemoradiotherapie gefolgt von Operation erhielten; Entwicklung und Validierung eines TRG-integrierten Staging-Systems (ypTNM+TRG) zur Risikogruppen-Stratifizierung.",
+    result:"TRG unabhängig mit Gesamtüberleben assoziiert (TRG 2: HR 1,50 vs. TRG 0; TRG 3: HR 2,18). RPA-Staging (ypTNM+TRG) zeigte bessere Diskriminierung als AJCC-ypStage mit 3-Jahres-OS: RPA I 70 %, RPA II 47–48 %, RPA III 15–23 %. Gesamtscores (Hazard-Konsistenz, -Diskriminanz, Stichprobengröße, Vorhersagekraft) RPA 0,240 vs. AJCC 0,760 (Training), ähnlich in Validierung.",
+    transfer:"Chinesische Daten, aber etabliertes TNM-System, direktly übertragbar auf deutsche Zentren"
   },
   {
     journal:"Lancet", year:"2026", pmid:"43192597",
@@ -2434,15 +2443,6 @@ const STUDIES = [
     transfer:"Internationale Daten, teilweise Europa und Nordamerika, Adipositas-Prävention als Versorgungsziel"
   },
   {
-    journal:"Int J Radiat Oncol Biol Phys", year:"2026", pmid:"43192667",
-    author:"Xuzhang W et al.", pubdate:"15.12.2026",
-    added:"15.12.2026",
-    title:"Tumor-Regressions-Grad verbessert Prognose-Stratifizierung nach Neoadjuvanz beim Ösophaguskarzinom",
-    sum:"Multizentrische Studie von 924 Ösophagus-Plattenepithelkarzinom-Patienten, die neoadjuvante Chemoradiotherapie gefolgt von Operation erhielten; Entwicklung und Validierung eines TRG-integrierten Staging-Systems (ypTNM+TRG) zur Risikogruppen-Stratifizierung.",
-    result:"TRG unabhängig mit Gesamtüberleben assoziiert (TRG 2: HR 1,50 vs. TRG 0; TRG 3: HR 2,18). RPA-Staging (ypTNM+TRG) zeigte bessere Diskriminierung als AJCC-ypStage mit 3-Jahres-OS: RPA I 70 %, RPA II 47–48 %, RPA III 15–23 %. Gesamtscores (Hazard-Konsistenz, -Diskriminanz, Stichprobengröße, Vorhersagekraft) RPA 0,240 vs. AJCC 0,760 (Training), ähnlich in Validierung.",
-    transfer:"Chinesische Daten, aber etabliertes TNM-System, direktly übertragbar auf deutsche Zentren"
-  },
-  {
     journal:"JCO Oncol Pract", year:"2026", pmid:"43191919",
     author:"Bharathi V et al.", pubdate:"15.12.2026",
     added:"15.12.2026",
@@ -2451,23 +2451,32 @@ const STUDIES = [
     result:"Influenza-Impfung sank von 96 % (prä-2022) auf 64 % (2022–2025); Pneumokokken von 88 % (2021) auf 42 % (2024), 23 % (März 2025, Teildaten). COVID-19-Impfung stieg auf 80 % (2022), sank dann. Mammografie und Koloskopie Rückgang in Pandemie, teilweise Erholung. Dermatologie-Screening stabil, PSA-Screening angestiegen. Höheres Alter assoziiert mit besserer Compliance. Schwarze Patienten: niedrigere Raten für Dermatologie und PSA. Wiederholte Jahres-Befragungen: kumulativ verbesserte Beteiligung über Zeit.",
     transfer:"USA-Daten, aber Versorgungslücken-Erkennung relevant für deutsche Nachsorge-Standards bei CLL"
   },
+  {
+    journal:"Ann Oncol", year:"2026", pmid:"43193009",
+    author:"Jordan B et al.", pubdate:"13.11.2026",
+    added:"15.12.2026",
+    title:"Kryotherapie gegen Chemotherapie-Neuropathie: Studie zeigt keine Wirkung",
+    sum:"Randomisierte Studie zur Prävention chemotherapie-induzierter peripherer Neuropathie durch lokale Kryotherapie während der Chemogabe.",
+    result:"Die Studie verfehlte ihren primären Endpunkt; Kryotherapie zeigte keinen signifikanten Vorteil. Die Autoren diskutieren, ob die Studie das richtige Outcome gemessen hat – ein wichtiger methodischer Punkt für zukünftige Studiendesigns in der Supportivmedizin.",
+    transfer:"Deutschland, drei beteiligte Universitätszentren; Ergebnisse direkt auf deutsches Versorgungssystem übertragbar."
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "14.12.2026";
+const RADAR_STAND = "17.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#onkologie";
 const RADAR_EIGENES = 12;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], [], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-03-10", "2027-02-03", "2027-02-03"], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31", "2027-01-07"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-29", "2027-01-25", "2027-01-11", "2027-01-07"], ["2027-01-14"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-07", "2027-01-08", "2027-01-08", "2027-01-08"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-02-10", "2027-03-05"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "16.12.2026";
-const ZUL_EIGENE = 50;
+const ZUL_STAND = "17.12.2026";
+const ZUL_EIGENE = 49;
 const ZUL_GUTACHTEN = 9;
-const ZUL_ZULASSUNG = 9;
+const ZUL_ZULASSUNG = 8;
 const ZUL_FDA = 13;
 const ZUL_DIGA = 0;
 // === ZULASSUNG-BLOCK-ENDE ===
