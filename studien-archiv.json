@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43211985",
+  "journal": "Ann Oncol",
+  "year": "2026",
+  "author": "Passaro A et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1016/j.annonc.2026.12.005",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische Studie mit Zentren in Deutschland und Österreich, vergleichbare Versorgung",
+  "title": "HER3-DXd verlängert Progressionsfreies Überleben bei EGFR-mutiertem Lungenkarzinom",
+  "sum": "Randomisierte Phase-3-Studie mit 586 Patienten mit EGFR-mutierten NSCLC nach Versagen von EGFR-TKI: HER3-DXd versus Platin-basierte Chemotherapie.",
+  "result": "HER3-DXd verbesserte das Progressionsfreie Überleben signifikant (HR 0,77; 95%-KI 0,63-0,94; p=0,011). Das Gesamtüberleben unterschied sich nicht signifikant (16,0 vs. 15,9 Monate; HR 0,98). Interstitielle Lungenerkrankung Grad 1-2 bei 5,5% unter HER3-DXd. Das Sicherheitsprofil war handhabbar.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43211490",
+  "journal": "ESMO Open",
+  "year": "2026",
+  "author": "Gion M et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1016/j.esmoop.2026.108677",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanische und französische Zentren, europäisches Versicherungssystem",
+  "title": "FDG-PET-gesteuerte HER2-Blockade ermöglicht Chemotherapie-Verzicht bei kleinen HER2+ Tumoren",
+  "sum": "Post-hoc-Analyse der PHERGain-Studie mit 285 Patienten mit HER2+ frühem Brustkrebs: Vergleich PET-adaptierter Therapie bei niedrigem (cT1c-T2 N0) versus höherem Tumorvolumen.",
+  "result": "Patienten mit niedrigem Tumorvolumen erreichten höhere PET-Ansprechraten (82,7% vs. 77,2%) und pCR-Raten (42,9% vs. 33,6%). Fünf-Jahres-krankheitsfreies Überleben: 92,8% (niedrig) vs. 86,6% (höher). Nur 3 Fernmetastasen im niedrigen vs. 11 im höheren Volumen-Arm.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43211145",
+  "journal": "JCO Oncol Pract",
+  "year": "2026",
+  "author": "Hesko CS et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1200/OP-26-00728",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Studie, Transfer prinzipiell möglich; deutsche Zentren müssen Systeme zur Altersgruppen-Erkennung aufbauen",
+  "title": "Verbessertes Screening und Matching erhöht Studieneinschluss bei jungen Krebspatienten",
+  "sum": "Qualitätsverbesserungsstudie mit 9 Pilotteams in den USA: Implementierung von Kommunikationsinterventionen (Tumorkonferenz, Dashboard, Emails) zur besseren Vernetzung pädiatrischer und internistischer Onkologie.",
+  "result": "6 von 9 Teams implementierten erfolgreich ihre Intervention. 75% der Teilnehmer berichteten von bedeutsamen Verbesserungen im AYA-Screening und -Einschluss. Durchschnittlich 67% Teilnahme an Lernveranstaltungen. Automatische Patientenerkennung als kritische ungelöste Anforderung identifiziert.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43211144",
+  "journal": "JCO Oncol Pract",
+  "year": "2026",
+  "author": "Naaman SC et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1200/OP-26-01052",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Konferenzanalyse, inhaltliche Lücken in Nachsorge gelten auch für Deutschland",
+  "title": "Nachsorgeforschung unterrepräsentiert: Überlebendenversorgung bleibt Randthema auf ASCO-Konferenzen",
+  "sum": "Querschnittsanalyse aller Abstracts der ASCO-Jahrestreffen 2022-2024 (n=8.928): Anteil Survivorship-bezogener Arbeiten und deren inhaltliche Schwerpunkte.",
+  "result": "Von 8.928 Abstracts enthielten 569 (6,4%) den Begriff Survivor; der Anteil sank von 7,5% (2022) auf 4,1% (2024). Nach Expertenbewertung waren 64,1% tatsächlich Survivorship-relevant. Schwerpunkte: physische Effekte (28,6%), gemischte Domänen (20,2%), psychosoziale Effekte unterrepräsentiert. 70,8% erste Autoren aus den USA, 60,3% akademische Zentren, 19,7% Brustkrebs.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43205416",
+  "journal": "Lancet Oncol",
+  "year": "2026",
+  "author": "Gourd E",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1016/S1470-2045(26)00691-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Globale Perspektive, direkt auf deutsche Zentrumsversorgung übertragbar",
+  "title": "Versorgungsketten-Resilienz entscheidend für nachhaltige Krebsbehandlung",
+  "sum": "Leitartikel zur Bedeutung stabiler Lieferketten für Medikamente, Geräte und Diagnostika in der Krebsversorgung angesichts globaler Krisen.",
+  "result": "Der Beitrag identifiziert kritische Schwachstellen in Versorgungsketten als Barriere für gleichberechtigte Krebsbehandlung und fordert strukturelle Reformen zur Resilienz: lokale Produktion, Lagerhaltung, internationale Koordination und Transparenz als Lösungsansätze.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43204793",
+  "journal": "J Clin Oncol",
+  "year": "2026",
+  "author": "Moore CG et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1200/JCO-26-02128",
+  "pubtype": [
+   "Editorial"
+  ],
+  "errata": [],
+  "transfer": "Mechanismus-Review, globale Daten, auf alle Versorgungssysteme übertragbar",
+  "title": "MET-Targeting: parallele Strategien gegen Resistenzentwicklung beim Lungenkarzinom",
+  "sum": "Übersichtsartikel zu MET-gerichteten Therapeutika (Inhibitoren, Antikörper, Antibody-Drug Conjugates) und deren Kombinationen bei MET-aberranten NSCLC.",
+  "result": "Der Beitrag strukturiert Wissen über MET-abhängige Resistenzmechanismen und zeigt, wie multiple Modalitäten (Tyrosinkinase-Inhibitoren, Antikörper-Konjugate, biTEs) synergetische Effekte erzielen: MET-Exon-14-Skipping-Tumoren sprechen auf verschiedene Ansätze an, aber Resistenz bleibt eine Herausforderung durch genomische und phänotypische Plastizität.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43211153",
   "journal": "JCO Oncol Pract",
   "year": "2026",

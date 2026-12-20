@@ -1,11 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://onkologie.m-vf.de/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://onkologie.m-vf.de/studie/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://onkologie.m-vf.de/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://onkologie.m-vf.de/studie/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://onkologie.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://onkologie.m-vf.de/newsletter.html</loc></url>
+<url><loc>https://onkologie.m-vf.de/studienfinder.html</loc></url>
 <url><loc>https://onkologie.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://onkologie.m-vf.de/studie/43211985/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://onkologie.m-vf.de/studie/43211490/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://onkologie.m-vf.de/studie/43211145/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://onkologie.m-vf.de/studie/43211144/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://onkologie.m-vf.de/studie/43205416/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://onkologie.m-vf.de/studie/43204793/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://onkologie.m-vf.de/studie/43211153/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://onkologie.m-vf.de/studie/43205649/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://onkologie.m-vf.de/studie/43204792/</loc><lastmod>2026-12-19</lastmod></url>
