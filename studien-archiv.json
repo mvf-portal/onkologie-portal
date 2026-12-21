@@ -90,6 +90,24 @@
   "aufgenommen": "2026-12-21"
  },
  {
+  "pmid": "43172883",
+  "journal": "Cancer Discov",
+  "year": "2026",
+  "author": "",
+  "pubdate": "11.12.2026",
+  "added": "11.12.2026",
+  "doi": "10.1158/2159-8290.CD-NW2026-0112",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Zulassung in EU/Deutschland abhängig von AMNOG-Bewertung; klinische Effektivität bei systemischer Erkrankung übertragbar.",
+  "title": "Sacituzumab tirumotecan verdoppelt progressionsfreies Überleben bei metastasiertem triple-negativen Mammakarzinom",
+  "sum": "Die Studie bewertete Sacituzumab tirumotecan (Antikörper-Wirkstoff-Konjugat) versus Chemotherapie bei fortgeschrittenem triple-negativem Brustkrebs in der Phase-III-OptiTROP-Breast03-Studie mit 537 Patienten.",
+  "result": "Patienten mit Sacituzumab tirumotecan erreichten ein progressionsfreies Überleben von 12,1 Monaten versus 6,0 Monaten unter Chemotherapie – eine Verdopplung des Intervalls ohne Krankheitsprogression. Dies stellt eine praxisveränder Verbesserung bei einer letalen Tumorentität mit begrenzten Therapieoptionen dar.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43211985",
   "journal": "Ann Oncol",
   "year": "2026",
