@@ -1,5 +1,95 @@
 [
  {
+  "pmid": "43206510",
+  "journal": "Leukemia",
+  "year": "2026",
+  "author": "Piorczynski TB et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1038/s41375-026-03208-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Grundlagenarbeit mit Weg zur Klinik (Phase-I-Kandidat für CREBBP-mutierte Lymphome)",
+  "title": "CREBBP/p300-Aktivator YF2 verstärkt Immunantwort bei B-Zell-Lymphom",
+  "sum": "Präklinische Studie zur Aktivierung von Histonacetyltransferasen (CREBBP/p300) mit dem Smallmolecule-Aktivator YF2 bei B-Zell-Lymphomen mit CREBBP/EP300-Mutationen.",
+  "result": "YF2 erhöhte Autoacetylierung und enzymatische Aktivität, reduzierte Viabilität von B-Zell-Lymphom-Zelllinien und Patient-derivierten Xenografts, verlängerte Überleben in vivo. YF2 erhöhte Antigen-Präsentationsmarker und reshapte Immunmikroumgebung; verstärkte Reaktion auf Immune-Checkpoint-Blockade in präklinischen Modellen. Mechanistische Befunde deuten auf Zielstruktur für Kombinationstherapie.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43204501",
+  "journal": "Oncologist",
+  "year": "2026",
+  "author": "Yu S et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1093/oncolo/oyag501",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Ergebnisse explorativ, Validierung in randomisierten Studien erforderlich",
+  "title": "Paclitaxel-Polymermizellen plus Fruquintinib bei fortgeschrittenem Magenkarzinom",
+  "sum": "Prospektive Phase-II-Pilotstudie bei 21 Patienten mit fortgeschrittenem Magenkarzinom nach Versagen einer Erstlinienchemotherapie.",
+  "result": "Objektive Ansprechrate 42,9 %, Krankheitskontrollrate 90,5 %, medianes progressionsfreies Überleben 4,96 Monate, medianes Gesamtüberleben 9,90 Monate. Schwere Nebenwirkungen (≥Grad 3) in 85,7 %, vor allem Neutropenie (57,1 %) und Leukopenie (42,9 %); 85,7 % benötigten Dosisreduktion. Die Kombination zeigte vielversprechende Aktivität, aber erhebliche hämatologische Toxizität.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43204449",
+  "journal": "J Natl Cancer Inst",
+  "year": "2026",
+  "author": "Akonde M et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1093/jnci/djag497",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Kohortenstudie; Mechanismen teilweise entzündungsunabhängig (z.B. mechanische Barriere)",
+  "title": "Entzündungsfaktoren und Ovarialkrebs nach Histologie in großem Konsortium",
+  "sum": "Gepoolte Analyse von 16 Fall-Kontroll-Studien des Ovarian Cancer Association Consortium (n=16 Studien, mehrere tausend Fälle) zu sieben Entzündungsfaktoren und deren Assoziation mit Ovarialkrebs nach Histotyp.",
+  "result": "Assoziationen zwischen Entzündungsfaktoren und Ovarialkrebs waren stark histotypabhängig: Endometriose erhöhte das Risiko für Endometrioid- und Klarzelltumoren; Eileiterligation senkte es in denselben Typen. Niedrig-grade seröse Tumoren zeigten distinkte RisikoProfile. Von 140 untersuchten Interaktionen waren nur 10 nominal signifikant. Modifikation von Aspiringebrauch, Eileiterligation und ovulatorischen Zyklen könnte Inzidenz bestimmter Histotypen substantiell senken.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43199360",
+  "journal": "Oncologist",
+  "year": "2026",
+  "author": "Kuba S et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1093/oncolo/oyag502",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan, vergleichbare Toxizitätsdokumentation; negatives Ergebnis gegen Routine-Mundspülung",
+  "title": "Dexamethason-Mundspülung verhindert chemotherapieinduzierte Mukositis nicht",
+  "sum": "Randomisierte Phase-III-Studie bei 220 Patientinnen mit frühem Brustkrebs unter Anthrazyklin- oder Taxan-Chemotherapie zur Prävention von Mundmukositis durch Dexamethason- versus Wasserspülung.",
+  "result": "Mukositis in 58,8 % (Dexamethason) vs. 63,2 % (Kontrolle), moderate oder schwere Mukositis in 13,2 % vs. 18,9 %. Ärztlich dokumentierte Mukositis 31,9 % vs. 41,5 %. Keine signifikante Reduktion durch Dexamethason. Orale Kandidose nur in der Interventionsgruppe (5,4 %). Mundgesundheit-bezogene Lebensqualität tendenziell niedriger unter Dexamethason.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43186245",
+  "journal": "Ann Intern Med",
+  "year": "2026",
+  "author": "Qaseem A et al.",
+  "pubdate": "15.12.2026",
+  "added": "14.12.2026",
+  "doi": "10.7326/ANNALS-26-02302",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA; Warnsignal für Screeningqualität; Anforderungen an Evidenz auch für europäische Programme",
+  "title": "Amerikanisches Ärztekolleg lehnt gültige Qualitätsindikatoren für Krebsscreening ab",
+  "sum": "Kritische Bewertung von Leistungsindikatoren (Performance Measures) für Brustkrebs-, Gebärmutterhals-, Darmkrebs-, Lungen- und Prostatakrebsscreening durch das American College of Physicians.",
+  "result": "Von geprüften Performance Measures wurden KEINE als methodisch sauber und statistisch unterstützt bewertet. Somit wurden KEINE als Kernleistungsindikatoren empfohlen (im Gegensatz zum Anspruch vieler Screening-Programme). Das ACP betont die Notwendigkeit rigoroser statistischer Analysen auf relevanten Attributionsebenen, bevor Maße für Rechenschaftspflicht oder Bezahlung herangezogen werden.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43211985",
   "journal": "Ann Oncol",
   "year": "2026",

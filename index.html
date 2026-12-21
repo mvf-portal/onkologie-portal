@@ -2403,68 +2403,58 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "20. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "21. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Ann Oncol", year:"2026", pmid:"43211985",
-    author:"Passaro A et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.1016/j.annonc.2026.12.005",
+    journal:"Oncologist", year:"2026", pmid:"43204501",
+    author:"Yu S et al.", pubdate:"17.12.2026",
+    added:"17.12.2026", doi:"10.1093/oncolo/oyag501",
     pubtype:["Journal Article"], errata:[],
-    title:"HER3-DXd verlängert Progressionsfreies Überleben bei EGFR-mutiertem Lungenkarzinom",
-    sum:"Randomisierte Phase-3-Studie mit 586 Patienten mit EGFR-mutierten NSCLC nach Versagen von EGFR-TKI: HER3-DXd versus Platin-basierte Chemotherapie.",
-    result:"HER3-DXd verbesserte das Progressionsfreie Überleben signifikant (HR 0,77; 95%-KI 0,63-0,94; p=0,011). Das Gesamtüberleben unterschied sich nicht signifikant (16,0 vs. 15,9 Monate; HR 0,98). Interstitielle Lungenerkrankung Grad 1-2 bei 5,5% unter HER3-DXd. Das Sicherheitsprofil war handhabbar.",
-    transfer:"Europäische Studie mit Zentren in Deutschland und Österreich, vergleichbare Versorgung"
+    title:"Paclitaxel-Polymermizellen plus Fruquintinib bei fortgeschrittenem Magenkarzinom",
+    sum:"Prospektive Phase-II-Pilotstudie bei 21 Patienten mit fortgeschrittenem Magenkarzinom nach Versagen einer Erstlinienchemotherapie.",
+    result:"Objektive Ansprechrate 42,9 %, Krankheitskontrollrate 90,5 %, medianes progressionsfreies Überleben 4,96 Monate, medianes Gesamtüberleben 9,90 Monate. Schwere Nebenwirkungen (≥Grad 3) in 85,7 %, vor allem Neutropenie (57,1 %) und Leukopenie (42,9 %); 85,7 % benötigten Dosisreduktion. Die Kombination zeigte vielversprechende Aktivität, aber erhebliche hämatologische Toxizität.",
+    transfer:"China; Ergebnisse explorativ, Validierung in randomisierten Studien erforderlich"
   },
   {
-    journal:"ESMO Open", year:"2026", pmid:"43211490",
-    author:"Gion M et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.1016/j.esmoop.2026.108677",
+    journal:"J Natl Cancer Inst", year:"2026", pmid:"43204449",
+    author:"Akonde M et al.", pubdate:"17.12.2026",
+    added:"17.12.2026", doi:"10.1093/jnci/djag497",
     pubtype:["Journal Article"], errata:[],
-    title:"FDG-PET-gesteuerte HER2-Blockade ermöglicht Chemotherapie-Verzicht bei kleinen HER2+ Tumoren",
-    sum:"Post-hoc-Analyse der PHERGain-Studie mit 285 Patienten mit HER2+ frühem Brustkrebs: Vergleich PET-adaptierter Therapie bei niedrigem (cT1c-T2 N0) versus höherem Tumorvolumen.",
-    result:"Patienten mit niedrigem Tumorvolumen erreichten höhere PET-Ansprechraten (82,7% vs. 77,2%) und pCR-Raten (42,9% vs. 33,6%). Fünf-Jahres-krankheitsfreies Überleben: 92,8% (niedrig) vs. 86,6% (höher). Nur 3 Fernmetastasen im niedrigen vs. 11 im höheren Volumen-Arm.",
-    transfer:"Spanische und französische Zentren, europäisches Versicherungssystem"
+    title:"Entzündungsfaktoren und Ovarialkrebs nach Histologie in großem Konsortium",
+    sum:"Gepoolte Analyse von 16 Fall-Kontroll-Studien des Ovarian Cancer Association Consortium (n=16 Studien, mehrere tausend Fälle) zu sieben Entzündungsfaktoren und deren Assoziation mit Ovarialkrebs nach Histotyp.",
+    result:"Assoziationen zwischen Entzündungsfaktoren und Ovarialkrebs waren stark histotypabhängig: Endometriose erhöhte das Risiko für Endometrioid- und Klarzelltumoren; Eileiterligation senkte es in denselben Typen. Niedrig-grade seröse Tumoren zeigten distinkte RisikoProfile. Von 140 untersuchten Interaktionen waren nur 10 nominal signifikant. Modifikation von Aspiringebrauch, Eileiterligation und ovulatorischen Zyklen könnte Inzidenz bestimmter Histotypen substantiell senken.",
+    transfer:"Internationale Kohortenstudie; Mechanismen teilweise entzündungsunabhängig (z.B. mechanische Barriere)"
   },
   {
-    journal:"JCO Oncol Pract", year:"2026", pmid:"43211145",
-    author:"Hesko CS et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.1200/OP-26-00728",
+    journal:"Leukemia", year:"2026", pmid:"43206510",
+    author:"Piorczynski TB et al.", pubdate:"17.12.2026",
+    added:"17.12.2026", doi:"10.1038/s41375-026-03208-6",
     pubtype:["Journal Article"], errata:[],
-    title:"Verbessertes Screening und Matching erhöht Studieneinschluss bei jungen Krebspatienten",
-    sum:"Qualitätsverbesserungsstudie mit 9 Pilotteams in den USA: Implementierung von Kommunikationsinterventionen (Tumorkonferenz, Dashboard, Emails) zur besseren Vernetzung pädiatrischer und internistischer Onkologie.",
-    result:"6 von 9 Teams implementierten erfolgreich ihre Intervention. 75% der Teilnehmer berichteten von bedeutsamen Verbesserungen im AYA-Screening und -Einschluss. Durchschnittlich 67% Teilnahme an Lernveranstaltungen. Automatische Patientenerkennung als kritische ungelöste Anforderung identifiziert.",
-    transfer:"USA-Studie, Transfer prinzipiell möglich; deutsche Zentren müssen Systeme zur Altersgruppen-Erkennung aufbauen"
+    title:"CREBBP/p300-Aktivator YF2 verstärkt Immunantwort bei B-Zell-Lymphom",
+    sum:"Präklinische Studie zur Aktivierung von Histonacetyltransferasen (CREBBP/p300) mit dem Smallmolecule-Aktivator YF2 bei B-Zell-Lymphomen mit CREBBP/EP300-Mutationen.",
+    result:"YF2 erhöhte Autoacetylierung und enzymatische Aktivität, reduzierte Viabilität von B-Zell-Lymphom-Zelllinien und Patient-derivierten Xenografts, verlängerte Überleben in vivo. YF2 erhöhte Antigen-Präsentationsmarker und reshapte Immunmikroumgebung; verstärkte Reaktion auf Immune-Checkpoint-Blockade in präklinischen Modellen. Mechanistische Befunde deuten auf Zielstruktur für Kombinationstherapie.",
+    transfer:"Grundlagenarbeit mit Weg zur Klinik (Phase-I-Kandidat für CREBBP-mutierte Lymphome)"
   },
   {
-    journal:"JCO Oncol Pract", year:"2026", pmid:"43211144",
-    author:"Naaman SC et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.1200/OP-26-01052",
+    journal:"Oncologist", year:"2026", pmid:"43199360",
+    author:"Kuba S et al.", pubdate:"16.12.2026",
+    added:"16.12.2026", doi:"10.1093/oncolo/oyag502",
     pubtype:["Journal Article"], errata:[],
-    title:"Nachsorgeforschung unterrepräsentiert: Überlebendenversorgung bleibt Randthema auf ASCO-Konferenzen",
-    sum:"Querschnittsanalyse aller Abstracts der ASCO-Jahrestreffen 2022-2024 (n=8.928): Anteil Survivorship-bezogener Arbeiten und deren inhaltliche Schwerpunkte.",
-    result:"Von 8.928 Abstracts enthielten 569 (6,4%) den Begriff Survivor; der Anteil sank von 7,5% (2022) auf 4,1% (2024). Nach Expertenbewertung waren 64,1% tatsächlich Survivorship-relevant. Schwerpunkte: physische Effekte (28,6%), gemischte Domänen (20,2%), psychosoziale Effekte unterrepräsentiert. 70,8% erste Autoren aus den USA, 60,3% akademische Zentren, 19,7% Brustkrebs.",
-    transfer:"USA-Konferenzanalyse, inhaltliche Lücken in Nachsorge gelten auch für Deutschland"
+    title:"Dexamethason-Mundspülung verhindert chemotherapieinduzierte Mukositis nicht",
+    sum:"Randomisierte Phase-III-Studie bei 220 Patientinnen mit frühem Brustkrebs unter Anthrazyklin- oder Taxan-Chemotherapie zur Prävention von Mundmukositis durch Dexamethason- versus Wasserspülung.",
+    result:"Mukositis in 58,8 % (Dexamethason) vs. 63,2 % (Kontrolle), moderate oder schwere Mukositis in 13,2 % vs. 18,9 %. Ärztlich dokumentierte Mukositis 31,9 % vs. 41,5 %. Keine signifikante Reduktion durch Dexamethason. Orale Kandidose nur in der Interventionsgruppe (5,4 %). Mundgesundheit-bezogene Lebensqualität tendenziell niedriger unter Dexamethason.",
+    transfer:"Japan, vergleichbare Toxizitätsdokumentation; negatives Ergebnis gegen Routine-Mundspülung"
   },
   {
-    journal:"Lancet Oncol", year:"2026", pmid:"43205416",
-    author:"Gourd E", pubdate:"17.12.2026",
-    added:"17.12.2026", doi:"10.1016/S1470-2045(26)00691-1",
+    journal:"Ann Intern Med", year:"2026", pmid:"43186245",
+    author:"Qaseem A et al.", pubdate:"15.12.2026",
+    added:"14.12.2026", doi:"10.7326/ANNALS-26-02302",
     pubtype:["Journal Article"], errata:[],
-    title:"Versorgungsketten-Resilienz entscheidend für nachhaltige Krebsbehandlung",
-    sum:"Leitartikel zur Bedeutung stabiler Lieferketten für Medikamente, Geräte und Diagnostika in der Krebsversorgung angesichts globaler Krisen.",
-    result:"Der Beitrag identifiziert kritische Schwachstellen in Versorgungsketten als Barriere für gleichberechtigte Krebsbehandlung und fordert strukturelle Reformen zur Resilienz: lokale Produktion, Lagerhaltung, internationale Koordination und Transparenz als Lösungsansätze.",
-    transfer:"Globale Perspektive, direkt auf deutsche Zentrumsversorgung übertragbar"
-  },
-  {
-    journal:"J Clin Oncol", year:"2026", pmid:"43204793",
-    author:"Moore CG et al.", pubdate:"17.12.2026",
-    added:"17.12.2026", doi:"10.1200/JCO-26-02128",
-    pubtype:["Editorial"], errata:[],
-    title:"MET-Targeting: parallele Strategien gegen Resistenzentwicklung beim Lungenkarzinom",
-    sum:"Übersichtsartikel zu MET-gerichteten Therapeutika (Inhibitoren, Antikörper, Antibody-Drug Conjugates) und deren Kombinationen bei MET-aberranten NSCLC.",
-    result:"Der Beitrag strukturiert Wissen über MET-abhängige Resistenzmechanismen und zeigt, wie multiple Modalitäten (Tyrosinkinase-Inhibitoren, Antikörper-Konjugate, biTEs) synergetische Effekte erzielen: MET-Exon-14-Skipping-Tumoren sprechen auf verschiedene Ansätze an, aber Resistenz bleibt eine Herausforderung durch genomische und phänotypische Plastizität.",
-    transfer:"Mechanismus-Review, globale Daten, auf alle Versorgungssysteme übertragbar"
+    title:"Amerikanisches Ärztekolleg lehnt gültige Qualitätsindikatoren für Krebsscreening ab",
+    sum:"Kritische Bewertung von Leistungsindikatoren (Performance Measures) für Brustkrebs-, Gebärmutterhals-, Darmkrebs-, Lungen- und Prostatakrebsscreening durch das American College of Physicians.",
+    result:"Von geprüften Performance Measures wurden KEINE als methodisch sauber und statistisch unterstützt bewertet. Somit wurden KEINE als Kernleistungsindikatoren empfohlen (im Gegensatz zum Anspruch vieler Screening-Programme). Das ACP betont die Notwendigkeit rigoroser statistischer Analysen auf relevanten Attributionsebenen, bevor Maße für Rechenschaftspflicht oder Bezahlung herangezogen werden.",
+    transfer:"USA; Warnsignal für Screeningqualität; Anforderungen an Evidenz auch für europäische Programme"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2489,7 +2479,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "20.12.2026";
+const NEWS_STAND = "21.12.2026";
 const NEWS = [
   {titel:"Neuer Präsident der Deutschen Krebsgesellschaft: Ullrich Graeven gewählt", datum:"2026-12-07", url:"https://www.monitor-versorgungsforschung.de/news/neuer-praesident-der-deutschen-krebsgesellschaft-ullrich-graeven-gewaehlt/"},
   {titel:"KI-Portal zu Krebstherapien: IMMUMEDIC startet Medical Evidence AI", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/ki-portal-zu-krebstherapien-immumedic-startet-medical-evidence-ai/"},
