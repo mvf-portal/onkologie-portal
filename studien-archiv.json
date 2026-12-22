@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43222650",
+  "journal": "J Clin Oncol",
+  "year": "2026",
+  "author": "Chen QY et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1200/JCO-26-01366",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Nasopharynxkarzinom epidemiologisch andere Verteilung, Ergebnis für asiatische Zentren relevant",
+  "title": "Toripalimab + Chemotherapie bei Nasopharynxkarzinom: 6-Jahres-Überlebenschancen verdoppelt",
+  "sum": "Randomisierte Phase-III-Studie JUPITER-02 (n = 289) mit 6-Jahres-Nachverfolgung zur Erstlinienbehandlung des rezidivierenden/metastasierten Nasopharynxkarzinoms mit PD-L1-Inhibitor Toripalimab plus Gemcitabin-Cisplatin.",
+  "result": "Mediales Gesamtüberleben: 64,8 Monate (95%-KI 38,8–nicht erreichbar) versus 33,7 Monate (95%-KI 26,7–44,2) unter Plazebo (Hazard Ratio 0,62, 95%-KI 0,45–0,85, nominal P = 0,0027). Frühe EBV-DNA-Clearance assoziiert mit prolongiertem Überleben in beiden Armen. Lebensqualität erhalten, klinisch bedeutsame Verbesserungen in Schlucken und sozialem Kontakt.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43222645",
+  "journal": "J Clin Oncol",
+  "year": "2026",
+  "author": "Okuma Y et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1200/JCO-26-02795",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan, nationale Krebszentrenkette; Ergebnis zur Hirnmetastasenkontrolle übertragbar",
+  "title": "Osimertinib + Chemotherapie bei Hirnmetastasen: Progressionsfreies Überleben um 2,4 Monate verlängert",
+  "sum": "Randomisierte Phase-II-Studie zu EGFR-mutierten Lungenkarzinomen mit kontrolliertem Hirnbefall: Patienten erhielten nach extrakranieller Progression entweder Platinverbindung plus Pemetrexed allein oder mit fortgesetztem Osimertinib.",
+  "result": "Mediane progressionsfreie Überlebenszeit: 6,2 Monate mit Osimertinib vs. 3,8 Monate ohne (adjustierte Hazard Ratio 0,49, 95%-KI 0,31–0,76, P = 0,0007). Hirnprogression ohne vorherige extrakranielle Progression trat bei 11,1 % versus 40,0 % auf (12-Monate). Grad-≥3-Nebenwirkungen: 80,0 % versus 53,3 %. Das Gesamtüberleben war vergleichbar (17,6 vs. 17,4 Monate).",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43218051",
+  "journal": "J Natl Cancer Inst",
+  "year": "2026",
+  "author": "Jia C et al.",
+  "pubdate": "21.12.2026",
+  "added": "20.12.2026",
+  "doi": "10.1093/jnci/djag451",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kanada (Ontario); vergleichbares Versicherungssystem, Routinedaten zur Auswahl optimal",
+  "title": "CDK4/6-Inhibitoren beim HR+/HER2−-Mammakarzinom: Ribociclib leicht vorteilhaft bei besserer Verträglichkeit",
+  "sum": "Populationsbasierte Kohortenstudie aus Ontario (n = 5576) zur Vergleichbarkeit von Palbociclib (n = 4380) und Ribociclib (n = 1196) in der Routineversorgung bei HR+/HER2−-metastatischen Mammakarzinomen.",
+  "result": "Ribociclib zeigte bescheidene Überlebensverlängerung bei 2 Jahren (adjustierte Hazard Ratio 0,81, 95%-KI 0,66–0,99). Nebenwirkungsrate (Grad beliebig): Ribociclib weniger Anämie, Thrombozytopenie, Hepatitis und Dosisreduktion. Zeit bis Therapieabbruch vergleichbar zwischen Gruppen.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43206511",
+  "journal": "Leukemia",
+  "year": "2026",
+  "author": "Heymann J et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1038/s41375-026-03198-5",
+  "pubtype": [
+   "Letter"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Autoren (Kiel, Dresden); präklinischer Schritt zu Phase-I-Prüfung bei Kindern mit therapieresistenter T-ALL",
+  "title": "Decitabin + Daratumumab bei T-ALL: Synergistische Anti-CD38-Aktivierung in präklinischen Modellen",
+  "sum": "Präklinische Studie (Xenograft-T-ALL-Modelle) zur Kombination von DNA-Methyltransferase-Inhibitor Decitabin mit dem Anti-CD38-Monoklonalantikörper Daratumumab; untersucht Mechanismus der CD38-Hochregulation durch Decitabin.",
+  "result": "Decitabin induzierte CD38-Expression auf T-ALL-Blasten, wodurch Daratumumab-vermittelte Zytotoxizität deutlich erhöht wurde. Kombinationsbehandlung führte zu stärkerer Tumorregressionin vivo. Mechanismus: Decitabin aktiviert Interferon-signalisierung und epigenetische Umstrukturierung mit CD38-Induktion.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43198206",
+  "journal": "ESMO Open",
+  "year": "2026",
+  "author": "Ruelle T et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1016/j.esmoop.2026.108689",
+  "pubtype": [
+   "Letter"
+  ],
+  "errata": [],
+  "transfer": "Europäische und französische Zentren; Behandlungsstrategie auf deutsches BRCA-Screening anwendbar",
+  "title": "Triple-negatives Mammakarzinom: BRCA-Status allein reicht nicht mehr für Therapiewahl",
+  "sum": "Expertenmeinung (Narratives Review) zur Frage, wie Keimbahnmutationen (BRCA1/2) in Zeiten der Antibody-Drug Conjugates (ADCs) bei metastasierten, PD-L1-negativen triple-negativen Mammakarzinomen gewichtet werden sollten.",
+  "result": "Autoren argumentieren, dass BRCA-Status allein nicht ausreicht: ADCs (Sacituzumab govitecan, Glofitamab) zeigen Aktivität unabhängig von BRCA-Mutation. Kombination mit Immunotherapie (wenn PD-L1 ≥1 %) bevorzugt vor monotherapy-Strategien. Personalisierte Auswahl nach Tumorprofil und Vortherapie erforderlich.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43185811",
+  "journal": "Blood",
+  "year": "2026",
+  "author": "Gower M et al.",
+  "pubdate": "14.12.2026",
+  "added": "14.12.2026",
+  "doi": "10.1182/blood.2025032346",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kanadische und US-Zentren; CXCR4-Targeting konzeptionell breit anwendbar, klinische Prüfung ausstehend",
+  "title": "CXCR4-Blockade bei T-ALL: Anti-Antikörper MDX1338 verzögert Leukämieprogression präklinisch",
+  "sum": "Präklinische Studie mit CRISPR-Cas9-generierten Patient-Derived-Xenografts (PDX) zur T-ALL: CXCR4-Blockade mittels humanisiertem Antikörper Ulocuplumab (MDX1338) gegen das Leukämie-Nischenmolekül.",
+  "result": "CXCR4-Knockout verzögerte T-ALL-Progression in vivo. MDX1338-Behandlung signifikant wirksam gegen diagnostische und Rezidiv-T-ALL-PDX-Modelle. Therapeutisches Fenster gegenüber normalen Hämatopoetischen Stammzellen. Kombinationsansatz mit Cholesterin-Metabolismus-Inhibition (Simvastatin) zeigte synergistische Aktivität ex vivo.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
   "pmid": "43206510",
   "journal": "Leukemia",
   "year": "2026",
