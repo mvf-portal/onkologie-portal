@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43227383",
+  "journal": "JCO Oncol Pract",
+  "year": "2026",
+  "author": "Potthoff K et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1200/OP-26-00779",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Klinikdaten aus 84 Zentren, vergleichbare Versorgungssituation",
+  "title": "Hepatozelluläres Karzinom: Reale Outcomes in Deutschland deutlich schlechter als in Zulassungsstudien",
+  "sum": "Die prospektive deutsche Versorgungsregister-Studie JADE erfasste 376 Patienten mit intermediär- oder fortgeschrittenem hepatozellulärem Karzinom, die 2020–2025 systemisch behandelt wurden, und verglich Ergebnisse mit Zulassungskriterien der IMbrave150-Studie.",
+  "result": "Atezolizumab+Bevacizumab war Standardtherapie (70,5%). Trial-ineligible Patienten (45,7%) hatten schlechtere Outcomes: medianes Gesamtüberleben 7,1 Monate vs. 17,3 Monate bei Trial-eligible Patienten (p=0,00467). Gesamtkohorten-Medianüberleben 8,5 Monate (95%-KI 7,2–11,1). Dies zeigt, dass Registrierungsstudienresultate die reale Versorgungspopulation nicht abbilden.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43223478",
+  "journal": "Radiother Oncol",
+  "year": "2026",
+  "author": "van der Starre CM et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.radonc.2026.111920",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederländisches Versicherungssystem, vergleichbar mit deutschem; Registeranalyse auf Deutschland übertragbar",
+  "title": "Prostatakarzinom: Massive Behandlungsvariabilität zwischen Kliniken trotz ähnlicher Prognose",
+  "sum": "Niederländische Registerstudie mit 20.476 Patienten mit ungünstig-intermediärem oder Hochrisiko-Prostatakarzinom 2020–2024, Analyse der Behandlungswahl (radikale Prostatektomie vs. Strahlentherapie) und Einfluss von Klinik-charakteristiken.",
+  "result": "Wahrscheinlichkeit für radikale Prostatektomie 50 % im Alter 71 Jahre, fiel auf 59 % im Alter 75 (RR 0,59; 95%-KI 0,56–0,61). Klinik-spezifische Wahrscheinlichkeit für RP: 21,1–78,7 % nach Case-Mix-Adjustierung. Patientenmerkmale erklären Unterschiede nicht vollständig; Klinik-faktoren spielen eine Schlüsselrolle. Forderung: Behandlungsentscheidungen stärker an Patienten-Präferenzen und -charakteristiken ausrichten, nicht an Klinik-kapazität.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43223352",
+  "journal": "Ann Oncol",
+  "year": "2026",
+  "author": "Albiges L et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.annonc.2026.12.008",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Multinationale Studie mit europäischen Zentren, belzutifan in Deutschland bereits zugelassen",
+  "title": "Nierenzellkarzinom: Belzutifan verbessert Progressionsfreiheit, nicht Gesamtüberleben gegenüber Everolimus",
+  "sum": "Randomisierte Phase-3-Studie LITESPARK-005 mit 746 Patienten mit fortgeschrittenem klarzelligem Nierenzellkarzinom nach 1–3 Vortherapien, Vergleich HIF-2α-Inhibitor Belzutifan vs. mTOR-Inhibitor Everolimus; finale Analyse nach 35,8 Monaten medianer Follow-up.",
+  "result": "Progressionsfreies Überleben (HR 0,75; 95%-KI 0,63–0,88). Objektive Ansprechrate 22,7 % vs. 3,5 %. Medianes Gesamtüberleben 21,4 Monate (Belzutifan) vs. 18,2 Monate (Everolimus; HR 0,92; 95%-KI 0,77–1,10; p=0,18) – kein signifikanter OS-Unterschied. Weniger Therapieabbrüche wegen Nebenwirkungen: 6,2 % vs. 15,3 %. Belzutifan bleibt Option für refraktäres Nierenzellkarzinom trotz fehlender OS-Verbesserung.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43223208",
+  "journal": "Lancet Oncol",
+  "year": "2026",
+  "author": "Bosma SCJ et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/S1470-2045(26)00518-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Multizentrische europäische Studie, Ergebnisse direkt auf deutsches Versorgungssystem übertragbar",
+  "title": "Brustkrebs unter 50: Höhere Boost-Dosis senkt Lokalrezidiv, erhöht Langzeittoxizität",
+  "sum": "Randomisierte Phase-3-Studie mit 2421 jungen Brustkrebs-Patientinnen (Median 45 Jahre) in Niederlanden, Frankreich und Deutschland, die nach brusterhaltender Therapie 26 Gy oder 16 Gy Boost-Bestrahlung erhielten; 10-Jahr-Follow-up.",
+  "result": "10-Jahres-Lokalrezidivrate: 2,8 % (26 Gy) vs. 4,4 % (16 Gy; Subdistribution-HR 0,61; 95%-KI 0,39–0,96; p=0,032). Mäßig-schwere Fibrose nach 10 Jahren: 48 % vs. 27 % (p<0,0001). Rippenfrakturen: 6,9 % vs. 3,2 % (p<0,0001). Die Reduktion des Lokalrezidivs wird durch erhöhte Langzeit-Morbidität erkauft; Routine-Dosiseskalation nicht empfohlen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43222889",
+  "journal": "Eur J Cancer",
+  "year": "2026",
+  "author": "Roy S et al.",
+  "pubdate": "20.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.ejca.2026.118247",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Fünf internationale Studien, Ergebnisse auf deutsches Patientengut übertragbar",
+  "title": "Metastasiertes Prostatakarzinom: BMI verändert nicht den Nutzen von Androgen-Rezeptor-Inhibitoren",
+  "sum": "Gepoolte Individualpatientendaten aus 5 randomisierten Phase-3-Studien (ARASENS, TITAN, LATITUDE, ARCHES, ARANOTE) mit 5301 Patienten mit metastasiertem androgenabhängigem Prostatakarzinom, Analyse der Auswirkung von BMI auf Gesamtüberleben unter ARPI-intensivierung.",
+  "result": "Höherer BMI war im Kontrollarm mit schlechterer Prognose assoziiert (HR 1,07 pro 5 BMI-Einheiten; 95%-KI 1,00–1,14), unter ARPI-Intensivierung aber nicht (HR 0,98; 95%-KI 0,91–1,05). BMI modifizierte den ARPI-Nutzen nicht schlüssig (Interaktions-HR 1,09; 95%-KI 0,96–1,25). Statin- und Metformim-Exposition erklärten BMI-Effekte nicht (indirekte Effekte vernachlässigbar). BMI sollte nicht zur Therapieentscheidung bei ARPI-Einsatz herangezogen werden.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43192598",
+  "journal": "Lancet",
+  "year": "2026",
+  "author": "Baggio D et al.",
+  "pubdate": "15.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.1016/S0140-6736(26)02461-X",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Studie mit Daten aus vergleichbaren Gesundheitssystemen",
+  "title": "Follikuläres Lymphom: Mosunetuzumab mit Lenalidomid zeigt Wirksamkeit nach Rezidiv oder Refraktion",
+  "sum": "Kurzbefund zu einer Studie mit Mosunetuzumab (bispezifischer Anti-CD20/Anti-CD3-Antikörper) plus Lenalidomid bei rezidiviertem oder refraktärem follikulärem Lymphom.",
+  "result": "Die Kombination zeigt Effektivität bei refraktären Fällen. Genaue Zahlen im Abstract nicht genannt, aber positive Wirksamkeitssignale beschrieben, die Lenalidomid-Monotherapie übertreffen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43222650",
   "journal": "J Clin Oncol",
   "year": "2026",
