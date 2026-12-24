@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43231476",
+  "journal": "JAMA Oncol",
+  "year": "2026",
+  "author": "Liu LT et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1001/jamaoncol.2026.5486",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, begrenzte Übertragbarkeit auf europäische Praxis",
+  "title": "Adjuvante Kombinationstherapie mit Checkpoint-Inhibitor bringt keinen Vorteil bei Nasopharynxkarzinom",
+  "sum": "Randomisierte Phase-2-Studie mit 150 Patienten mit lokoregional fortgeschrittenem Nasopharynxkarzinom und suboptimalem Ansprechen auf Induktionschemotherapie, untersucht Sintilimab (PD-1-Inhibitor) plus Capecitabin nach Radiochemotherapie.",
+  "result": "2-Jahres-PFS: 88,2% (90%-KI 80,4–93,0%) unter Sintilimab+Capecitabin vs. 87,8% (90%-KI 79,9–92,8%) mit Capecitabin allein (adjustierte HR 0,87; 90%-KI 0,44–1,72; p=0,77). Neutropenie Grad ≥3: 12% vs. 6%. Zwei Fälle von Myokarditis Grad 3 in der Kombinations-Gruppe.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43228481",
+  "journal": "ESMO Open",
+  "year": "2026",
+  "author": "Ciardiello D et al.",
+  "pubdate": "25.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1016/j.esmoop.2026.108599",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italienische und europäische Zentren, Liquid-Biopsy-Versorgung expandiert",
+  "title": "Liquid-Biopsy-Profiling verbessert Selektion für Anti-EGFR-Wiederholungstherapie beim Kolonkarzinom",
+  "sum": "Gepoolte Analyse von 4 prospektiven Phase-II-Studien mit 246 Patienten zu Plasmaanalyse (KRAS, NRAS, BRAF, EGFR-ECD, PIK3CA, MAP2K1, PTEN, MET, ERBB2) zur Vorhersage des Ansprechens auf Anti-EGFR-Rechallenge bei chemoresistantem metastatischem Kolorektalkarzinom.",
+  "result": "Gesamt: DCR 65,4%, ORR 11,8%, medianes PFS 4,1 Monate, medianes OS 13,0 Monate. Patienten mit Mutations-Positiv vs. Mutations-Negativ: PFS 3,61 vs. 4,7 Monate (HR 1,5; 95%-KI 1,1–1,9; p=0,003); OS 11,4 vs. 15,0 Monate (HR 1,55; 95%-KI 1,11–2,1; p=0,004). Positive Hyperselection Prädiktor schlechterer Prognose.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43228322",
+  "journal": "Ann Oncol",
+  "year": "2026",
+  "author": "Pistilli B et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1016/j.annonc.2026.12.010",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Potential neue Therapieoption für second-line; europäische Zulassung notwendig",
+  "title": "Gedatolisib verbessert progressionsfreies Überleben bei PIK3CA-mutantem Brustkrebs deutlich",
+  "sum": "Phase-3-Studie VIKTORIA-1 Study 2 verglich Gedatolisib (PI3K/AKT/mTOR-Inhibitor) mit Alpelisib bei HR+/HER2-/PIK3CA-mutantem fortgeschrittenem Brustkrebs nach CDK4/6-Inhibitor-Versagen.",
+  "result": "Gedatolisib-Palbociclib-Fulvestrant erzielte medianes PFS von 11,1 Monaten vs. 5,6 Monate mit Alpelisib/Fulvestrant (HR 0,50; 95%-KI 0,37–0,68; p<0,0001). Neutropenie Grad ≥3 unter Gedatolisib höher (58,9% vs. 0,7%), aber Hyperglykämie deutlich seltener (2,6% vs. 14,5%). Behandlungsabbruch wegen Nebenwirkungen: 2,6% vs. 7,1%.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43227694",
+  "journal": "Eur J Cancer",
+  "year": "2026",
+  "author": "Al-Sarayfi D et al.",
+  "pubdate": "17.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1016/j.ejca.2026.118240",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederlande und Schweden, vergleichbare europäische Gesundheitssysteme",
+  "title": "Vier R-CHOP-Zyklen äquivalent zu sechs bei lokal begrenztem Lymphom",
+  "sum": "Populationsstudie aus Niederlanden und Schweden (2019–2023) mit 1.856 Patienten mit Ann-Arbor-Stadium I–II DLBCL zur Effektivität des Treatment De-Escalation mit verkürzter Chemotherapie.",
+  "result": "6 R-CHOP: 63% der Patienten; 4 R-CHOP: 18%; 3 R-CHOP + RT: 19%. Medianes Follow-up 40 Monate. 3-Jahres-PFS 86%, 3-Jahres-OS 90%. Nach Adjustierung: 4 R-CHOP vs. 6 R-CHOP ähnliche PFS (HR 1,01; 95%-KI 0,66–1,56) und OS (HR 0,98; 95%-KI 0,58–1,65). 3 R-CHOP + RT: besseres PFS (HR 0,54; 95%-KI 0,32–0,89), kein OS-Vorteil.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43222713",
+  "journal": "Ann Intern Med",
+  "year": "2026",
+  "author": "Zhu F et al.",
+  "pubdate": "22.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.7326/ANNALS-26-00297",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Kohortenstudie, aber Langzeitfolge-Assessment für deutsche Nachsorgeleitlinien relevant",
+  "title": "Herzkreislauf-Risikomodell unterschätzt Komplikationen nach Brustkrebs deutlich",
+  "sum": "Validierungsstudie an 12.408 Brustkrebs-Überlebenden aus Kaiser-Permanente-Kohort: Prüfung, ob PREVENT-Gleichungen (CVD-Risikovorhersage für Allgemeinbevölkerung) bei Krebsüberlebenden akkurat sind.",
+  "result": "Während Median-Follow-up 4,3 Jahre: 1.237 kardiovaskuläre Ereignisse. PREVENT unterschätzte deutlich: Geschätztes/beobachtetes Risikoverhältnis für Gesamt-CVD 0,50 (95%-KI 0,47–0,54), Herzinsuffizienz 0,71 (95%-KI 0,65–0,79), KHK 0,33 (95%-KI 0,30–0,36), Schlaganfall 0,34 (95%-KI 0,31–0,38). Modifiziertes Modell mit Rekalibration + Alter bei Diagnose + Anthrazyklline/Trastuzumab: Geschätztes/beobachtetes 0,96 (95%-KI 0,92–1,01) für Gesamt-CVD.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43149489",
+  "journal": "ESMO Open",
+  "year": "2026",
+  "author": "Brahmi M et al.",
+  "pubdate": "07.12.2026",
+  "added": "07.12.2026",
+  "doi": "10.1016/j.esmoop.2026.108651",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Französische Daten, Einzelne-Tumore-Kategorie, öffnet HER2-negativ-Nische",
+  "title": "Trastuzumab Deruxtecan zeigt hohe Ansprechrate bei desmoplastischen kleinzelligen Tumoren",
+  "sum": "Retrospektive Analyse französischer Sarkomzentren zu T-DXd bei metastasiertem, therapierefraktärem DSRCT (HER2-Expression überwiegend niedrig bis negativ).",
+  "result": "12 Patienten, medianes Alter 33 Jahre: objektive Ansprechrate 83% (95%-KI 48,2–97,7%, 10 von 12 Patienten), komplettes Ansprechen in 1 Fall. Medianes PFS 22 Monate (95%-KI 3,0-nicht erreichbar), 12-Monats-OS-Rate 69% (95%-KI 30–89%). Gut verträglich. Ansprechen trotz fehlender HER2-Überexpression (kein Score 3+).",
+  "aufgenommen": "2026-12-24"
+ },
+ {
   "pmid": "43227383",
   "journal": "JCO Oncol Pract",
   "year": "2026",
