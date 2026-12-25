@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43234353",
+  "journal": "Int J Radiat Oncol Biol Phys",
+  "year": "2026",
+  "author": "Moreno-Olmedo E et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1016/j.ijrobp.2026.12.012",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien (Oxford), Machbarkeitsstudie mit kleiner Stichprobe, Phase-II/III-Validierung erforderlich",
+  "title": "Ultra-hypofraktionierte MR-gesteuerte Strahlentherapie erreicht 62,9% Einjahres-Überleben bei Bauchspeicheldrüsenkrebs",
+  "sum": "Phase-1-Machbarkeitsstudie von 20 Patienten mit lokal fortgeschrittenem oder lokal rezidivierendem Pankreaskrebs, die mit 1-3 Ultra-Hypofraktionierungsfraktionen MR-gesteuerter adaptiver Strahlentherapie (SMART) behandelt wurden.",
+  "result": "Medianfolge-up 9,8 Monate. 12-Monats-Gesamtüberleben 62,9% (95%-CI 42,7–92,5), 12-Monats-lokale progressionsfreie Überlebenszeit 62,3%. Keine dosislimitierenden Toxizitäten. 7/20 Patienten (35%) erfuhren ≥G3-Toxizität (häufigste Fatigue 15%). Ein tödlicher Fall von Hämatemesis 7 Monate nach SMART. Adaptive Replanning bei allen Fraktionen durchgeführt.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43233992",
+  "journal": "Lancet Oncol",
+  "year": "2026",
+  "author": "Shi X et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1016/S1470-2045(26)00558-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China (Shanghai), Organismusmodelle etabliert, externe Validierung erforderlich",
+  "title": "Organoid-gesteuerte Chemotherapie verbessert Überleben bei Bauchspeicheldrüsenkrebs",
+  "sum": "Prospektive randomisierte Studie von 240 Patienten mit reseziertem Pankreasadenom zur Frage, ob Organoid-basierte Chemotherapieauswahl besser ist als ärztliche Standardwahl.",
+  "result": "Mediane krankheitsfreie Überlebenszeit 23,5 Monate (organoid-gesteuert) vs. 18,2 Monate (empirisch), Hazard Ratio 0,69 (p=0,031); Gesamtüberleben nicht erreicht vs. 32,1 Monate (HR 0,49, p=0,0027). Bei organoid-vorhergesagten sensitiven Regimen 31,3 Monate vs. 14,8 Monate bei resistenten Regimen. Die Organoid-Methode identifizierte 33% der Patienten als sensitiv vs. 13% unter Standardbehandlung.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43233928",
+  "journal": "ESMO Open",
+  "year": "2026",
+  "author": "Hilbers FS et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1016/j.esmoop.2026.108688",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbares Versicherungssystem, europäische Versorgungsstandards",
+  "title": "Lymphvaskuläre Invasion und Tumor-infiltrierende Lymphozyten prognostizieren Rückfall bei HER2+ Brustkrebs",
+  "sum": "Retrospektive populationsbasierte niederländische Kohortenstudie von 319 HER2-positiven Brustkrebsen bei Frauen <40 Jahren ohne systemische Therapie (1989-1999), 15-Jahres-Follow-up zur Identifikation prognostischer Faktoren für fernmetastasierungsfreies Überleben.",
+  "result": "HR-negative HER2-positive: 72% 15-Jahres-DRFS; HR-positive HER2-positive: 53% DRFS. Bei lymphvaskulärer Invasion deutlich schlechtere Ergebnisse (51% vs. 32%). Mit ≥20% stromalen tumorinfiltierenden Lymphozyten und ohne LVI: 96% 15-Jahres-DRFS. Lymphvaskuläre Invasion und sTILs-Level waren stärkste prognostische Faktoren.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43233925",
+  "journal": "ESMO Open",
+  "year": "2026",
+  "author": "Moehler M et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1016/j.esmoop.2026.108663",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Multizentrische internationale Studie, Europa beteiligt, vergleichbare Versicherungssysteme",
+  "title": "Tislelizumab plus Capecitabin verlängert Überleben bei fortgeschrittenem Magenkarzinom",
+  "sum": "Post-hoc-Analyse der Phase-III-Studie RATIONALE-305 bei 614 HER2-negativen Patienten mit fortgeschrittenem Magen-/Kardia-Krebs nach Induktionschemotherapie, Vergleich Tislelizumab vs. Placebo mit/ohne Capecitabin-Fortsetzung.",
+  "result": "Mit Capecitabin-Fortsetzung: Gesamtüberleben 21,0 vs. 18,1 Monate (HR 0,78), progressionsfreies Überleben 10,1 vs. 9,5 Monate (HR 0,79). Fortsetzung von Capecitabin selbst zeigte längeres OS/PFS. Grade-≥3-Nebenwirkungen vergleichbar (etwa 50%). Immunverwandte schwere Nebenwirkungen häufiger mit Tislelizumab.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43233923",
+  "journal": "ESMO Open",
+  "year": "2026",
+  "author": "Munster PN et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1016/j.esmoop.2026.108754",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA (kalifornisches Versicherungssystem), aber Methodik übertragbar auf bevölkerungsbasierte deutsche Screening-Programme",
+  "title": "Bevölkerungsbasiertes genetisches Screening findet actionable Varianten bei 7,2% ohne klassische Indikation",
+  "sum": "Prospektive Kohortenstudie von 1000 Personen ohne vorherige genetische Testung in San Francisco, die Multiplex-Gentest-Screening bei 500 Verschiedenen Rassen/Ethnien und 500 aschkenasischen Juden erhielten, unabhängig von Krebs- oder Familienanamnese.",
+  "result": "Klinisch actionable Befunde (high- oder moderate-penetrance Varianten) bei 72/1000 (7,2%). In Kohorte 1: 32/500 (6,4%) Patienten mit Varianten, 3,6% high/moderate-penetrance. 44,4% der high/moderate-penetrance-Träger würden mit NCCN-Kriterien nicht identifiziert. Varianten unbekannter Signifikanz häufiger bei Nicht-Europäern (28,7% vs. 15,9%).",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43233889",
+  "journal": "Eur J Cancer",
+  "year": "2026",
+  "author": "Castelli J et al.",
+  "pubdate": "19.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1016/j.ejca.2026.118239",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich (GORTEC), europäisches Gesundheitssystem, Transfer auf deutsche Praxis möglich",
+  "title": "Omission of elective nodal irradiation mit Durvalumab erreicht 96,5% regionaler Kontrolle bei Kopf-Hals-Karzinom",
+  "sum": "Phase-II-Studie von 57 gebrechlichen Patienten mit Kopf-Hals-Plattenepithelkarzinom (T1-T4, N0-N2b), die Strahlentherapie auf Primärtumor und befallene Lymphknoten ohne elektive Bestrahlung N0-Regionen erhielten, mit konkomitantem Durvalumab.",
+  "result": "1-Jahres-regionaler Kontrollrate unbestrahlter Nackenbereich 96,5% (95%-CI 89,0–99,4%) mit nur 2 isolierten Rezidiven. 1- und 2-Jahres-Gesamtüberleben 70% bzw. 61%. Lokale Versagensrate 17/57 Patienten. 3 Grad-5-Events (Immunnebenwirkungen). 46/57 (80%) vollendeten Induktionsphase, 29 (51%) Erhaltungstherapie.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43231476",
   "journal": "JAMA Oncol",
   "year": "2026",
