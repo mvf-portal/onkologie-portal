@@ -73,6 +73,24 @@
   "aufgenommen": "2026-12-27"
  },
  {
+  "pmid": "43233888",
+  "journal": "Eur J Cancer",
+  "year": "2026",
+  "author": "Chen C et al.",
+  "pubdate": "20.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1016/j.ejca.2026.118243",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, externe Validierung an Ultraschallbildern, Übertragung auf deutsche Zentren mit ähnlicher Bildgebung prüfbar",
+  "title": "KI-gestütztes Modell identifiziert ruhende Schilddrüsenkarzinome für konservative Therapie",
+  "sum": "Entwicklung und externe Validierung eines multimodalen KI-Systems (QTC-MMS) zur Unterscheidung zwischen langsam wachsenden und progressiven Schilddrüsenkarzinomen mittels Ultraschallbildern, klinischen Daten und Genexpression.",
+  "result": "Das Modell erreichte externe Validierungs-AUCs von 0,896 (Benignität vs. Malignität) und 0,871 (ruhend vs. progressiv). Bei 160 malignen Knoten zeigten als ruhend klassifizierte Fälle eine Progressionsrate von 2,7 % (3/113) versus 34,0 % (16/47) bei progressiven Fällen über 35 Monate (p < 0,001). Transcriptomik identifizierte unterschiedliche molekulare Profile.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
   "pmid": "43223476",
   "journal": "Radiother Oncol",
   "year": "2026",

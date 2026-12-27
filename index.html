@@ -2416,19 +2416,9 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "27. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "27. Dez. 2026, 05:26 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
-  {
-    journal:"Nature", year:"2026", pmid:"43234971",
-    author:"Qiu J et al.", pubdate:"23.12.2026",
-    added:"23.12.2026", doi:"10.1038/s41586-026-11460-0",
-    pubtype:["Journal Article"], errata:[],
-    title:"Interferon-γ-Signaturen unterscheiden früh Mundschleimhautdysplasien, die zu Krebs fortschreiten",
-    sum:"Retrospektive Kohortenstudie untersuchte T-Zell-vermittelte Immunantworten in oralen Präkrebsläsionen zur Vorhersage der Progression zu invasivem Karzinom.",
-    result:"CXCL13+ CD8+ T-Zellen infiltrierten Dysplasien, die später maligne transformierten, und blieben klonal expandiert. Interferon-γ-getriebene Immunsignaturen waren früh nachweisbar und unterschieden progrediente von nicht-progredienten Läsionen signifikant. Die Transition zu invasivem Krebs war mit Gewebsumgestaltung und Verschiebung dieser T-Zellen von Epithelium in die Stroma gekennzeichnet.",
-    transfer:"USA-Kohortenstudie; Erkenntnisse zur frühen Immunedition übertragbar auf Screening-Strategien"
-  },
   {
     journal:"Eur J Cancer", year:"2026", pmid:"43241737",
     author:"Leijonmarck W et al.", pubdate:"23.12.2026",
@@ -2438,6 +2428,16 @@ const STUDIES = [
     sum:"Bevölkerungsgestützte Fall-Kontroll-Studie in vier nordischen Ländern (1987–2023) untersuchte die Assoziation zwischen Cerebralparese und Ösophaguskarzinom-Risiko.",
     result:"Cerebralparese war mit über 5-fach erhöhtem Risiko für Adenokarzinom assoziiert (OR 5,28; 95%-KI 3,34–8,35). Nach Adjustierung für GERD sank die OR auf 4,42 (95%-KI 2,73–7,17) und blieb nach Adjustment für Adipositas und Rauchen stabil (OR 4,27; 95%-KI 2,63–6,94). Für Plattenepithelkarzinom fand sich keine Assoziation (OR 1,32; 95%-KI 0,52–3,34). GERD erklärt nur einen Teil des erhöhten Risikos.",
     transfer:"Nordische Länder mit vergleichbarem Registersystem; übertragbar für Risikogruppen-Stratifizierung"
+  },
+  {
+    journal:"Nature", year:"2026", pmid:"43234971",
+    author:"Qiu J et al.", pubdate:"23.12.2026",
+    added:"23.12.2026", doi:"10.1038/s41586-026-11460-0",
+    pubtype:["Journal Article"], errata:[],
+    title:"Interferon-γ-Signaturen unterscheiden früh Mundschleimhautdysplasien, die zu Krebs fortschreiten",
+    sum:"Retrospektive Kohortenstudie untersuchte T-Zell-vermittelte Immunantworten in oralen Präkrebsläsionen zur Vorhersage der Progression zu invasivem Karzinom.",
+    result:"CXCL13+ CD8+ T-Zellen infiltrierten Dysplasien, die später maligne transformierten, und blieben klonal expandiert. Interferon-γ-getriebene Immunsignaturen waren früh nachweisbar und unterschieden progrediente von nicht-progredienten Läsionen signifikant. Die Transition zu invasivem Krebs war mit Gewebsumgestaltung und Verschiebung dieser T-Zellen von Epithelium in die Stroma gekennzeichnet.",
+    transfer:"USA-Kohortenstudie; Erkenntnisse zur frühen Immunedition übertragbar auf Screening-Strategien"
   },
   {
     journal:"ESMO Open", year:"2026", pmid:"43233927",
@@ -2450,6 +2450,16 @@ const STUDIES = [
     transfer:"Europa-weite Analyse mit deutschem Autor; Warnung vor methodischen Fallen bei Real-World-Timing-Studien"
   },
   {
+    journal:"ESMO Open", year:"2026", pmid:"43233921",
+    author:"Dajsakdipon T et al.", pubdate:"09.12.2026",
+    added:"23.12.2026", doi:"10.1016/j.esmoop.2026.108753",
+    pubtype:["Journal Article"], errata:[],
+    title:"Trastuzumab-Deruxtecan-Wiederaufnahme nach Lungenfibrosis: 50 % Rezidiv-Rate, aber nur Grad 1–2",
+    sum:"Ambispektive Analyse aus einem Registry für Lungenfibrosis in Early-Phase-Studien: Metastasiertes Brustkrebs-Patienten mit adjudizierter ADC-induzierter Lungenfibrosis, die ADC-Wiederaufnahme erhielten (Dezember 2019 – April 2026).",
+    result:"18 Patienten mit ADC-Rechallenge eingeschlossen (14 Grad-1-, 4 Grad-2-initiale Lungenfibrosis). Rezidivierendes Lungenfibrose-Ereignis trat auf in 7/16 Patienten mit Trastuzumab-Deruxtecan (43,8 %) und in 2/2 mit Anti-TROPHOBLAST-basiertem Regime (insgesamt 50,0 %). Alle rezidivierenden Ereignisse waren Grad 1 (5/9) oder Grad 2 (4/9); keine Grad-≥3- oder letalen Ereignisse. Median-TTD 382 Tage (95%-KI 71,2–692,8); 6-Monats-Behandlungskontinuitätsrate 75,9 %. Exploratorisch: Patienten mit initialer Einzellappen-Beteiligung hatten höhere Rezidiv-Rate (OR 16,0; 95%-KI 1,3–194,6).",
+    transfer:"Europäisches Zentrum (Mailand); übertragbar für Re-Challenge-Management nach Toxizität"
+  },
+  {
     journal:"Radiother Oncol", year:"2026", pmid:"43223476",
     author:"Qin GJ et al.", pubdate:"21.12.2026",
     added:"21.12.2026", doi:"10.1016/j.radonc.2026.111916",
@@ -2460,14 +2470,14 @@ const STUDIES = [
     transfer:"China-Studie; TNM-9-Stratifizierung übertragbar, externe Validierung erforderlich"
   },
   {
-    journal:"ESMO Open", year:"2026", pmid:"43233921",
-    author:"Dajsakdipon T et al.", pubdate:"09.12.2026",
-    added:"23.12.2026", doi:"10.1016/j.esmoop.2026.108753",
+    journal:"Eur J Cancer", year:"2026", pmid:"43233888",
+    author:"Chen C et al.", pubdate:"20.12.2026",
+    added:"23.12.2026", doi:"10.1016/j.ejca.2026.118243",
     pubtype:["Journal Article"], errata:[],
-    title:"Trastuzumab-Deruxtecan-Wiederaufnahme nach Lungenfibrosis: 50 % Rezidiv-Rate, aber nur Grad 1–2",
-    sum:"Ambispektive Analyse aus einem Registry für Lungenfibrosis in Early-Phase-Studien: Metastasiertes Brustkrebs-Patienten mit adjudizierter ADC-induzierter Lungenfibrosis, die ADC-Wiederaufnahme erhielten (Dezember 2019 – April 2026).",
-    result:"18 Patienten mit ADC-Rechallenge eingeschlossen (14 Grad-1-, 4 Grad-2-initiale Lungenfibrosis). Rezidivierendes Lungenfibrose-Ereignis trat auf in 7/16 Patienten mit Trastuzumab-Deruxtecan (43,8 %) und in 2/2 mit Anti-TROPHOBLAST-basiertem Regime (insgesamt 50,0 %). Alle rezidivierenden Ereignisse waren Grad 1 (5/9) oder Grad 2 (4/9); keine Grad-≥3- oder letalen Ereignisse. Median-TTD 382 Tage (95%-KI 71,2–692,8); 6-Monats-Behandlungskontinuitätsrate 75,9 %. Exploratorisch: Patienten mit initialer Einzellappen-Beteiligung hatten höhere Rezidiv-Rate (OR 16,0; 95%-KI 1,3–194,6).",
-    transfer:"Europäisches Zentrum (Mailand); übertragbar für Re-Challenge-Management nach Toxizität"
+    title:"KI-gestütztes Modell identifiziert ruhende Schilddrüsenkarzinome für konservative Therapie",
+    sum:"Entwicklung und externe Validierung eines multimodalen KI-Systems (QTC-MMS) zur Unterscheidung zwischen langsam wachsenden und progressiven Schilddrüsenkarzinomen mittels Ultraschallbildern, klinischen Daten und Genexpression.",
+    result:"Das Modell erreichte externe Validierungs-AUCs von 0,896 (Benignität vs. Malignität) und 0,871 (ruhend vs. progressiv). Bei 160 malignen Knoten zeigten als ruhend klassifizierte Fälle eine Progressionsrate von 2,7 % (3/113) versus 34,0 % (16/47) bei progressiven Fällen über 35 Monate (p &lt; 0,001). Transcriptomik identifizierte unterschiedliche molekulare Profile.",
+    transfer:"China, externe Validierung an Ultraschallbildern, Übertragung auf deutsche Zentren mit ähnlicher Bildgebung prüfbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2482,7 +2492,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "26.12.2026";
+const ZUL_STAND = "27.12.2026";
 const ZUL_EIGENE = 49;
 const ZUL_GUTACHTEN = 9;
 const ZUL_ZULASSUNG = 8;
