@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43245088",
+  "journal": "J Natl Cancer Inst",
+  "year": "2026",
+  "author": "Hasan MASA et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1093/jnci/djag509",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Studie, aber Matching-Prinzipien auf deutsche Studienlandschaft übertragbar",
+  "title": "KI-gestütztes Matching findet mehr geeignete Krebsstudien als Datenbanken oder Chatbots",
+  "sum": "Vergleich von drei Plattformen für die Zuordnung von Krebspatienten zu klinischen Studien: ein spezialisiertes KI-System, eine durchsuchbare Datenbank und ein allgemeiner Chatbot.",
+  "result": "Das KI-System identifizierte im Durchschnitt 2,35 geeignete, aktiv rekrutierende Studien pro Patient, die Datenbank 1,35 und der Chatbot 1,15 (p=0,006). Die Empfehlungen waren bei der KI in 83,9 % der Fälle geeignet und aktiv rekrutierend, bei der Datenbank 52,9 % und beim Chatbot 51,1 % (p<0,001).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43235477",
+  "journal": "Oncologist",
+  "year": "2026",
+  "author": "Spurzem GN et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1093/oncolo/oyag511",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Versorgungsforschung; Modell für deutsche Versorgungsbegleitforschung bei raren Lymphomen",
+  "title": "Finanzielle Belastung beim kutanen T-Zell-Lymphom über Jahre hinweg – Versicherung schützt nicht vor Schuldenfalle",
+  "sum": "Mixed-Methods-Studie mit Befragung und Interviews von 20 Patienten mit CTCL an akademischem Zentrum zur Bestimmung von materieller, psychologischer und verhaltensbezogener Auswirkung finanzieller Toxizität.",
+  "result": "50 % der versicherten Patienten (Median-Alter 59,5 Jahre, Median 8 Jahre seit Diagnose) berichteten finanzielle Toxizität (FACIT-COST-Score <26). Tiefere Scores korrelierten mit ungesicherter Verschuldung (Median 15 vs. 32) und kostenbedingte Therapiemodifikation (ρ=-0,77), nicht aber mit 30-Tage-Zuzahlungen (ρ=-0,15). 13 Patienten berichteten lange, teure Diagnostic-Phase; 19 beschrieben sich als ‚Glückliche'.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43231653",
+  "journal": "Blood",
+  "year": "2026",
+  "author": "Sobh A et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1182/blood.2026033579",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Zellforschung mit identifizierten Kombinationszielen für klinische Entwicklung",
+  "title": "FKBP5-Inhibition und β-TrCP1-Blockade verstärken Dexamethason-Wirksamkeit beim Myelom",
+  "sum": "Funktionelle Genomik-Studie mit CRISPR-Screening zur Identifikation von Regulatoren der Glukokortikoid-Empfindlichkeit in Myelomzelllinien und in-vivo-Modellen.",
+  "result": "FKBP5-Depletion verstärkt Dexamethason-induzierte Apoptose; FKBP5-Inhibitoren potenzieren Dex-Toxizität. NFKBIA war das einzige Dex-induzierte Gen, dessen Inaktivierung Resistenz vermittelte. CTLH-Komplex-Depletion (MAEA oder WDR26) erhöhte Dex-Empfindlichkeit. β-TrCP1-Inhibition verstärkte Dex-Zytotoxizität in vitro; in vivo verstärkte FKBP5- oder WDR26-Depletion Dex-vermittelte Tumorkontrolle.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43227798",
+  "journal": "Eur J Cancer",
+  "year": "2026",
+  "author": "Siu DHW et al.",
+  "pubdate": "19.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1016/j.ejca.2026.118241",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australische Leitanalyse; TFST in Deutschland als Ersatz für PFS in Real-World-Daten einsetzbar",
+  "title": "Zeit bis nächste Behandlung korreliert stark mit progressionsfreiem Überleben als pragmatischer Endpunkt",
+  "sum": "Systematische Übersichtsarbeit von 53 randomisierten Studien (33.564 Patienten) zur Prüfung, ob Zeit bis erste Folgetherapie (TFST) und progressionsfreies Überleben (PFS) vergleichbare Behandlungseffekte liefern.",
+  "result": "Relative Behandlungseffekte auf TFST und PFS waren stark korreliert (r=0,87; 95%-KI 0,74-0,94), besonders in der Erstlinien-Behandlung (r=0,97; 95%-KI 0,91-0,99). Unterschiede in der absoluten Effektgröße waren klein (Median Differenz -0,38 Monate). TFST hat 95 % Power um Behandlungsunterschiede zu erkennen.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43223477",
+  "journal": "Radiother Oncol",
+  "year": "2026",
+  "author": "Salazar CJ et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.radonc.2026.111914",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Versorgungsdaten, physikalische Befunde auf deutsche Zentren übertragbar",
+  "title": "Protonentherapie schont Organe bei Beckenbestrahlung stärker als konventionelle Radiotherapie",
+  "sum": "Post-hoc-Analyse der RHAPSODY-Studie zum Vergleich von Dosis-Verteilungen und Toxizität bei Protonentherapie versus Intensitätsmodulierter Radiotherapie (IMRT) bei oligorekurrentem Prostatakarzinom mit Lymphknoten-Bestrahlung.",
+  "result": "Bei 35 Patienten mit Vergleichsplänen erreichte IMRT Mitteldosen von 14,5 Gy (Dünndarm), 12,1 Gy (Dickdarm), während Protonentherapie 4,07 Gy bzw. 3,11 Gy lieferte (alle p<0,001). Akute GI-Toxizität ≥1 war nach IMRT häufiger (55 % vs. 24 %, p=0,006), späte GI-Toxizität korrelierte mit Dickdarm-Mitteldosis (OR pro 2 Gy: 1,98; q=0,03).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43204699",
+  "journal": "Science",
+  "year": "2026",
+  "author": "Han T et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1126/science.aee0783",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Grundlagenforschung; identifiziert therapeutisches Ziel gegen AR-Inhibitor-Resistenz",
+  "title": "Zellmaterial und YAP/TEAD-Signalweg verhindern neuroendokrine Transdifferenzierung beim Prostatakarzinom",
+  "sum": "Mechanistisches Verständnis der Behandlungsresistenz beim Prostatakarzinom: Extrazellulär-Matrix-Integrin-Signalwege unterdrücken YAP1/TEAD und verhindern dadurch die Umwandlung in neuroendokrine Zellen, die zur AR-Inhibitor-Resistenz führen.",
+  "result": "Integrin-Signalverlust aktiviert LATS1/2, unterdrückt YAP1/TEAD und induziert ASCL1 und neuroendokrine Gene. Restauration von YAP1/TEAD verhindert oder reversiert die Transdifferenzierung. NOTCH- und AR-Signalblockade zusammen reprogrammieren Prostataadenokarzinom vollständig zu NEPC in vitro.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
   "pmid": "43243216",
   "journal": "Int J Radiat Oncol Biol Phys",
   "year": "2026",
