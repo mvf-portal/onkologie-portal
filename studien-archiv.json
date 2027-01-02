@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43265428",
+  "journal": "Blood",
+  "year": "2027",
+  "author": "Quach DH et al.",
+  "pubdate": "01.01.2027",
+  "added": "01.01.2027",
+  "doi": "10.1182/blood.2026036117",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA (Houston), Sicherheitsprofil übertragbar, Wirksamkeit limitiert durch geringe Persistenz",
+  "title": "Allogene CD30-CAR-T-Zellen aus EBV-spezifischen T-Zellen: komplette Remissionen bei CD30+-Lymphom",
+  "sum": "Phase-II-Studie mit 23 Patienten mit rezidiviertem/refraktärem CD30+-Lymphom, die banked allogene CD30-CAR-modifizierte EBV-spezifische T-Zellen (von 7 ausgewählten Spendern) mit Lymphodepleting-Chemotherapie erhielten; Schwerpunkt auf Sicherheit, Toxizität und Gesamtüberleben.",
+  "result": "Gesamtansprechrate 77%, davon 46% komplette Remissionen; 1-Jahres-PFS 15,4%, 1-Jahres-Gesamtüberleben 91,1%. Keine dosislimitierenden Toxizitäten, minimale Immuneffektortoxizität und kein Graft-versus-Host-Disease trotz partieller HLA-Passung. CAR-T-Zellen nach Infusion nachweisbar, sanken aber nach 2 Wochen auf niedrig/nicht nachweisbar.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43265424",
+  "journal": "Blood",
+  "year": "2027",
+  "author": "Zhou J et al.",
+  "pubdate": "01.01.2027",
+  "added": "01.01.2027",
+  "doi": "10.1182/blood.2026036437",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA (Arkansas), Tumorbiologie und MRD-Interpretation international übertragbar",
+  "title": "Nachhaltiges MRD-negatives Stadium: nichtlineare prognostische Dynamik beim high-risk-Myelom",
+  "sum": "Retrospektive Analyse von 1.802 Neudiagnose-Myelom-Patienten (1.300 mit MRD-Assessments), Genexpressions-Profiling und zeitabhängige Cox-Regression zur Bestimmung prognostischer Auswirkung und Tumorbiologie von dauerhaft negativem MRD.",
+  "result": "Assoziation MRD-negativer Dauer mit PFS nichtlinear (p<0,001); größte Hazard-Reduktion in ersten ~24 Monaten, dann abnehmender Grenznutzen. Hochrisiko-Patienten behielten über 60 Monate höhere Hazard als Standardrisiko bei. Longitudinale Tumorgenexpression: Patienten mit längerem MRD-negativen Stadium zeigten niedrigere proliferative Aktivität und stärkere Immun-/Entzündungssignale auch im Vergleich zu Standardrisiko-Patienten mit gleicher MRD-Trajektorie.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43262976",
+  "journal": "ESMO Open",
+  "year": "2026",
+  "author": "Antonarakis ES et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1016/j.esmoop.2026.108960",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA (Flatiron-Basis), Algorithmische Differenzierung auch in Deutschland relevant",
+  "title": "Klonale Hämatopoese in Liquid Biopsy: Fehlerquellen bei PARP-Inhibitor-Selektion beim Prostatakarzinom",
+  "sum": "Retrospektive Analyse von 18.691 Prostatakarzinom-Patienten mit FoundationOne Liquid Biopsy (USA-Datenbasis Flatiron Health 2014–2025) zur Differenzierung von Tumor- versus Hämatopoese-Ursprung von HRR-Mutationen mittels Variant-Origin-Prediction-Algorithmus und deren Einfluss auf PARP-Inhibitor-Ergebnisse.",
+  "result": "HRR-Mutationen bei 5.632/18.691 Patienten; 56% waren Hämatopoese-assoziiert (inkl. 32% der BRCA1-Mutationen). Bei mAPMR-Patienten unter PARP-Monotherapie: Hämatopoese-assoziierte HRR (n=8) hatten kürzere Zeit bis nächste Therapie (5,8 vs. 6,7 Monate; adj. HR 3,24; 95%-KI 1,18–8,87; p=0,022) und kürzeres Gesamtüberleben (8,3 vs. 15,3 Monate; adj. HR 3,52; 95%-KI 1,09–11,38; p=0,036) vs. Tumor-HRR-Mutationen.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43262974",
+  "journal": "ESMO Open",
+  "year": "2026",
+  "author": "Bex A et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1016/j.esmoop.2026.108657",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische Expertenpanel, inklusive Deutschland, Österreich, Schweiz",
+  "title": "Europäischer Expertenkonsens zu multimodaler Therapie bei metastasiertem Nierenzellkarzinom",
+  "sum": "Zweirunden-Delphi-Studie mit 19 europäischen Onkologen aus 13 Ländern (davon vier deutschsprachig) zur Klärung offener Fragen zu zytoreduktiver Nephrektomie, Fokaltherapie, Bildgebung und Histologie-abhängiger Behandlung beim metastasierten Nierenzellkarzinom.",
+  "result": "Von 55 Items: 42 Punkte (76,4%) erzielten Konsens (≥75% Zustimmung), 35 (63,6%) bereits in Runde 1. Empfehlungen: Upfront-Nephrektomie bei einzelnen IMDC-Risikofaktoren (79%), Defer-Nephrektomie nach komplettem/partiellem Ansprechen auf ICI (84%), Fokaltherapie bei oligometastatischer Erkrankung (79–100%), Belzutifan bei VHL-assoziiertem Nierenzellkarzinom (84%).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43262819",
+  "journal": "Eur J Cancer",
+  "year": "2026",
+  "author": "Kron A et al.",
+  "pubdate": "26.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1016/j.ejca.2026.118272",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Klinikdaten, Gesundheitskasse AOK, vergleichbares Versicherungssystem",
+  "title": "Netzwerk Genomische Medizin: Überlebensvorteil in fortgeschrittenem Lungenkrebs",
+  "sum": "Historische Kohortenstudie mit 666 Patienten in einem deutschen Präzisions-Onkologie-Netzwerk (Köln) versus 3.330 Kontrollen außerhalb des Netzwerks, gemessen an Gesamtüberleben nach Behandlung mit systematischer Sequenzierung und personalisierter Therapieempfehlung.",
+  "result": "Netzwerk-Teilnehmer: Gesamtüberleben 1,02 Jahre vs. 0,65 Jahre (Hazard Ratio 0,74; 95%-KI 0,68–0,81; p<0,001); 1-Jahres- und 5-Jahres-Gesamtüberleben 50,6%/11,4% vs. 35,9%/7,1%. Bei TKI-behandelten Patienten verdoppelte sich das Gesamtüberleben (2,35 vs. 1,07 Jahre; p=0,008).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43262818",
+  "journal": "Eur J Cancer",
+  "year": "2026",
+  "author": "Preis S et al.",
+  "pubdate": "28.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1016/j.ejca.2026.118271",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäisches Multizentrums-Register, deutsche Beteiligung (Köln, München, Berlin, Tübingen)",
+  "title": "Menopausenstatus beeinflusst organspezifische Immunnebenwirkungen bei Melanom",
+  "sum": "Internationale Registry-Studie mit 85 prämenopausalen und 357 postmenopausalen Frauen mit Hautkrebs unter Immune-Checkpoint-Inhibitoren, analysiert nach Organ-Tropismus und Schweregrad von Immunnebenwirkungen.",
+  "result": "Kolitis signifikant häufiger postmenopausal (21,2% vs. 10,9%; adjustierte OR 0,28; p=0,003). Premenopausal: höhere Rate kompletter Nebenwirkungsresolution (65,6% vs. 52,6%; adjustierte OR 1,78; 95%-KI 1,04–3,04; p=0,035). Gesamthäufigkeit, Schweregrad und Zeit bis erste Nebenwirkung unterschieden sich nicht.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
   "pmid": "43262054",
   "journal": "J Natl Cancer Inst",
   "year": "2026",
